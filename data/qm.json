@@ -470,5 +470,415 @@
       "definition": "Used for **'more than k'** (`P(X > k)`) or **'at least k'** (`P(X >= k)`) probabilities: `P(X > k) = 1 - P(X <= k)` (e.g., `P(X > 2) = 1 - [P(0) + P(1) + P(2)]`).",
       "examTip": "Watch strict vs. inclusive wording: **'fewer than 2'** is `P(0)+P(1)` (`X < 2`); **'more than 2'** subtracts `P(0)+P(1)+P(2)` (`X <= 2`)."
     }
+  ],
+  "mockExam": [
+    {
+      "id": "qm-exam-001",
+      "topic": "Random Variables",
+      "type": "statement_to_keyword",
+      "question": "Which term describes a function whose **domain is a sample space** and whose **range is a set of real numbers**?",
+      "choices": [
+        "Probability distribution",
+        "Expected value",
+        "Random variable",
+        "Mutually exclusive event"
+      ],
+      "answerIndex": 2,
+      "explanation": "A random variable (also called a chance variable, stochastic variable, or variate) maps outcomes from a sample space to a set of real numbers."
+    },
+    {
+      "id": "qm-exam-002",
+      "topic": "Random Variables",
+      "type": "not_true",
+      "question": "Which of the following is **NOT** true about random variables and their notation?",
+      "choices": [
+        "A random variable is also known as a chance variable, stochastic variable, or variate.",
+        "The random variable itself is denoted by a lowercase letter (`x`), while its possible numerical values use an uppercase letter (`X`).",
+        "A discrete random variable assumes a finite or countable number of outcomes that can be listed.",
+        "A continuous random variable assumes an uncountable number of outcomes represented by intervals on a number line."
+      ],
+      "answerIndex": 1,
+      "explanation": "The notation is the reverse: an uppercase letter (`X`) denotes the random variable itself, whereas the corresponding lowercase letter (`x`) denotes its specific possible numerical values."
+    },
+    {
+      "id": "qm-exam-003",
+      "topic": "Random Variables",
+      "type": "odd_one_out",
+      "question": "Which of the following random variables is the **odd one out** based on whether it is discrete or continuous?",
+      "choices": [
+        "Number of text messages received per day",
+        "Lifespan of a light bulb",
+        "Time to finish an exam",
+        "Amount of rainfall in a day"
+      ],
+      "answerIndex": 0,
+      "explanation": "Text messages received per day is a discrete (countable) random variable, whereas bulb lifespan, exam completion time, and daily rainfall are continuous (measured) random variables."
+    },
+    {
+      "id": "qm-exam-004",
+      "topic": "Random Variables",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Discrete random variable** :: **Finite or countable listable outcomes** :: **Continuous random variable** :: _____",
+      "choices": [
+        "Mutually exclusive pairs of binary outcomes",
+        "Single-trial success or failure outcomes",
+        "Weighted averages of discrete probabilities",
+        "Uncountable values represented by intervals on a number line"
+      ],
+      "answerIndex": 3,
+      "explanation": "Discrete random variables take finite or countable outcomes that can be listed, while continuous random variables take an uncountable number of values represented by intervals on a number line."
+    },
+    {
+      "id": "qm-exam-005",
+      "topic": "Probability Distributions",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** about the three fundamental properties of any valid probability distribution?",
+      "choices": [
+        "Individual probabilities may be negative as long as their total sum equals 1.",
+        "Every probability is non-negative, all probabilities sum to 1, and the events are mutually exclusive and collectively exhaustive.",
+        "Events must be collectively exhaustive, but they are allowed to overlap.",
+        "The sum of all outcome probabilities must be strictly less than 1."
+      ],
+      "answerIndex": 1,
+      "explanation": "A valid probability distribution requires non-negativity (`P(X = x) >= 0`), total probability equal to 1 (`∑ P(X = x) = 1`), and events that are both mutually exclusive and collectively exhaustive."
+    },
+    {
+      "id": "qm-exam-006",
+      "topic": "Probability Distributions",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about **mutually exclusive** and **collectively exhaustive** events:",
+      "statements": [
+        "Statement I: Rolling a 6-sided die produces events that are both mutually exclusive and collectively exhaustive.",
+        "Statement II: Driving an American, European, or Japanese car is both mutually exclusive and collectively exhaustive."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rolling a 6-sided die is both mutually exclusive and collectively exhaustive, whereas car origin (American/European/Japanese) is neither because a person can drive multiple origins and other origins like Korean cars exist."
+    },
+    {
+      "id": "qm-exam-007",
+      "topic": "Probability Distributions",
+      "type": "process_order",
+      "question": "In the **8-step procedure** for solving a discrete probability distribution problem, what is the correct order of the first five steps?",
+      "choices": [
+        "Define `X` -> Identify Given: Experiment -> Calculate `P(X = x)` -> List possible values -> Check `∑ P(X = x) = 1`",
+        "Identify Given: Experiment -> List possible values -> Define `X` -> Check `∑ P(X = x) = 1` -> Calculate `P(X = x)`",
+        "Identify Given: Experiment -> Define `X` -> List possible values of `X` -> Calculate `P(X = x)` -> Check `∑ P(X = x) = 1`",
+        "Identify Given: Experiment -> Define `X` -> Calculate `P(X = x)` -> Construct probability table -> Check `∑ P(X = x) = 1`"
+      ],
+      "answerIndex": 2,
+      "explanation": "The procedure begins by identifying the experiment, defining `X`, listing all possible values of `X`, calculating `P(X = x)`, and verifying `∑ P(X = x) = 1` before building the table, graph, and interpretation."
+    },
+    {
+      "id": "qm-exam-008",
+      "topic": "Probability Distributions",
+      "type": "statement_to_keyword",
+      "question": "Which term refers to a set of events that **covers every possible outcome** in the sample space, such as a random day being either a weekday or a weekend?",
+      "choices": [
+        "Mutually exclusive events",
+        "Non-negativity property",
+        "Independent trials",
+        "Collectively exhaustive events"
+      ],
+      "answerIndex": 3,
+      "explanation": "Collectively exhaustive events cover 100% of all possible outcomes in the sample space so that at least one of the events must occur."
+    },
+    {
+      "id": "qm-exam-009",
+      "topic": "Expected Value",
+      "type": "statement_to_keyword",
+      "question": "Which concept is defined as the **weighted average** of all possible values of a discrete random variable, where the weights are their corresponding probabilities (`∑ x · P(X = x)`)?",
+      "choices": [
+        "Expected value `E(X)`",
+        "Total probability property",
+        "Combination factor `C(n, r)`",
+        "Probability density function `f(x)`"
+      ],
+      "answerIndex": 0,
+      "explanation": "Expected value `E(X) = ∑ x · P(X = x)` is the weighted average (theoretical mean) of all possible values of a discrete random variable weighted by their probabilities."
+    },
+    {
+      "id": "qm-exam-010",
+      "topic": "Expected Value",
+      "type": "not_true",
+      "question": "Which of the following is **NOT** true about interpreting the expected value `E(X)`?",
+      "choices": [
+        "`E(X)` represents the long-run average outcome over a large number of repetitions.",
+        "`E(X)` does not need to be a value that can occur in a single trial.",
+        "If `E(X) = 0.75` errors per operation, the system will produce exactly `0.75` errors in a single operation.",
+        "Percentage probabilities should be converted to decimals before multiplying by each outcome `x`."
+      ],
+      "answerIndex": 2,
+      "explanation": "You cannot observe three-quarters of an error in one operation; `E(X) = 0.75` means that over a large number of operations, the long-run average tends toward `0.75`."
+    },
+    {
+      "id": "qm-exam-011",
+      "topic": "Expected Value",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about **Expected Value `E(X)`**:",
+      "statements": [
+        "Statement I: Expected value represents the theoretical mean of a discrete probability distribution.",
+        "Statement II: In the SSD failure example with `E(X) = 0.75` failed drives per month, stocking 1 replacement drive per rack monthly covers the expected average loss."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct: `E(X)` is the theoretical mean of a discrete distribution, and an average of `0.75` failed SSDs/month means stocking 1 replacement drive per rack monthly covers the expected loss."
+    },
+    {
+      "id": "qm-exam-012",
+      "topic": "Expected Value",
+      "type": "process_order",
+      "question": "What is the correct conceptual sequence for finding and interpreting the **expected value `E(X)`** from a table of percentage probabilities?",
+      "choices": [
+        "Sum all values of `x` -> Convert percentages to decimals -> Multiply the totals -> Round to a whole number",
+        "Convert percentages to decimals and verify they sum to 1 -> Multiply each outcome `x` by its probability `P(X = x)` -> Sum all products -> Interpret as the long-run average",
+        "Round each percentage to the nearest tenth -> Divide `x` by `P(X = x)` -> Sum the quotients -> Interpret as a single-trial outcome",
+        "Multiply each outcome `x` by 100 -> Subtract the probabilities -> Sum the differences -> Verify the sum equals 1"
+      ],
+      "answerIndex": 1,
+      "explanation": "To find `E(X) = ∑ x · P(X = x)`, convert percentage probabilities to decimals (verifying they sum to 1), multiply each `x` by `P(X = x)`, sum all products, and interpret the result as the long-run average."
+    },
+    {
+      "id": "qm-exam-013",
+      "topic": "Discrete Distributions",
+      "type": "belongs_to",
+      "question": "Which set of distributions **all belong** to the **discrete probability distributions** covered in the handout?",
+      "choices": [
+        "Bernoulli, Binomial, Poisson, Geometric, and Discrete Uniform",
+        "Bernoulli, Binomial, Exponential, Geometric, and Discrete Uniform",
+        "Normal, Binomial, Poisson, Geometric, and Discrete Uniform",
+        "Bernoulli, Chi-Square, Poisson, Geometric, and Continuous Uniform"
+      ],
+      "answerIndex": 0,
+      "explanation": "The five discrete distributions in the handout are Bernoulli, Binomial, Poisson, Geometric, and Discrete Uniform, while Exponential, Normal, Chi-Square, and Continuous Uniform are continuous."
+    },
+    {
+      "id": "qm-exam-014",
+      "topic": "Discrete Distributions",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Binomial Distribution** :: **Number of successes in `n` fixed independent trials** :: **Geometric Distribution** :: _____",
+      "choices": [
+        "Equal probability assigned to every outcome in a finite set",
+        "Number of repeated independent Bernoulli trials needed until the first success occurs",
+        "Waiting time between consecutive events in a Poisson process",
+        "Single trial with two outcomes: success or failure"
+      ],
+      "answerIndex": 1,
+      "explanation": "Binomial fixes `n` trials and counts successes, whereas the Geometric distribution counts the number of repeated independent Bernoulli trials needed until the first success occurs."
+    },
+    {
+      "id": "qm-exam-015",
+      "topic": "Discrete Distributions",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** based on whether it is a discrete or continuous probability distribution?",
+      "choices": [
+        "Bernoulli Distribution",
+        "Geometric Distribution",
+        "Discrete Uniform Distribution",
+        "Exponential Distribution"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bernoulli, Geometric, and Discrete Uniform are discrete distributions, whereas the Exponential distribution is a continuous distribution."
+    },
+    {
+      "id": "qm-exam-016",
+      "topic": "Discrete Distributions",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** about the **Bernoulli** and **Discrete Uniform** distributions?",
+      "choices": [
+        "The Bernoulli distribution models `n` independent trials with `k` successes, while Discrete Uniform models waiting times.",
+        "The Discrete Uniform distribution assigns constant probability density over a continuous interval `[a, b]`.",
+        "The Bernoulli distribution is a special case of the Binomial distribution with `n = 1`, and Discrete Uniform assigns equal probability to every outcome in a finite set.",
+        "Both Bernoulli and Discrete Uniform are continuous distributions parameterized by `λ`."
+      ],
+      "answerIndex": 2,
+      "explanation": "Bernoulli models a single binary trial (Binomial with `n = 1`), and Discrete Uniform assigns equal probability to every outcome in a finite set (such as `1/6` for each face of a fair die)."
+    },
+    {
+      "id": "qm-exam-017",
+      "topic": "Continuous Distributions",
+      "type": "belongs_to",
+      "question": "Which of the following distributions **belongs** to the **continuous probability distributions** and is specifically used in **variance testing** and **goodness-of-fit** evaluations?",
+      "choices": [
+        "Student's t-Distribution",
+        "Chi-Square (`χ²`) Distribution",
+        "Continuous Uniform Distribution",
+        "Exponential Distribution"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Chi-Square (`χ²`) distribution is a continuous distribution formed by summing the squares of independent standard normal variables and is widely applied in variance testing and goodness-of-fit evaluations."
+    },
+    {
+      "id": "qm-exam-018",
+      "topic": "Continuous Distributions",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** about **Student's t-Distribution** compared to the **Normal (Gaussian) Distribution**?",
+      "choices": [
+        "It is a bell-shaped continuous curve with heavier tails, used in hypothesis testing when sample sizes are small or population variance is unknown.",
+        "It is a discrete distribution used to count pass/fail outcomes in quality control.",
+        "It assigns constant probability density `f(x) = 1 / (b - a)` across a bounded interval `[a, b]`.",
+        "It is formed by summing the squares of independent standard normal variables and is always non-negative."
+      ],
+      "answerIndex": 0,
+      "explanation": "Student's t-Distribution has a bell-shaped curve with heavier tails than the Normal distribution and is heavily used in hypothesis testing when sample sizes are small or population variance is unknown."
+    },
+    {
+      "id": "qm-exam-019",
+      "topic": "Continuous Distributions",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Poisson Distribution** :: **Discrete count of events in a fixed interval** :: **Exponential Distribution** :: _____",
+      "choices": [
+        "Symmetric bell-shaped curve parameterized by mean `μ` and standard deviation `σ`",
+        "Discrete number of trials until the first success occurs",
+        "Continuous waiting time between consecutive events in a Poisson process",
+        "Constant probability across every outcome in a finite set"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both Poisson and Exponential share parameter `λ`, but Poisson is discrete (counting events in an interval) while Exponential is continuous (modeling the waiting time between consecutive events in a Poisson process)."
+    },
+    {
+      "id": "qm-exam-020",
+      "topic": "Continuous Distributions",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about **continuous probability distributions**:",
+      "statements": [
+        "Statement I: According to the Empirical Rule for a Normal distribution, `99.73%` of observations lie within `±2σ` of the mean.",
+        "Statement II: The Continuous Uniform Distribution assigns constant probability density `f(x) = 1 / (b - a)` across a bounded interval `[a, b]`."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement I is incorrect because `95.45%` lie within `±2σ` (and `99.73%` lie within `±3σ`); Statement II accurately defines the Continuous Uniform distribution."
+    },
+    {
+      "id": "qm-exam-021",
+      "topic": "Binomial Distribution",
+      "type": "not_true",
+      "question": "Which of the following is **NOT** one of the four defining characteristics required for an experiment to follow a **Binomial Distribution**?",
+      "choices": [
+        "There is a fixed number of trials (`n`).",
+        "The trials are independent of one another.",
+        "Each trial has two mutually exclusive outcomes (success or failure) with a fixed probability of success (`p`).",
+        "The probability of success (`p`) changes from trial to trial as items are sampled without replacement."
+      ],
+      "answerIndex": 3,
+      "explanation": "A Binomial distribution requires independent trials and a constant probability of success (`p`) across every trial; if `p` changes or trials are dependent, it is not Binomial."
+    },
+    {
+      "id": "qm-exam-022",
+      "topic": "Binomial Distribution",
+      "type": "belongs_to",
+      "question": "Which experiment **belongs** to the **Binomial Distribution** model according to the handout?",
+      "choices": [
+        "Measuring the waiting time until the next component fails",
+        "Counting the number of flash floods per year when there is no fixed upper bound on `n`",
+        "Counting the number of 6s in 20 rolls of a fair 6-sided die by grouping outcomes into '6' vs. 'not 6'",
+        "Measuring the exact lifespan in hours of a batch of light bulbs"
+      ],
+      "answerIndex": 2,
+      "explanation": "Multi-outcome trials like rolling a 6-sided die follow a Binomial distribution when collapsed into two mutually exclusive outcomes ('rolling a 6' vs. 'not rolling a 6') with fixed `n`, independent trials, and constant `p`."
+    },
+    {
+      "id": "qm-exam-023",
+      "topic": "Binomial Distribution",
+      "type": "statement_to_keyword",
+      "question": "In the Binomial formula `P(X = r) = [n! / ((n - r)! r!)] × p^r · q^(n - r)`, what is the term for `n! / ((n - r)! r!)`, which counts the number of distinct ways `r` successes can occur across `n` trials?",
+      "choices": [
+        "Expected value",
+        "Combination factor `C(n, r)`",
+        "Probability of failure `q`",
+        "Euler's number `e`"
+      ],
+      "answerIndex": 1,
+      "explanation": "The combination factor `C(n, r) = n! / ((n - r)! r!)` counts the number of distinct ways `r` successes can occur across `n` trials."
+    },
+    {
+      "id": "qm-exam-024",
+      "topic": "Binomial Distribution",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** regarding the parameters `n`, `p`, `q`, and `r` in the **Binomial Distribution**?",
+      "choices": [
+        "`p` represents the overall probability of getting `r` successes in `n` trials.",
+        "`q` equals `1 + p` and represents the total number of trials.",
+        "The exponents `r` and `n - r` always add up to `1`.",
+        "`q = 1 - p` is the probability of failure, and the exponents `r` and `n - r` always add up to `n`."
+      ],
+      "answerIndex": 3,
+      "explanation": "In the Binomial formula, `p` is the single-trial probability of success, `q = 1 - p` is the probability of failure, and the exponents `r` and `n - r` always sum to `n`."
+    },
+    {
+      "id": "qm-exam-025",
+      "topic": "Poisson Distribution",
+      "type": "not_true",
+      "question": "Which of the following is **NOT** true about the **Poisson Distribution**?",
+      "choices": [
+        "The Poisson interval can only be measured in units of time, never in distance, area, or volume.",
+        "Outcomes of interest are rare relative to possible outcomes, and occurrences are random and independent.",
+        "It uses a constant average rate `λ` (or `μ`) per interval, with identical occurrence probability across all equal segments.",
+        "In its formula `P(X = x) = (μ^x · e^(-μ)) / x!`, `e ≈ 2.71828` is the base of the natural logarithm."
+      ],
+      "answerIndex": 0,
+      "explanation": "A Poisson interval can be measured in time, distance, area, or volume—not solely in units of time."
+    },
+    {
+      "id": "qm-exam-026",
+      "topic": "Poisson Distribution",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** because it is **NOT** one of the four defining characteristics of a **Poisson Distribution**?",
+      "choices": [
+        "Outcomes of interest are rare relative to possible outcomes",
+        "Occurrences are random and independent",
+        "The probability of an occurrence in a given segment is the same for all equal segments",
+        "There is a fixed finite maximum number of trials `n`"
+      ],
+      "answerIndex": 3,
+      "explanation": "A fixed finite number of trials `n` is a characteristic of the Binomial distribution; in a Poisson distribution, `x = 0, 1, 2, ...` has no upper bound."
+    },
+    {
+      "id": "qm-exam-027",
+      "topic": "Poisson Distribution",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about solving **Poisson probability inequalities**:",
+      "statements": [
+        "Statement I: To find 'fewer than 2' occurrences `P(X < 2)`, you sum `P(X = 0) + P(X = 1) + P(X = 2)`.",
+        "Statement II: To find 'more than 2' occurrences `P(X > 2)`, you compute `1 - [P(X = 0) + P(X = 1)]`."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 3,
+      "explanation": "Neither statement is correct: 'fewer than 2' (`P(X < 2)`) excludes 2 and equals `P(0) + P(1)`, while 'more than 2' (`P(X > 2)`) uses `1 - P(X <= 2) = 1 - [P(0) + P(1) + P(2)]`."
+    },
+    {
+      "id": "qm-exam-028",
+      "topic": "Poisson Distribution",
+      "type": "process_order",
+      "question": "What is the correct conceptual sequence for solving a **Poisson \"more than 2\" (`P(X > 2)`)** problem when given total occurrences over a multi-unit period?",
+      "choices": [
+        "Scale total occurrences to the target single-interval mean `μ` -> Compute `P(0)`, `P(1)`, and `P(2)` -> Sum them to get `P(X <= 2)` -> Subtract from 1 using the complement rule",
+        "Compute `P(0)` and `P(1)` -> Add them together -> Multiply by the total number of years -> Subtract from `μ`",
+        "Use the raw multi-unit total as `μ` -> Compute `P(X = 2)` only -> Subtract `P(X = 2)` from 1 -> Divide by the number of intervals",
+        "Compute `P(X = 3)` through `P(X = n)` directly -> Divide by `e^(-μ)` -> Verify that `μ` equals 1 -> Add `P(X = 2)`"
+      ],
+      "answerIndex": 0,
+      "explanation": "Always scale the mean `μ` to match the target single interval first, then because Poisson has no upper bound, compute `P(X > 2)` via the complement rule: `1 - [P(0) + P(1) + P(2)]`."
+    }
   ]
 }

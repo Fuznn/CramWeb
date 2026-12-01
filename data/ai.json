@@ -485,5 +485,415 @@
       "definition": "Using a satisfied, evaluated model to make predictions on **unlabeled examples** in real-world applications.",
       "examTip": "Contrast with Training & Evaluation: **Inference** is the ONLY stage that uses **unlabeled examples**."
     }
+  ],
+  "mockExam": [
+    {
+      "id": "ai-exam-001",
+      "topic": "Expert Systems Basics",
+      "type": "statement_to_keyword",
+      "question": "Which component of an expert system is considered the **major bottleneck** in expert system development because it involves eliciting, collecting, analyzing, modeling, and validating knowledge?",
+      "choices": [
+        "Explanation facility",
+        "Inference engine",
+        "Knowledge acquisition facility",
+        "External interface"
+      ],
+      "answerIndex": 2,
+      "explanation": "Knowledge acquisition covers eliciting, collecting, analyzing, modeling, and validating knowledge and is considered the major bottleneck in expert system development."
+    },
+    {
+      "id": "ai-exam-002",
+      "topic": "Expert Systems Basics",
+      "type": "not_true",
+      "question": "Which of the following is **NOT true** about the **User Interface** of an expert system?",
+      "choices": [
+        "It can display explanations in natural language on the screen or as verbal narrations.",
+        "It requires the user to adapt their workflow to match the system's requirements.",
+        "It can present explanations as a listing of rule numbers on the screen.",
+        "It should help users accomplish their goals in the shortest possible way."
+      ],
+      "answerIndex": 1,
+      "explanation": "An expert system's user interface must adapt to the user's requirements—not the other way around—while working with existing or desired work practices."
+    },
+    {
+      "id": "ai-exam-003",
+      "topic": "Expert Systems Basics",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Factual knowledge** :: **Established facts** :: **Heuristic knowledge** :: _____",
+      "choices": [
+        "Practice, evaluation, experiences, and the ability to guess",
+        "External files accessed through conventional C or C++ programs",
+        "Intermediate reasoning results stored during the current task",
+        "Boolean application rules defined by the rule interpreter"
+      ],
+      "answerIndex": 0,
+      "explanation": "Within a knowledge base, factual knowledge is grounded in established facts, whereas heuristic knowledge is based on practice, evaluation, experiences, and the ability to guess."
+    },
+    {
+      "id": "ai-exam-004",
+      "topic": "Expert Systems Basics",
+      "type": "odd_one_out",
+      "question": "Which of the following does **NOT** belong to the four types of current-task data held in an expert system's **Database (working memory)**?",
+      "choices": [
+        "The user's answers to questions",
+        "Intermediate results of the reasoning",
+        "Conclusions reached so far",
+        "Permanent heuristic domain rules"
+      ],
+      "answerIndex": 3,
+      "explanation": "The Database holds current-task data (user answers, outside data, intermediate results, and conclusions reached so far), while permanent domain rules belong in the Knowledge Base."
+    },
+    {
+      "id": "ai-exam-005",
+      "topic": "Expert Systems Basics",
+      "type": "belongs_to",
+      "question": "Allowing an expert system to work with **external files** through programs written in conventional languages such as `C` and `C++` is the responsibility of which module?",
+      "choices": [
+        "Explanation facility",
+        "External interface",
+        "Knowledge base",
+        "User interface"
+      ],
+      "answerIndex": 1,
+      "explanation": "The External Interface provides the communication link to the external environment so the expert system can work with external files via conventional languages like `C` and `C++`."
+    },
+    {
+      "id": "ai-exam-006",
+      "topic": "Expert Systems Basics",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about expert system capabilities and the explanation facility:",
+      "statements": [
+        "An expert system should be able to work with data containing errors and consider multiple hypotheses simultaneously.",
+        "The explanation facility allows users to ask both how a conclusion was reached and why a specific fact or task is needed."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct: working with error-containing data and multiple hypotheses are key expert system capabilities, and the explanation facility answers both 'how' and 'why' questions."
+    },
+    {
+      "id": "ai-exam-007",
+      "topic": "Inference Engine & Chaining",
+      "type": "statement_to_keyword",
+      "question": "Which functional element of the **Inference Engine** is responsible for determining the **order of testing** of rules in the knowledge base?",
+      "choices": [
+        "Control system",
+        "Rule interpreter",
+        "Explanation mechanism",
+        "Knowledge acquisition facility"
+      ],
+      "answerIndex": 0,
+      "explanation": "Inside the inference engine, the control system determines the order of testing knowledge base rules, while the rule interpreter defines Boolean application rules and the explanation mechanism justifies outcomes."
+    },
+    {
+      "id": "ai-exam-008",
+      "topic": "Inference Engine & Chaining",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Forward chaining** :: **Matches `IF` condition from facts** :: **Backward chaining** :: _____",
+      "choices": [
+        "Determines the order of testing rules in the knowledge base",
+        "Works best for open-ended design and planning problems",
+        "Stores user answers and intermediate reasoning results",
+        "Matches `THEN` conclusion from an assumed goal or sub-goal"
+      ],
+      "answerIndex": 3,
+      "explanation": "Forward chaining matches each rule's `IF` condition with facts in working memory, whereas backward chaining starts from an assumed goal or sub-goal and matches a rule's `THEN` conclusion."
+    },
+    {
+      "id": "ai-exam-009",
+      "topic": "Inference Engine & Chaining",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** regarding **Forward Chaining** and **Backward Chaining**?",
+      "choices": [
+        "Forward chaining is best suited when possible conclusions are limited in number and well defined.",
+        "Backward chaining moves directly from known facts in working memory toward an open-ended design goal.",
+        "Forward chaining is best for open-ended problems involving design or planning, while backward chaining excels when possible conclusions are limited and well defined.",
+        "Backward chaining ignores rule premises and only evaluates Boolean application rules."
+      ],
+      "answerIndex": 2,
+      "explanation": "Forward chaining is best for open-ended design or planning problems, whereas backward chaining is best suited when possible conclusions are limited in number and well defined."
+    },
+    {
+      "id": "ai-exam-010",
+      "topic": "Inference Engine & Chaining",
+      "type": "belongs_to",
+      "question": "Defining the **Boolean application rules** belongs to which functional element of an expert system's **Inference Engine**?",
+      "choices": [
+        "Control system",
+        "Rule interpreter",
+        "Explanation mechanism",
+        "Control unit"
+      ],
+      "answerIndex": 1,
+      "explanation": "The rule interpreter is the inference engine element that defines the Boolean application rules."
+    },
+    {
+      "id": "ai-exam-011",
+      "topic": "Inference Engine & Chaining",
+      "type": "process_order",
+      "question": "Which sequence correctly describes how **Backward Chaining** operates during inference?",
+      "choices": [
+        "Start from an assumed goal → Match it with a rule's `THEN` conclusion → Treat the rule's premise as the new sub-goal",
+        "Start from known working-memory facts → Match each rule's `IF` condition → Derive an open-ended conclusion",
+        "Collect user answers → Define Boolean application rules → Discard intermediate sub-goals",
+        "Match a rule's `IF` condition → Convert the `THEN` conclusion into a fact → Select an assumed goal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Backward chaining begins from an assumed goal or sub-goal, matches it against a rule's `THEN` conclusion, and turns that rule's premise into the new sub-goal."
+    },
+    {
+      "id": "ai-exam-012",
+      "topic": "Expert System Architectures",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** because it is **NOT** one of the four structured representation schemes used in **Non-Production Systems**?",
+      "choices": [
+        "Semantic/associative networks",
+        "Frames",
+        "`IF-THEN` production rules",
+        "Neural networks"
+      ],
+      "answerIndex": 2,
+      "explanation": "Non-production systems use semantic/associative networks, frames, decision trees, and neural networks; `IF-THEN` production rules belong to rule-based (production) systems."
+    },
+    {
+      "id": "ai-exam-013",
+      "topic": "Expert System Architectures",
+      "type": "belongs_to",
+      "question": "In a **Decision Tree**, which part represents the **possible values** of a property or attribute test?",
+      "choices": [
+        "Internal nodes",
+        "Terminal nodes",
+        "Boolean root output",
+        "Branches"
+      ],
+      "answerIndex": 3,
+      "explanation": "In a top-to-bottom decision tree, internal nodes test one property/attribute, branches represent the possible values of that test, and terminal nodes represent object identities or final decisions."
+    },
+    {
+      "id": "ai-exam-014",
+      "topic": "Expert System Architectures",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about **Rule-Based** and **Neural Network** architectures:",
+      "statements": [
+        "In a rule-based (production) system, the condition appears on the left-hand side and the conclusion or action appears on the right-hand side.",
+        "In a neural network, each neuron accepts inputs and produces multiple simultaneous outputs without adjusting connection weights."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement I is correct for `IF-THEN` production rules. Statement II is false because each neuron produces a single output and knowledge is represented by connection patterns and adjusting weights."
+    },
+    {
+      "id": "ai-exam-015",
+      "topic": "Expert System Architectures",
+      "type": "statement_to_keyword",
+      "question": "Which expert system architecture coordinates independent **knowledge sources** through a shared **global database** managed by a **control unit**?",
+      "choices": [
+        "Rule-based production system",
+        "Blackboard system architecture",
+        "Decision tree architecture",
+        "Semantic network architecture"
+      ],
+      "answerIndex": 1,
+      "explanation": "A blackboard system architecture consists of a blackboard (global database), independent knowledge sources, and a control unit that determines which knowledge sources to execute."
+    },
+    {
+      "id": "ai-exam-016",
+      "topic": "Expert System Architectures",
+      "type": "not_true",
+      "question": "Which statement is **NOT true** about a **Blackboard System Architecture**?",
+      "choices": [
+        "The blackboard acts as a global database for sharing input data, partial solutions, alternatives, and final solutions.",
+        "Knowledge sources are independent modules that contain problem-solving knowledge.",
+        "The control unit determines which knowledge sources to execute to reach an optimal solution.",
+        "Knowledge sources communicate directly with each other without using the shared blackboard."
+      ],
+      "answerIndex": 3,
+      "explanation": "In a blackboard system architecture, independent knowledge sources communicate via the shared blackboard (global database), coordinated by the control unit."
+    },
+    {
+      "id": "ai-exam-017",
+      "topic": "Machine Learning Paradigms",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Regression** :: **Continuous variable** :: **Classification** :: _____",
+      "choices": [
+        "Unlabeled clustering groups",
+        "Distinct set of categories",
+        "Trial-and-error outcome feedback",
+        "Connection weight recalibration"
+      ],
+      "answerIndex": 1,
+      "explanation": "Within supervised learning, regression predicts values of a continuous variable (such as rainfall amount), whereas classification predicts the likelihood an item belongs to a distinct set of categories."
+    },
+    {
+      "id": "ai-exam-018",
+      "topic": "Machine Learning Paradigms",
+      "type": "belongs_to",
+      "question": "Predicting whether the weather will be `rain`, `hail`, `snow`, or `sleet` belongs to which specific type of machine learning task?",
+      "choices": [
+        "Binary classification",
+        "Regression",
+        "Multiclass classification",
+        "Reinforcement learning"
+      ],
+      "answerIndex": 2,
+      "explanation": "Multiclass classification outputs from a class with more than 2 values (such as `rain`, `hail`, `snow`, or `sleet`), whereas binary classification has only 2 values."
+    },
+    {
+      "id": "ai-exam-019",
+      "topic": "Machine Learning Paradigms",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** about **Unsupervised Learning** and **Clustering**?",
+      "choices": [
+        "Unsupervised learning finds patterns in unlabeled data, and clustering groups items with common properties such as suggesting contacts for a group.",
+        "Unsupervised learning requires an established dataset with explicit labels for every example.",
+        "Clustering is exclusively used in reinforcement learning for robots learning to climb stairs.",
+        "Unsupervised learning cannot be used alongside association in classifiers for detecting spam e-mail."
+      ],
+      "answerIndex": 0,
+      "explanation": "Unsupervised learning works on unlabeled data without specific answers; clustering groups items with common properties (e.g., contact suggestions) and is also used with association in spam classifiers."
+    },
+    {
+      "id": "ai-exam-020",
+      "topic": "Machine Learning Paradigms",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about **Machine Learning** paradigms:",
+      "statements": [
+        "Binary classification outputs from a class containing more than two possible values.",
+        "Reinforcement learning learns through trial and error using feedback from action outcomes, such as a robot recalibrating its data whenever it falls while learning to climb stairs."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement I is false because binary classification has only 2 values (more than 2 is multiclass). Statement II accurately describes reinforcement learning via trial-and-error feedback."
+    },
+    {
+      "id": "ai-exam-021",
+      "topic": "Machine Learning Paradigms",
+      "type": "statement_to_keyword",
+      "question": "What term refers to a complex collection of numbers representing the **mathematical relationship** between input feature patterns and output label values?",
+      "choices": [
+        "Knowledge base",
+        "Loss",
+        "Clustering",
+        "ML Model"
+      ],
+      "answerIndex": 3,
+      "explanation": "An ML model is a complex collection of numbers defining the mathematical relationship from specific input feature patterns to specific output label values."
+    },
+    {
+      "id": "ai-exam-022",
+      "topic": "Machine Learning Paradigms",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** because it is **NOT** one of the three main categories of Machine Learning?",
+      "choices": [
+        "Forward chaining",
+        "Supervised learning",
+        "Unsupervised learning",
+        "Reinforcement learning"
+      ],
+      "answerIndex": 0,
+      "explanation": "The three main categories of machine learning are supervised, unsupervised, and reinforcement learning; forward chaining is an expert system inference strategy."
+    },
+    {
+      "id": "ai-exam-023",
+      "topic": "Supervised Learning Pipeline",
+      "type": "process_order",
+      "question": "What is the correct end-to-end order of the **5 core concepts of Supervised Machine Learning**?",
+      "choices": [
+        "Model → Data → Evaluation → Training → Inference",
+        "Data → Model → Training → Evaluation → Inference",
+        "Data → Training → Model → Inference → Evaluation",
+        "Training → Data → Model → Evaluation → Inference"
+      ],
+      "answerIndex": 1,
+      "explanation": "The supervised machine learning pipeline follows the sequence Data → Model → Training → Evaluation → Inference."
+    },
+    {
+      "id": "ai-exam-024",
+      "topic": "Supervised Learning Pipeline",
+      "type": "process_order",
+      "question": "Which sequence correctly represents the **3 iterative steps** in training a supervised ML model?",
+      "choices": [
+        "Compare loss on all examples → Output one final prediction → Feed unlabeled features",
+        "Feed unlabeled examples → Hide labels → Deploy the model immediately",
+        "Take in a single labeled example and output a prediction → Compare predicted vs. actual value (loss) and update the solution → Repeat for every labeled example in the dataset",
+        "Evaluate on unseen data → Update the dataset labels → Remove all non-causal features"
+      ],
+      "answerIndex": 2,
+      "explanation": "Supervised model training iteratively predicts on a single labeled example, compares the predicted value with the actual value (loss) to update its solution, and repeats for every labeled example."
+    },
+    {
+      "id": "ai-exam-025",
+      "topic": "Supervised Learning Pipeline",
+      "type": "not_true",
+      "question": "Which of the following statements about datasets and features in supervised ML is **NOT true**?",
+      "choices": [
+        "Adding more features to a dataset always produces a better ML model.",
+        "A dataset with 100 years of weather data for July only is large but lacks diversity.",
+        "A dataset covering every month for only a few years is diverse but may lack sufficient size.",
+        "Some features may have no causal relationship to the label and therefore fail to improve predictions."
+      ],
+      "answerIndex": 0,
+      "explanation": "More features do not always improve an ML model because some features lack a causal relationship to the label and fail to improve (or can hurt) predictions."
+    },
+    {
+      "id": "ai-exam-026",
+      "topic": "Supervised Learning Pipeline",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Model Evaluation** :: **Labeled dataset with labels withheld during prediction** :: **Inference** :: _____",
+      "choices": [
+        "Computing the difference between predicted and actual values during training",
+        "Iterating over every labeled example to update the model's solution",
+        "Making real-world predictions on unlabeled examples",
+        "Checking whether a dataset has both size and diversity"
+      ],
+      "answerIndex": 2,
+      "explanation": "Evaluation tests a trained model on labeled examples by feeding only features and comparing against true labels, whereas inference uses the evaluated model to predict on unlabeled examples."
+    },
+    {
+      "id": "ai-exam-027",
+      "topic": "Supervised Learning Pipeline",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** about **Loss** in supervised machine learning training?",
+      "choices": [
+        "Loss is the total number of unlabeled examples fed to the model during inference.",
+        "Loss measures the number of features that have no causal relationship to the label.",
+        "Higher average loss indicates that predictions are closer to the true label values.",
+        "Loss is the difference between the model's predicted value and the label's actual value, used to gradually update the model's solution."
+      ],
+      "answerIndex": 3,
+      "explanation": "Loss is the difference between the model's predicted value and the label's actual value (e.g., `1.15` vs. `0.75`), which the model uses to gradually update its solution."
+    },
+    {
+      "id": "ai-exam-028",
+      "topic": "Supervised Learning Pipeline",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about **Features**, **Labels**, and **Model Evaluation**:",
+      "statements": [
+        "An unlabeled example contains both input features and the target label value.",
+        "During model evaluation, the model is given both the features and the true labels as inputs so it can copy the answers."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 3,
+      "explanation": "Both statements are false: an unlabeled example has features only (no label), and during evaluation the model is fed only the features while true labels are withheld to grade its predictions."
+    }
   ]
 }

@@ -709,5 +709,415 @@
       "definition": "**Access Control Lists (ACLs)** restrict network access to trusted IP ranges; **Static IP & ARP tables** (plus permanent gateway MAC entry) block spoofed ARP entries.",
       "examTip": "Combine with disabling **SSID** broadcasts, **MAC filtering**, and **promiscuous-mode detection tools**."
     }
+  ],
+  "mockExam": [
+    {
+      "id": "cyber-exam-001",
+      "topic": "Social Engineering Concepts",
+      "type": "process_order",
+      "question": "Which sequence correctly orders the four phases of a social engineering attack?",
+      "choices": [
+        "Select a Target → Research the Target Company → Develop a Relationship → Exploit the Relationship",
+        "Research the Target Company → Select a Target → Develop a Relationship → Exploit the Relationship",
+        "Research the Target Company → Develop a Relationship → Select a Target → Exploit the Relationship",
+        "Develop a Relationship → Research the Target Company → Select a Target → Exploit the Relationship"
+      ],
+      "answerIndex": 1,
+      "explanation": "A social engineering attack proceeds in four phases: Research the Target Company, Select a Target, Develop a Relationship, and Exploit the Relationship."
+    },
+    {
+      "id": "cyber-exam-002",
+      "topic": "Social Engineering Concepts",
+      "type": "not_true",
+      "question": "Which of the following is **NOT** true about social engineering?",
+      "choices": [
+        "It exploits human vulnerability such as trust, helpfulness, and oversight rather than technical flaws.",
+        "It is cheap or free to execute using publicly available OSINT information.",
+        "Dedicated hardware and software security tools can guarantee complete protection against it.",
+        "Insufficient security training and unregulated access to information increase organizational vulnerability."
+      ],
+      "answerIndex": 2,
+      "explanation": "No hardware or software silver bullet guarantees complete protection against social engineering, and attempts are difficult to detect."
+    },
+    {
+      "id": "cyber-exam-003",
+      "topic": "Social Engineering Concepts",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** among the four organizational factors that make companies vulnerable to social engineering?",
+      "choices": [
+        "Insufficient Security Training",
+        "Unregulated Access to Information",
+        "Several Organizational Units",
+        "Economic Losses"
+      ],
+      "answerIndex": 3,
+      "explanation": "Insufficient Security Training, Unregulated Access to Information, and Several Organizational Units are organizational vulnerability factors, whereas Economic Losses is an impact of an attack."
+    },
+    {
+      "id": "cyber-exam-004",
+      "topic": "Vulnerable Human Behaviors",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Scarcity** :: **Limited supply** :: **Urgency** :: _____",
+      "choices": [
+        "Time pressure",
+        "Bullying tactics",
+        "Fake testimonials",
+        "Financial rewards"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scarcity exploits limited supply or availability, whereas Urgency exploits time pressure (such as a countdown timer or flash deal) to force immediate action."
+    },
+    {
+      "id": "cyber-exam-005",
+      "topic": "Vulnerable Human Behaviors",
+      "type": "statement_to_keyword",
+      "question": "Which vulnerable human behavior is exploited when attackers use fake reviews or testimonials to convince victims to download rogueware?",
+      "choices": [
+        "Familiarity / Liking",
+        "Consensus (Social Proof)",
+        "Authority",
+        "Greed"
+      ],
+      "answerIndex": 1,
+      "explanation": "Consensus (Social Proof) exploits people's tendency to do what others do, commonly leveraged through fake reviews or testimonials for rogueware."
+    },
+    {
+      "id": "cyber-exam-006",
+      "topic": "Vulnerable Human Behaviors",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about vulnerable human behaviors:",
+      "statements": [
+        "Authority relies on claiming a position of organizational power, whereas Intimidation uses bullying tactics to coerce disclosure.",
+        "Greed is exploited when an attacker poses as a security expert to build rapport before delivering malware."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement I is correct. Statement II describes Trust rather than Greed, which instead lures victims by promising something for nothing or financial rewards."
+    },
+    {
+      "id": "cyber-exam-007",
+      "topic": "Human-based Social Engineering",
+      "type": "statement_to_keyword",
+      "question": "An attacker deliberately creates an IT problem and then poses as an expert problem solver so employees proactively ask for help and reveal sensitive data. Which technique is this?",
+      "choices": [
+        "Impersonation",
+        "Eavesdropping",
+        "Reverse Social Engineering",
+        "Shoulder Surfing"
+      ],
+      "answerIndex": 2,
+      "explanation": "In Reverse Social Engineering, the attacker creates a problem and presents themselves as a knowledgeable solver so victims come to them and leak sensitive information."
+    },
+    {
+      "id": "cyber-exam-008",
+      "topic": "Human-based Social Engineering",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Piggybacking** :: **Entry with consent** :: **Tailgating** :: _____",
+      "choices": [
+        "Searching trash bins for sensitive documents",
+        "Intercepting phone or email communications",
+        "Caller ID spoofing over VoIP",
+        "Entry without consent"
+      ],
+      "answerIndex": 3,
+      "explanation": "Piggybacking involves entering a secured area with an authorized person's consent, while Tailgating involves closely following an authorized person without their consent."
+    },
+    {
+      "id": "cyber-exam-009",
+      "topic": "Human-based Social Engineering",
+      "type": "belongs_to",
+      "question": "Which of the following techniques belongs to **Human-based Social Engineering** as categorized in the handout?",
+      "choices": [
+        "Vishing",
+        "SMiShing",
+        "Spimming",
+        "Pharming"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vishing (Voice/VoIP phishing) is categorized under Human-based Social Engineering, whereas SMiShing is Mobile-based and Spimming and Pharming are Computer-based."
+    },
+    {
+      "id": "cyber-exam-010",
+      "topic": "Computer & Mobile Social Engineering",
+      "type": "statement_to_keyword",
+      "question": "Which computer-based attack is known as **\"Phishing without a Lure\"** because malicious code automatically redirects any entered URL to an attacker-controlled website?",
+      "choices": [
+        "Whaling",
+        "Pharming",
+        "Scareware",
+        "Spear Phishing"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pharming is known as \"Phishing without a Lure\" because malicious code on a PC or server automatically redirects URLs to an attacker's site."
+    },
+    {
+      "id": "cyber-exam-011",
+      "topic": "Computer & Mobile Social Engineering",
+      "type": "is_true",
+      "question": "Which of the following statements is **TRUE** about computer- and mobile-based social engineering?",
+      "choices": [
+        "A Hoax Letter promises free gifts or threatens bad luck to make recipients forward the message.",
+        "Spimming refers to phishing attacks delivered via SMS text messages.",
+        "Fake Security Applications use PC malware to prompt victims to install a fake mobile app that steals banking credentials and SMS 2FA codes.",
+        "Whaling is a broad mass-email campaign sent indiscriminately to random internet users."
+      ],
+      "answerIndex": 2,
+      "explanation": "Fake Security Applications link an infected PC and a mobile phone to intercept banking credentials and SMS 2FA codes; Hoax Letters warn of non-existent viruses, Spimming uses IM, and Whaling targets high-profile executives."
+    },
+    {
+      "id": "cyber-exam-012",
+      "topic": "Computer & Mobile Social Engineering",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** among the four mobile-based social engineering techniques?",
+      "choices": [
+        "Publishing Malicious Apps",
+        "Repackaging Legitimate Apps",
+        "SMiShing",
+        "Spimming"
+      ],
+      "answerIndex": 3,
+      "explanation": "Publishing Malicious Apps, Repackaging Legitimate Apps, and SMiShing are mobile-based techniques (along with Fake Security Applications), whereas Spimming is spam over Instant Messaging (computer-based)."
+    },
+    {
+      "id": "cyber-exam-013",
+      "topic": "Social Engineering Countermeasures",
+      "type": "process_order",
+      "question": "What is the correct sequential order of the three stages in a **Social Engineering Defense Strategy**?",
+      "choices": [
+        "Social Engineering Campaign → Gap Analysis → Remediation Strategies",
+        "Gap Analysis → Social Engineering Campaign → Remediation Strategies",
+        "Remediation Strategies → Social Engineering Campaign → Gap Analysis",
+        "Social Engineering Campaign → Remediation Strategies → Gap Analysis"
+      ],
+      "answerIndex": 0,
+      "explanation": "A Social Engineering Defense Strategy starts with a Social Engineering Campaign (simulated tests), followed by Gap Analysis, and concludes with Remediation Strategies."
+    },
+    {
+      "id": "cyber-exam-014",
+      "topic": "Social Engineering Countermeasures",
+      "type": "not_true",
+      "question": "Which of the following is **NOT** a recommended social engineering countermeasure from the handout?",
+      "choices": [
+        "Using paper shredders and burn bins to dispose of sensitive documents.",
+        "Allowing employees to share passwords over SMS for urgent help-desk requests.",
+        "Requiring a minimum password length of 6–8 characters with alphanumeric and special characters.",
+        "Obtaining employee signatures acknowledging policy understanding and defining consequences for violations."
+      ],
+      "answerIndex": 1,
+      "explanation": "Password policy standards strictly prohibit sharing, reusing, writing down, or sending passwords via phone, email, or SMS."
+    },
+    {
+      "id": "cyber-exam-015",
+      "topic": "Insider Threats",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about insider threat types:",
+      "statements": [
+        "A Professional Insider is the most harmful type because they use technical knowledge to find vulnerabilities and sell confidential data to competitors or the black market.",
+        "A Compromised Insider is more difficult to detect because an outsider hijacks and masquerades as a genuine insider."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are accurate: the Professional Insider is the most harmful type, while the Compromised Insider is the hardest to detect."
+    },
+    {
+      "id": "cyber-exam-016",
+      "topic": "Insider Threats",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Separation of Duties** :: **Dividing tasks among multiple people** :: **Rotation of Duties** :: _____",
+      "choices": [
+        "Granting only the minimum access needed for assigned tasks",
+        "Deactivating credentials immediately upon termination",
+        "Monitoring admin accounts for logic bombs",
+        "Shifting roles at random intervals to deter fraud and privilege abuse"
+      ],
+      "answerIndex": 3,
+      "explanation": "Separation of Duties divides responsibilities across multiple people, whereas Rotation of Duties shifts roles at random intervals to deter fraud and privilege abuse."
+    },
+    {
+      "id": "cyber-exam-017",
+      "topic": "Insider Threats",
+      "type": "is_true",
+      "question": "Which of the following statements is **TRUE** about insider threats and their countermeasures?",
+      "choices": [
+        "A Negligent Insider bypasses security procedures for workplace efficiency or lacks education on security threats.",
+        "Insider attacks are difficult to launch and easy to detect because insiders lack privileged access.",
+        "Terminated employees should retain read-only network access for 30 days to assist with transitions.",
+        "Least Privilege grants all staff administrative access so they can cover for absent coworkers."
+      ],
+      "answerIndex": 0,
+      "explanation": "A Negligent Insider is uneducated on threats or bypasses security for efficiency; insider attacks are easy to launch and hard to detect, terminated employees' access must be revoked immediately, and Least Privilege restricts access to the minimum required."
+    },
+    {
+      "id": "cyber-exam-018",
+      "topic": "Identity Theft",
+      "type": "statement_to_keyword",
+      "question": "Which type of identity theft combines a stolen SSN with fake names, dates of birth, and addresses from multiple sources to build a brand-new identity, making it one of the most sophisticated types?",
+      "choices": [
+        "Identity Cloning & Concealment",
+        "Synthetic Identity Theft",
+        "Child Identity Theft",
+        "Criminal Identity Theft"
+      ],
+      "answerIndex": 1,
+      "explanation": "Synthetic Identity Theft is one of the most sophisticated types, combining a stolen SSN with fabricated personal details from different sources."
+    },
+    {
+      "id": "cyber-exam-019",
+      "topic": "Identity Theft",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about identity theft:",
+      "statements": [
+        "Driver's License Identity Theft is considered the most dangerous type because it causes false medical diagnoses.",
+        "Child Identity Theft often goes undetected for a long time because a minor's SSN is rarely monitored for credit activity."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement I is false because Medical Identity Theft is the most dangerous (Driver's License Identity Theft is the easiest). Statement II is true."
+    },
+    {
+      "id": "cyber-exam-020",
+      "topic": "Identity Theft",
+      "type": "is_true",
+      "question": "Which of the following statements is **TRUE** regarding identity theft laws and types?",
+      "choices": [
+        "The Identity Theft and Assumption Deterrence Act of 1998 only applies to medical record fraud.",
+        "Identity Cloning & Concealment refers specifically to filing fraudulent tax returns using a stolen SSN.",
+        "Criminal Identity Theft occurs when an offender gives a victim's identity upon arrest to escape charges.",
+        "Using public Wi-Fi for online banking is a recommended countermeasure against identity theft."
+      ],
+      "answerIndex": 2,
+      "explanation": "Criminal Identity Theft involves giving a victim's name upon arrest; the 1998 Act broadly defines identity theft as illegal use of someone's identification, Tax Identity Theft targets tax returns, and public Wi-Fi should be avoided for sensitive data."
+    },
+    {
+      "id": "cyber-exam-021",
+      "topic": "Sniffing Fundamentals",
+      "type": "process_order",
+      "question": "Which sequence correctly represents the six steps an attacker follows to hack a network using sniffers?",
+      "choices": [
+        "Determine network topology → Plug into a switch port → Launch ARP spoofing → Identify victim → Divert traffic (MITM) → Extract data",
+        "Plug into a switch port → Identify victim → Determine network topology → Divert traffic (MITM) → Launch ARP spoofing → Extract data",
+        "Plug into a switch port → Determine network topology → Launch ARP spoofing → Identify victim → Divert traffic (MITM) → Extract data",
+        "Plug into a switch port → Determine network topology → Identify victim → Launch ARP spoofing → Divert traffic (MITM) → Extract data"
+      ],
+      "answerIndex": 3,
+      "explanation": "The 6-step sniffing attack workflow is: connect to a switch port, determine network topology, identify the victim's machine, launch ARP spoofing, divert traffic (MITM), and extract sensitive data."
+    },
+    {
+      "id": "cyber-exam-022",
+      "topic": "Sniffing Fundamentals",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about packet sniffing:",
+      "statements": [
+        "A packet sniffer can capture traffic across multiple remote subnets without being connected to those subnets.",
+        "Enabling Promiscuous Mode alone is sufficient to passively sniff all traffic on a Switched Ethernet network."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 3,
+      "explanation": "Both statements are incorrect: a sniffer is limited to its own local subnet, and on Switched Ethernet, plain promiscuous mode alone fails so attackers must use active sniffing."
+    },
+    {
+      "id": "cyber-exam-023",
+      "topic": "Sniffing Fundamentals",
+      "type": "not_true",
+      "question": "Which of the following is **NOT** true when comparing hubs, switches, and sniffing modes?",
+      "choices": [
+        "Passive sniffing actively injects traffic into a switched network and is easy to detect.",
+        "A hub broadcasts line data to every port with no line mapping, making passive sniffing easy.",
+        "A switch inspects each frame's MAC address and forwards data only to the specific destination port.",
+        "Promiscuous mode disables a NIC's default MAC filter so it accepts all packets on its segment."
+      ],
+      "answerIndex": 0,
+      "explanation": "Passive sniffing sends no packets, operates in a common collision domain (hub), and is hard to detect; injecting traffic on a switched network describes active sniffing."
+    },
+    {
+      "id": "cyber-exam-024",
+      "topic": "Sniffing Attacks & Tools",
+      "type": "belongs_to",
+      "question": "Which group of tools is specifically cited in the handout for executing a **DHCP Starvation Attack**?",
+      "choices": [
+        "Wireshark, WinPcap, and Observer Analyzer",
+        "Yersinia, Hyenae, and Gobbler",
+        "Capsa, PRTG Network Monitor, and SolarWinds",
+        "SteelCentral, Wireshark, and Gobbler"
+      ],
+      "answerIndex": 1,
+      "explanation": "The handout specifically lists Yersinia, Hyenae, and Gobbler as tools used for DHCP Starvation attacks, which exhaust a DHCP server's IP pool using spoofed MAC addresses."
+    },
+    {
+      "id": "cyber-exam-025",
+      "topic": "Sniffing Attacks & Tools",
+      "type": "not_true",
+      "question": "Which of the following is **NOT** true about sniffing attacks and tools?",
+      "choices": [
+        "MAC Flooding overwhelms a switch to force it to act like a hub and broadcast traffic to all ports.",
+        "ARP Spoofing exploits ARP's lack of authentication to enable DoS, MITM, and session hijacking.",
+        "DNS Poisoning copies an active client's hardware MAC address onto the attacker's NIC.",
+        "Wireshark uses WinPcap to capture live traffic and supports display filters to refine output."
+      ],
+      "answerIndex": 2,
+      "explanation": "Copying an active client's MAC address describes MAC Spoofing (MAC Duplicating), whereas DNS Poisoning manipulates DNS table entries to substitute a false IP address for a domain name."
+    },
+    {
+      "id": "cyber-exam-026",
+      "topic": "Sniffing Attacks & Tools",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** among the packet capture and network analysis tools listed in the handout?",
+      "choices": [
+        "SteelCentral Packet Analyzer",
+        "Capsa Network Analyzer",
+        "PRTG Network Monitor",
+        "Hyenae"
+      ],
+      "answerIndex": 3,
+      "explanation": "SteelCentral Packet Analyzer, Capsa Network Analyzer, and PRTG Network Monitor are network analysis/sniffing tools listed alongside Wireshark, whereas Hyenae is a DHCP Starvation attack tool."
+    },
+    {
+      "id": "cyber-exam-027",
+      "topic": "Sniffing Countermeasures",
+      "type": "analogy",
+      "question": "Complete the analogy based on recommended secure protocol replacements:\n`Telnet` :: `SSH` :: `SNMPv1 / SNMPv2` :: _____",
+      "choices": [
+        "`SNMPv3`",
+        "`HTTPS`",
+        "`SFTP`",
+        "`IPv6`"
+      ],
+      "answerIndex": 0,
+      "explanation": "Just as SSH securely replaces Telnet, SNMPv3 is the recommended secure replacement for SNMPv1 and SNMPv2."
+    },
+    {
+      "id": "cyber-exam-028",
+      "topic": "Sniffing Countermeasures",
+      "type": "belongs_to",
+      "question": "Which countermeasure directly belongs to defending against **MAC Spoofing** according to the handout?",
+      "choices": [
+        "Using POP2 or POP3 instead of POP",
+        "Disabling SSID broadcasting on wireless access points",
+        "Retrieving MAC addresses directly from NICs instead of the OS and using MAC filtering on routers",
+        "Replacing hubs with switches"
+      ],
+      "answerIndex": 2,
+      "explanation": "To defend specifically against MAC Spoofing, the handout recommends retrieving MAC addresses directly from NICs rather than the OS and implementing MAC filtering on routers."
+    }
   ]
 }

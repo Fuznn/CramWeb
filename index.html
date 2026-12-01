@@ -61,6 +61,20 @@
               </svg>
               <span>Keywords</span>
             </button>
+            <button
+              type="button"
+              id="mode-exam-btn"
+              class="mode-btn"
+              role="tab"
+              aria-selected="false"
+              data-mode="exam"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 11l3 3L22 4" />
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+              </svg>
+              <span>Mock Exam</span>
+            </button>
           </div>
 
           <!-- Theme Toggle -->
@@ -118,6 +132,10 @@
           <div class="empty-feature-item">
             <span class="feature-label">Keyword Cheat Sheet</span>
             <span class="feature-text">Instant live search, topic jump pills, blur self-test mode, and hallway-cram flagging.</span>
+          </div>
+          <div class="empty-feature-item">
+            <span class="feature-label">Mock Exam Simulator</span>
+            <span class="feature-text">7 exam formats, instant or timed exam grading, topic &amp; format analytics, and missed-only retakes.</span>
           </div>
         </div>
       </section>
@@ -331,6 +349,252 @@
           <h3 class="state-title">No matching keywords</h3>
           <p class="state-desc" id="kw-empty-filter-desc">Try adjusting your search query or turning off the Flagged Only filter.</p>
           <button type="button" id="kw-clear-filters-btn" class="btn btn-ghost">Clear Filters</button>
+        </div>
+      </section>
+
+      <!-- MODE 3: MOCK EXAM -->
+      <section id="view-exam" class="study-view" hidden aria-label="Mock Exam Mode">
+        <!-- Empty State (0 mock exam questions for this subject) -->
+        <div id="exam-empty" class="state-card" hidden>
+          <div class="empty-illustration" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="12" y="10" width="40" height="44" rx="4" />
+              <path d="M22 22h20M22 32h20M22 42h12" />
+            </svg>
+          </div>
+          <h2 class="state-title">No mock exam questions yet</h2>
+          <p class="state-desc">
+            This subject does not have any mock exam questions yet. Switch to <strong>Anki</strong> or <strong>Keywords</strong> to review its deck.
+          </p>
+          <div class="complete-actions">
+            <button type="button" id="exam-empty-to-anki-btn" class="btn btn-primary">Study Anki Cards</button>
+            <button type="button" id="exam-empty-to-kw-btn" class="btn btn-ghost">Open Keyword Sheet</button>
+          </div>
+        </div>
+
+        <!-- Pre-Exam Setup / Lobby -->
+        <div id="exam-setup" class="exam-setup" hidden>
+          <div class="exam-setup-card">
+            <div class="exam-setup-header">
+              <div>
+                <span class="card-label">MOCK EXAM SIMULATOR</span>
+                <h2 class="exam-setup-title" id="exam-setup-title">Configure Your Exam</h2>
+                <p class="exam-setup-sub" id="exam-setup-sub">0 questions available across all topics</p>
+              </div>
+              <div id="exam-history-summary" class="exam-history-strip" hidden>
+                <div class="exam-history-stat">
+                  <span class="exam-history-label">Best</span>
+                  <strong class="exam-history-val" id="exam-best-score">—</strong>
+                </div>
+                <div class="exam-history-stat">
+                  <span class="exam-history-label">Last</span>
+                  <strong class="exam-history-val" id="exam-last-score">—</strong>
+                </div>
+                <div class="exam-history-stat">
+                  <span class="exam-history-label">Attempts</span>
+                  <strong class="exam-history-val" id="exam-attempts-count">0</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="exam-config-grid">
+              <!-- Topic Filter -->
+              <div class="exam-field">
+                <label for="exam-topic-filter" class="exam-field-label">Topic Filter</label>
+                <select id="exam-topic-filter" class="select-control exam-select-full">
+                  <option value="all">All Topics</option>
+                </select>
+              </div>
+
+              <!-- Question Count -->
+              <div class="exam-field">
+                <span class="exam-field-label">Question Count</span>
+                <div class="segmented-group" id="exam-count-group" role="group" aria-label="Question count">
+                  <button type="button" class="seg-btn" data-count="10">10</button>
+                  <button type="button" class="seg-btn is-active" data-count="20">20</button>
+                  <button type="button" class="seg-btn" data-count="all">All</button>
+                </div>
+              </div>
+
+              <!-- Grading Mode -->
+              <div class="exam-field">
+                <span class="exam-field-label">Feedback Mode</span>
+                <div class="segmented-group" id="exam-mode-group" role="group" aria-label="Exam feedback mode">
+                  <button type="button" class="seg-btn is-active" data-exam-mode="instant">Instant Feedback</button>
+                  <button type="button" class="seg-btn" data-exam-mode="exam">Exam Mode</button>
+                </div>
+                <p class="exam-field-hint" id="exam-mode-hint">Shows the correct answer and explanation immediately after each choice.</p>
+              </div>
+
+              <!-- Countdown Timer -->
+              <div class="exam-field">
+                <label for="exam-timer-select" class="exam-field-label">Countdown Timer</label>
+                <select id="exam-timer-select" class="select-control exam-select-full">
+                  <option value="0">Off (Untimed)</option>
+                  <option value="auto">Auto (1 min / question)</option>
+                  <option value="600">10 minutes</option>
+                  <option value="900">15 minutes</option>
+                  <option value="1200">20 minutes</option>
+                  <option value="1800">30 minutes</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="exam-setup-toggles">
+              <label class="toggle-chip" for="exam-shuffle-toggle">
+                <input type="checkbox" id="exam-shuffle-toggle" checked />
+                <span class="toggle-track" aria-hidden="true"></span>
+                <span>Shuffle Questions &amp; Choices</span>
+              </label>
+
+              <button type="button" id="exam-retake-last-missed-btn" class="btn btn-ghost btn-sm" hidden>
+                Practice Last Missed (<span id="exam-last-missed-count">0</span>)
+              </button>
+            </div>
+
+            <div class="exam-setup-actions">
+              <button type="button" id="exam-start-btn" class="btn btn-primary btn-exam-start">
+                Start Mock Exam
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Exam Stage -->
+        <div id="exam-stage" class="exam-stage" hidden>
+          <!-- Top Exam Status Bar -->
+          <div class="progress-panel exam-progress-panel">
+            <div class="progress-header">
+              <div class="exam-status-left">
+                <span id="exam-counter" class="progress-counter">Question 1 of 20</span>
+                <span id="exam-mode-pill" class="status-badge">Instant</span>
+              </div>
+              <div class="exam-status-right">
+                <span id="exam-timer-display" class="exam-timer-pill" hidden>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                  <span id="exam-timer-text">15:00</span>
+                </span>
+                <button type="button" id="exam-finish-early-btn" class="btn btn-ghost btn-xs">Finish</button>
+                <button type="button" id="exam-quit-btn" class="btn btn-ghost btn-xs btn-danger-ghost">Exit</button>
+              </div>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="exam-progress-bar">
+              <div class="progress-seg seg-exam-correct" id="exam-prog-correct" style="width: 0%"></div>
+              <div class="progress-seg seg-exam-wrong" id="exam-prog-wrong" style="width: 0%"></div>
+              <div class="progress-seg seg-exam-answered" id="exam-prog-answered" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <!-- Question Card -->
+          <article class="exam-card" id="exam-question-card">
+            <div class="exam-card-header">
+              <div class="exam-badges">
+                <span id="exam-q-num-badge" class="exam-q-num">Q1</span>
+                <span id="exam-topic-badge" class="topic-badge">Topic</span>
+              </div>
+              <span id="exam-format-badge" class="exam-format-badge">Format</span>
+            </div>
+
+            <div class="exam-card-body">
+              <div id="exam-question-stem" class="exam-question-stem"></div>
+
+              <!-- Statement I & II Block (for two_statements) -->
+              <div id="exam-statements-box" class="exam-statements-box" hidden>
+                <div class="exam-statement-row">
+                  <span class="exam-statement-tag">Statement I</span>
+                  <div id="exam-statement-1" class="exam-statement-text"></div>
+                </div>
+                <div class="exam-statement-row">
+                  <span class="exam-statement-tag">Statement II</span>
+                  <div id="exam-statement-2" class="exam-statement-text"></div>
+                </div>
+              </div>
+
+              <!-- 4 Multiple Choice Options -->
+              <div id="exam-choices-list" class="exam-choices-list" role="radiogroup" aria-label="Answer choices"></div>
+
+              <!-- Instant Feedback Explanation Box -->
+              <div id="exam-instant-feedback" class="exam-feedback-box" hidden>
+                <div class="exam-feedback-header" id="exam-feedback-status"></div>
+                <div class="exam-feedback-body" id="exam-feedback-explanation"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bottom Navigation Dock -->
+          <div class="exam-nav-dock" id="exam-nav-dock">
+            <button type="button" id="exam-prev-btn" class="btn btn-ghost">← Prev</button>
+            <span id="exam-answered-indicator" class="exam-answered-indicator">0 / 20 answered</span>
+            <button type="button" id="exam-next-btn" class="btn btn-primary">
+              <span>Next →</span>
+              <kbd>Enter</kbd>
+            </button>
+          </div>
+
+          <!-- Desktop Keyboard Legend -->
+          <div class="shortcut-bar" aria-label="Mock exam keyboard shortcuts">
+            <span><kbd>A</kbd>–<kbd>D</kbd> or <kbd>1</kbd>–<kbd>4</kbd> Select Option</span>
+            <span><kbd>Enter</kbd> / <kbd>→</kbd> Next</span>
+            <span id="exam-shortcut-prev"><kbd>←</kbd> Previous</span>
+          </div>
+        </div>
+
+        <!-- Results & Review Screen -->
+        <div id="exam-results" class="exam-results" hidden>
+          <!-- Hero Score Card -->
+          <div class="exam-results-hero">
+            <div class="exam-score-ring-wrap">
+              <div class="exam-score-pct" id="exam-res-pct">0%</div>
+              <div class="exam-score-fraction" id="exam-res-fraction">0 / 0 correct</div>
+            </div>
+            <div class="exam-results-meta">
+              <div class="exam-results-badges">
+                <span id="exam-res-verdict" class="status-badge">Completed</span>
+                <span id="exam-res-new-best" class="exam-new-best-badge" hidden>New Best!</span>
+              </div>
+              <h2 class="exam-results-title" id="exam-res-title">Mock Exam Complete</h2>
+              <p class="exam-results-sub" id="exam-res-sub"></p>
+              <div class="exam-results-actions">
+                <button type="button" id="exam-retake-missed-btn" class="btn btn-primary" hidden>
+                  Retake Missed Only
+                </button>
+                <button type="button" id="exam-new-session-btn" class="btn btn-ghost">
+                  New Exam Setup
+                </button>
+                <button type="button" id="exam-retake-all-btn" class="btn btn-ghost">
+                  Retake Same Set
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accuracy Breakdowns -->
+          <div class="exam-breakdowns-grid">
+            <div class="exam-breakdown-card">
+              <h3 class="exam-breakdown-title">Accuracy by Topic</h3>
+              <div id="exam-breakdown-topics" class="exam-breakdown-list"></div>
+            </div>
+            <div class="exam-breakdown-card">
+              <h3 class="exam-breakdown-title">Accuracy by Question Format</h3>
+              <div id="exam-breakdown-types" class="exam-breakdown-list"></div>
+            </div>
+          </div>
+
+          <!-- Question Review List -->
+          <div class="exam-review-section">
+            <div class="exam-review-header">
+              <h3 class="exam-review-heading">Answer Review &amp; Explanations</h3>
+              <div class="segmented-group segmented-sm" id="exam-review-filter" role="group" aria-label="Filter reviewed questions">
+                <button type="button" class="seg-btn is-active" data-review-filter="all">All</button>
+                <button type="button" class="seg-btn" data-review-filter="missed">Missed</button>
+                <button type="button" class="seg-btn" data-review-filter="correct">Correct</button>
+              </div>
+            </div>
+            <div id="exam-review-list" class="exam-review-list"></div>
+          </div>
         </div>
       </section>
     </main>

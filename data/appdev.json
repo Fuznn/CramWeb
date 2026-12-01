@@ -478,5 +478,415 @@
       "definition": "A **developer with appropriate repository privileges** in Pull-Based Development who examines pull requests, integrates them into their own clone, and makes the final commit.",
       "examTip": "High-probability identification question term from Figure 2."
     }
+  ],
+  "mockExam": [
+    {
+      "id": "appdev-exam-001",
+      "topic": "Software Quality Assurance",
+      "type": "statement_to_keyword",
+      "question": "Which SQA driver refers to the **higher long-term development and maintenance costs** caused by producing poor-quality software?",
+      "choices": [
+        "Software Certification",
+        "Technical Debt",
+        "Ethical Codes of Practice",
+        "Reputation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Technical Debt is the higher long-term development and maintenance cost incurred by poor-quality software, negatively affecting organizations that must maintain the system over time."
+    },
+    {
+      "id": "appdev-exam-002",
+      "topic": "Software Quality Assurance",
+      "type": "not_true",
+      "question": "Which of the following statements is **NOT true** about Software Quality and Software Quality Assurance (SQA)?",
+      "choices": [
+        "Software Quality is the degree to which a software product meets its gathered requirements.",
+        "SQA is a planned set of activities that define and assess the adequacy of software processes.",
+        "Ethical Codes of Practice only apply when a system is covered by certification or legislation.",
+        "SQA covers defect prevention, defect detection, defect removal, and defect containment."
+      ],
+      "answerIndex": 2,
+      "explanation": "Ethical Codes of Practice specifically apply when a software system is not covered by certification or legislation and is not necessarily business- or safety-critical, reflecting engineers' moral obligation to prevent harmful bugs."
+    },
+    {
+      "id": "appdev-exam-003",
+      "topic": "Software Quality Assurance",
+      "type": "odd_one_out",
+      "question": "Which of the following does **NOT** belong to the four (4) defect-related activities of Software Quality Assurance?",
+      "choices": [
+        "Defect prevention",
+        "Defect detection",
+        "Defect containment",
+        "Defect certification"
+      ],
+      "answerIndex": 3,
+      "explanation": "The four defect-related activities in SQA are defect prevention, defect detection, defect removal, and defect containment; defect certification is not one of them."
+    },
+    {
+      "id": "appdev-exam-004",
+      "topic": "Software Quality Assurance",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Reputation** :: **Client/customer trust** :: **Legality** :: _____",
+      "choices": [
+        "Proving the system poses no risk to users",
+        "Reducing long-term maintenance costs",
+        "Providing evidence for software certification",
+        "Fulfilling a moral obligation without legislation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reputation protects client and customer trust from bugs, whereas Legality meets legal obligations to prove the software system poses no risk to users."
+    },
+    {
+      "id": "appdev-exam-005",
+      "topic": "Prototyping & Models",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about Software Prototyping:",
+      "statements": [
+        "Software prototypes display a product's functionality without necessarily holding the exact logic of the original software.",
+        "Throwaway prototypes are reused and altered across test cycles until they evolve into the end product."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement I is correct because prototypes display functionality without requiring the final software's exact logic. Statement II is incorrect because reusing and altering a prototype into the end product describes evolutionary prototyping, whereas throwaway prototypes are discarded."
+    },
+    {
+      "id": "appdev-exam-006",
+      "topic": "Prototyping & Models",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Throwaway Prototyping** :: **Low-Fidelity Prototyping** :: **Evolutionary Prototyping** :: _____",
+      "choices": [
+        "Paper-Based Prototyping",
+        "Wireframing",
+        "High-Fidelity Prototyping",
+        "Prototype Fidelity"
+      ],
+      "answerIndex": 2,
+      "explanation": "Throwaway prototyping pairs naturally with low-fidelity prototypes in early design stages, while evolutionary prototyping pairs naturally with high-fidelity prototypes built with programming code and IDEs."
+    },
+    {
+      "id": "appdev-exam-007",
+      "topic": "Prototyping & Models",
+      "type": "belongs_to",
+      "question": "Which of the following belongs to the **low-fidelity UI wireframing tools** cited in the handout?",
+      "choices": [
+        "Gerrit",
+        "Balsamiq Wireframes",
+        "CodeFlow",
+        "Fagan Inspection"
+      ],
+      "answerIndex": 1,
+      "explanation": "The four low-fidelity UI wireframing tools cited in the handout are Balsamiq Wireframes, Axure, MockFlow, and Adobe XD; Gerrit and CodeFlow are modern code review tools."
+    },
+    {
+      "id": "appdev-exam-008",
+      "topic": "Prototyping & Models",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** about High-Fidelity Prototyping?",
+      "choices": [
+        "It relies exclusively on hand drawings to explore UI ideas quickly without a computer.",
+        "It is primarily used in early design stages when requirements are still unclear.",
+        "It is always discarded immediately after initial visual appearance checks.",
+        "It is built with programming code and IDEs when developers have a solid understanding of what to build and need to test with actual users."
+      ],
+      "answerIndex": 3,
+      "explanation": "High-fidelity prototypes are built with programming code and IDEs once developers have a solid understanding of what to build and need to test with actual users, such as in evolutionary prototyping."
+    },
+    {
+      "id": "appdev-exam-009",
+      "topic": "Software Review & Inspection",
+      "type": "statement_to_keyword",
+      "question": "What term refers to **anything documented and stored during the software development process**, such as requirements documents, source code, user documentation, and test plans?",
+      "choices": [
+        "Software Artifacts",
+        "Version Repositories",
+        "High-Fidelity Prototypes",
+        "Pull Requests"
+      ],
+      "answerIndex": 0,
+      "explanation": "Software Artifacts are any items documented and stored during software development, including requirements documents, source code, user documentation, and test plans/cases."
+    },
+    {
+      "id": "appdev-exam-010",
+      "topic": "Software Review & Inspection",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** regarding why Software Inspections are necessary alongside automated software testing?",
+      "choices": [
+        "Software inspections require artifacts to be complete and fully executable before review.",
+        "Non-executable artifacts such as requirements and design documents cannot be tested by machines and must be reviewed by humans.",
+        "Software testing is only used for requirements documents, while inspection is only used for source code.",
+        "Adding quality after development is more cost-effective than building quality in during development."
+      ],
+      "answerIndex": 1,
+      "explanation": "Requirements, design, and other non-executable artifacts cannot be tested by machines, so human inspection is necessary and allows analyzing artifacts without requiring them to be complete or executable."
+    },
+    {
+      "id": "appdev-exam-011",
+      "topic": "Software Review & Inspection",
+      "type": "odd_one_out",
+      "question": "Which of the following is **NOT** one of the three (3) factors listed as influencing the effectiveness of Software Inspection?",
+      "choices": [
+        "Expertise and experience of the inspectors",
+        "Adequate preparation and speed of the inspection",
+        "Availability of automated IDE code analysis tools",
+        "Compliance to the inspection process"
+      ],
+      "answerIndex": 2,
+      "explanation": "The three factors influencing Software Inspection effectiveness are inspector expertise and experience, adequate preparation and inspection speed, and compliance to the inspection process."
+    },
+    {
+      "id": "appdev-exam-012",
+      "topic": "Software Review & Inspection",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about Software Review & Inspection:",
+      "statements": [
+        "Software testing and software inspection are the two commonly used methods to detect defects in software.",
+        "The main objective of software inspection is to build quality into the software product during development, which is more cost-effective than adding it later."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct: software testing and software inspection are the two commonly used defect-detection methods, and inspection's main objective is to cost-effectively build quality in during development."
+    },
+    {
+      "id": "appdev-exam-013",
+      "topic": "Fagan Inspection",
+      "type": "process_order",
+      "question": "Which sequence shows the **seven (7) activities of the Fagan Inspection process** in the exact order given in the handout?",
+      "choices": [
+        "Planning -> Preparation -> Overview -> Inspection Meeting -> Rework -> Process Improvement -> Follow-up",
+        "Overview -> Planning -> Preparation -> Inspection Meeting -> Process Improvement -> Rework -> Follow-up",
+        "Planning -> Overview -> Preparation -> Inspection Meeting -> Rework -> Follow-up -> Process Improvement",
+        "Planning -> Overview -> Preparation -> Inspection Meeting -> Process Improvement -> Rework -> Follow-up"
+      ],
+      "answerIndex": 3,
+      "explanation": "The seven Fagan Inspection activities occur in the order: Planning, Overview, Preparation, Inspection Meeting, Process Improvement, Rework, and Follow-up."
+    },
+    {
+      "id": "appdev-exam-014",
+      "topic": "Fagan Inspection",
+      "type": "not_true",
+      "question": "Which of the following statements is **NOT true** about the Fagan Inspection Methodology?",
+      "choices": [
+        "It requires formal inspection by experts independent of the author.",
+        "During the Inspection Meeting, the core emphasis is to design and finalize solutions for every defect found.",
+        "Its two objectives are to identify and remove errors in software products and identify systematic defects in the processes used to create them.",
+        "During Follow-up, the Moderator verifies that the author resolved all defects and investigations."
+      ],
+      "answerIndex": 1,
+      "explanation": "During a Fagan Inspection Meeting, the emphasis is strictly on identifying as many possible defects—NOT solutions; fixing defects happens later during Rework."
+    },
+    {
+      "id": "appdev-exam-015",
+      "topic": "Fagan Inspection",
+      "type": "belongs_to",
+      "question": "Which pair of roles belongs **exclusively** to the four (4) inspector roles of the **Fagan Inspection** process (and not to Structured Walkthrough)?",
+      "choices": [
+        "Reader and Tester",
+        "Scribe and Review Leader",
+        "Integrator and Verifier",
+        "Review Audience and Scribe"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fagan Inspection's four roles are Moderator, Author, Reader, and Tester, whereas Review Leader, Scribe, and Review Audience belong to a Structured Walkthrough."
+    },
+    {
+      "id": "appdev-exam-016",
+      "topic": "Fagan Inspection",
+      "type": "analogy",
+      "question": "Complete the analogy based on the four (4) types of Fagan Inspection Meetings:\n**Design Inspection** :: **Verifies design against requirements** :: **Test Plan Inspection** :: _____",
+      "choices": [
+        "Verifies source code against design only",
+        "Confirms requirements are correct",
+        "Performs root cause analysis on systemic process defects",
+        "Confirms test cases can verify design and requirements"
+      ],
+      "answerIndex": 3,
+      "explanation": "Just as Design Inspection verifies design against requirements, Test Plan Inspection finds test plan/case defects and confirms that test cases can verify both design and requirements."
+    },
+    {
+      "id": "appdev-exam-017",
+      "topic": "Structured Walkthrough",
+      "type": "statement_to_keyword",
+      "question": "In a Structured Walkthrough, which role is responsible for **recording errors, decisions, and action items** during Step 6?",
+      "choices": [
+        "Review Leader",
+        "Moderator",
+        "Scribe",
+        "Reader"
+      ],
+      "answerIndex": 2,
+      "explanation": "In a Structured Walkthrough, the Scribe records errors, decisions, and action items, whereas the Review Leader chairs the meeting and the Author walks through the deliverable."
+    },
+    {
+      "id": "appdev-exam-018",
+      "topic": "Structured Walkthrough",
+      "type": "process_order",
+      "question": "Which sequence correctly orders the **first five (5) steps** of a Structured Walkthrough?",
+      "choices": [
+        "Author schedules meeting -> Author circulates deliverable -> Reviewers familiarize themselves -> Author walks through deliverable -> Review leader chairs meeting",
+        "Author circulates deliverable -> Author schedules meeting -> Reviewers familiarize themselves -> Review leader chairs meeting -> Author walks through deliverable",
+        "Review leader chairs meeting -> Author circulates deliverable -> Author schedules meeting -> Reviewers familiarize themselves -> Author walks through deliverable",
+        "Author circulates deliverable -> Reviewers familiarize themselves -> Author schedules meeting -> Review leader chairs meeting -> Author walks through deliverable"
+      ],
+      "answerIndex": 1,
+      "explanation": "Steps 1 to 5 of a Structured Walkthrough are: (1) Author circulates deliverable, (2) Author schedules meeting, (3) Reviewers familiarize themselves, (4) Review leader chairs meeting, and (5) Author walks through and explains each section."
+    },
+    {
+      "id": "appdev-exam-019",
+      "topic": "Structured Walkthrough",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about a Structured Walkthrough:",
+      "statements": [
+        "In a Structured Walkthrough, the Review Leader circulates the deliverable, schedules the meeting, and explains each section to the audience.",
+        "The two objectives of a Structured Walkthrough are to get feedback on the quality of the document or code and to familiarize the review audience with the author's work."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement I is incorrect because the Author circulates the deliverable, schedules the meeting, and explains each section, while the Review Leader chairs the meeting. Statement II accurately states the two objectives of a Structured Walkthrough."
+    },
+    {
+      "id": "appdev-exam-020",
+      "topic": "Structured Walkthrough",
+      "type": "not_true",
+      "question": "Which of the following is **NOT true** about a Structured Walkthrough?",
+      "choices": [
+        "It includes a formal Process Improvement phase where independent experts perform root cause analysis on systemic process defects.",
+        "If a second review is needed after the author addresses agreed items, the process loops back to Step 1.",
+        "The deliverable is circulated for reviewer sign-off before the author or project leader stores the comments and sign-offs.",
+        "Its four roles are Review Leader, Author, Scribe, and Review Audience."
+      ],
+      "answerIndex": 0,
+      "explanation": "The formal Process Improvement phase with root cause analysis by independent experts is part of Fagan Inspection, not a Structured Walkthrough."
+    },
+    {
+      "id": "appdev-exam-021",
+      "topic": "Code Review Techniques",
+      "type": "two_statements",
+      "question": "Evaluate the following statements about Code Review Techniques:",
+      "statements": [
+        "Tool-Driven Code Review requires developers to explicitly invoke manual walkthroughs to detect broad security and maintainability flaws.",
+        "In Developer-Driven Code Review, developers first evaluate the program against specific goals and only afterward understand its implementation and design."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 3,
+      "explanation": "Statement I is incorrect because tool-driven code review uses automated analysis (often built into IDEs without explicit invocation) to flag localized issues. Statement II reverses the two-step developer-driven process, which requires understanding the program first and evaluating it second."
+    },
+    {
+      "id": "appdev-exam-022",
+      "topic": "Code Review Techniques",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Tool-Driven Code Review** :: **Localized issues (e.g., unused or uninitialized variables)** :: **Developer-Driven Code Review** :: _____",
+      "choices": [
+        "Hand-drawn user interface sketches",
+        "Hard-to-automate properties like security and maintainability",
+        "Gatekeeping commits in a central version repository",
+        "Recording errors and action items during a walkthrough"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tool-driven code review uses automated analysis for localized issues within a single method or class, whereas developer-driven code review manually checks hard-to-automate properties like security and maintainability."
+    },
+    {
+      "id": "appdev-exam-023",
+      "topic": "Code Review Techniques",
+      "type": "is_true",
+      "question": "Which statement is **TRUE** about Code Reviewing and its two defect-identification families?",
+      "choices": [
+        "Code reviewing can only focus on enforcing coding standards and never on finding defects.",
+        "Tool-driven automated code analysis is completely independent of the underlying programming language.",
+        "Developer-driven code review is a manual pre-deployment review that follows a two-step process: understand first, then evaluate.",
+        "Tool-driven code review always requires a face-to-face meeting before IDE warnings can appear."
+      ],
+      "answerIndex": 2,
+      "explanation": "Developer-driven code review is performed manually before deployment by first understanding the program's implementation and design, and then evaluating it against goals like security and maintainability."
+    },
+    {
+      "id": "appdev-exam-024",
+      "topic": "Code Review Techniques",
+      "type": "belongs_to",
+      "question": "Which of the following examples belongs to the type of defects typically flagged by **Tool-Driven Code Review** (automated source code analysis)?",
+      "choices": [
+        "Systemic defects in an organization's inspection process",
+        "Unclear user flows in early-stage requirements documents",
+        "Broad architectural maintainability and security flaws",
+        "Unused or uninitialized variables localized in a single method or class"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tool-driven code review (often built into IDEs) uses automated analysis to flag localized issues within a single method or class, such as unused or uninitialized variables."
+    },
+    {
+      "id": "appdev-exam-025",
+      "topic": "Modern Code Review",
+      "type": "statement_to_keyword",
+      "question": "In **Pull-Based Development**, what is the privileged developer who examines pull requests, integrates them into their own clone, and makes the final commit called?",
+      "choices": [
+        "Moderator",
+        "Scribe",
+        "Reader",
+        "Integrator"
+      ],
+      "answerIndex": 3,
+      "explanation": "In Pull-Based Development, an Integrator is a developer with appropriate repository privileges who examines pull requests, integrates accepted changes into their own clone, and makes the final commit."
+    },
+    {
+      "id": "appdev-exam-026",
+      "topic": "Modern Code Review",
+      "type": "process_order",
+      "question": "Which sequence correctly represents the **Tool-Driven Modern Code Review** workflow using a repository gatekeeper like **Gerrit** or **CodeFlow**?",
+      "choices": [
+        "Developer checks out version & edits -> Change submitted for review (often on push) -> Pool of reviewers reviews patch -> Verifier tests and commits accepted patch",
+        "Developer clones repo & edits -> Submits pull request -> Pool of reviewers commits directly -> Verifier checks out version",
+        "Verifier tests patch -> Developer checks out version & edits -> Pool of reviewers reviews patch -> Change submitted on push",
+        "Developer checks out version & edits -> Integrator merges into local clone -> Verifier creates pull request -> Pool of reviewers commits patch"
+      ],
+      "answerIndex": 0,
+      "explanation": "In Tool-Driven Modern Code Review, a developer checks out and edits code, submits the change (often auto-triggered on push) to a pool of reviewers, and once accepted, a verifier tests and commits it to the repository."
+    },
+    {
+      "id": "appdev-exam-027",
+      "topic": "Modern Code Review",
+      "type": "not_true",
+      "question": "Which statement is **NOT true** about Modern Code Review?",
+      "choices": [
+        "It is a lightweight variant of code inspection that does not rely on face-to-face meetings.",
+        "A version repository is a central file storage location storing multiple versions of files accessible by multiple users.",
+        "Pull-Based Development requires dedicated code reviewing tools like Google's Gerrit or Microsoft's CodeFlow to act as commit gatekeepers.",
+        "In Pull-Based Development, developers without direct push privileges submit proposed changes as a pull request."
+      ],
+      "answerIndex": 2,
+      "explanation": "Pull-Based Development specifically does not use dedicated code reviewing tools; Google's Gerrit and Microsoft's CodeFlow are commit gatekeepers used in Tool-Driven Modern Code Review."
+    },
+    {
+      "id": "appdev-exam-028",
+      "topic": "Modern Code Review",
+      "type": "odd_one_out",
+      "question": "Which of the following does **NOT** belong to **Pull-Based Development** in Modern Code Review?",
+      "choices": [
+        "Dedicated commit-gatekeeper tools such as Google's Gerrit or Microsoft's CodeFlow",
+        "Developers without direct push privileges cloning the repository and making changes",
+        "Submitting proposed changes as a pull request",
+        "A privileged integrator examining changes, integrating them into their clone, and committing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dedicated commit-gatekeeper tools like Gerrit and CodeFlow belong to Tool-Driven Modern Code Review, whereas Pull-Based Development operates without dedicated code reviewing tools."
+    }
   ]
 }

@@ -541,5 +541,415 @@
       "definition": "An **excuse** for committing fraud or an **intention to \"undo\"** the fraud in the future.",
       "examTip": "Look for keywords **excuse** or **intention to undo** on exams."
     }
+  ],
+  "mockExam": [
+    {
+      "id": "softwen1-exam-001",
+      "topic": "Use Cases & CRUD",
+      "type": "process_order",
+      "question": "What is the correct sequence of the 4 steps in the **CRUD technique** for validating and refining use cases?",
+      "choices": [
+        "Verify C/R/U/D coverage → Identify all domain classes → Clarify integrated application ownership → Add overlooked use cases and stakeholders",
+        "Identify all domain classes → Verify each class has create, update, read/report, and delete/archive use cases → Add any overlooked use cases and identify stakeholders → Clarify which integrated application adds/maintains vs. merely uses the data",
+        "Identify all domain classes → Clarify integrated application ownership → Verify each class has C/R/U/D use cases → Add overlooked use cases and stakeholders",
+        "Add overlooked use cases and stakeholders → Identify all domain classes → Verify each class has C/R/U/D use cases → Clarify integrated application ownership"
+      ],
+      "answerIndex": 1,
+      "explanation": "The CRUD technique starts by identifying all domain classes, then verifying each has create, update, read/report, and delete/archive use cases, adding any overlooked use cases with their stakeholders, and finally clarifying data ownership in integrated applications."
+    },
+    {
+      "id": "softwen1-exam-002",
+      "topic": "Use Cases & CRUD",
+      "type": "process_order",
+      "question": "Which sequence correctly shows how the **CRUD technique** is applied alongside the **user goal technique** to address missing coverage for a domain class like `Sale`?",
+      "choices": [
+        "Add missing `Sale` use cases → Build the CRUD matrix → Apply the user goal technique → Identify domain classes",
+        "Build the CRUD matrix → Apply the user goal technique → Clarify integrated app ownership → Check `Sale` for missing `C`, `U`, or `D` entries",
+        "Apply the user goal technique → Remove the `Sale` class → Summarize remaining classes in a CRUD matrix → Add stakeholders",
+        "Identify initial use cases with the user goal technique → Cross-check them against domain classes in a CRUD matrix → Spot missing `C`, `U`, or `D` entries for `Sale` → Add the missing use cases and identify stakeholders"
+      ],
+      "answerIndex": 3,
+      "explanation": "CRUD is most useful as a cross-check on use cases already identified via the user goal technique; mapping them in a CRUD matrix exposes missing `C`, `U`, or `D` entries for a class like `Sale` so the missing use cases and stakeholders can be added."
+    },
+    {
+      "id": "softwen1-exam-003",
+      "topic": "Use Cases & CRUD",
+      "type": "not_true",
+      "question": "Which of the following statements is **NOT true** about the **CRUD technique**?",
+      "choices": [
+        "It is best used as a standalone replacement for the user goal technique.",
+        "`CRUD` stands for Create, Read (or Report), Update, and Delete.",
+        "It can summarize all use cases and domain classes in a matrix using `C`, `R`, `U`, and `D` cells.",
+        "In integrated applications, it requires clarifying which application adds/maintains data versus which merely uses it."
+      ],
+      "answerIndex": 0,
+      "explanation": "The CRUD technique is most useful as a cross-check alongside the user goal technique, not as a standalone replacement."
+    },
+    {
+      "id": "softwen1-exam-004",
+      "topic": "Use Cases & CRUD",
+      "type": "statement_to_keyword",
+      "question": "Which term refers to a summary mapping **use cases to domain classes** with `C`, `R`, `U`, or `D` cells to show the connection between use cases and data and expose missing use cases?",
+      "choices": [
+        "User Goal Technique",
+        "Domain Model Class Diagram",
+        "CRUD Table (Matrix)",
+        "System Sequence Diagram"
+      ],
+      "answerIndex": 2,
+      "explanation": "A CRUD table (matrix) maps use cases to domain classes using `C`, `R`, `U`, and `D` cells to show data-process connections and reveal missing use cases."
+    },
+    {
+      "id": "softwen1-exam-005",
+      "topic": "Integrating Requirements Models",
+      "type": "process_order",
+      "question": "In iterative object-oriented requirements modeling, which sequence best reflects the recommended order for building primary and supporting models?",
+      "choices": [
+        "Build a complete use case diagram and an early, as-complete-as-possible domain model class diagram → Complete detailed use case descriptions, activity diagrams, and SSDs for the current iteration's use cases → Refine and implement remaining domain classes in later iterations",
+        "Complete all detailed use case descriptions and SSDs for the entire system → Build the use case diagram → Defer the domain model class diagram until the final iteration",
+        "Design the database first → Create activity diagrams for every use case → Build the use case diagram → Identify domain classes",
+        "Build iteration-specific SSDs → Refine all domain classes completely → Build the use case diagram to establish total scope"
+      ],
+      "answerIndex": 0,
+      "explanation": "A complete use case diagram and an early, as-complete-as-possible domain model class diagram establish total scope and support database design, while detailed descriptions, activity diagrams, and SSDs are completed per iteration and class refinement waits for later iterations."
+    },
+    {
+      "id": "softwen1-exam-006",
+      "topic": "Integrating Requirements Models",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Use Case Diagram** :: **Process** :: **Class Diagram** :: _____",
+      "choices": [
+        "Minor dependencies",
+        "Information",
+        "Iteration-specific detail",
+        "Internal documentation"
+      ],
+      "answerIndex": 1,
+      "explanation": "In object-oriented requirements modeling, the use case diagram captures the new system's process, whereas the class diagram captures information about the new system."
+    },
+    {
+      "id": "softwen1-exam-007",
+      "topic": "Integrating Requirements Models",
+      "type": "two_statements",
+      "question": "Evaluate the following two statements regarding object-oriented requirements models:",
+      "statements": [
+        "In the relationships diagram among OO requirements models, a **solid arrow** represents major dependencies and a **dashed arrow** represents minor dependencies.",
+        "Because development is iterative, teams should defer building the overall domain model class diagram until the final iteration."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement I is correct because solid arrows show major dependencies and dashed arrows show minor dependencies. Statement II is incorrect because the domain model class diagram is a special case that should be as complete as possible early in the project."
+    },
+    {
+      "id": "softwen1-exam-008",
+      "topic": "Integrating Requirements Models",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** among models that only need to be completed for use cases in a **specific iteration** (and must stay consistent with a particular use case's steps)?",
+      "choices": [
+        "Detailed use case descriptions",
+        "Activity diagrams",
+        "System sequence diagrams (SSDs)",
+        "Complete use case diagram"
+      ],
+      "answerIndex": 3,
+      "explanation": "Detailed use case descriptions, activity diagrams, and SSDs are iteration-specific supporting models that must stay consistent with a use case's steps, whereas a complete use case diagram should be built early to establish total scope."
+    },
+    {
+      "id": "softwen1-exam-009",
+      "topic": "Systems Analysis vs. Design",
+      "type": "process_order",
+      "question": "Which sequence correctly represents the sequential flow and handoff across development stages (including within an iterative project)?",
+      "choices": [
+        "Systems design (determine solutions) → Systems analysis (specify requirements) → Document results → Implementation",
+        "Implementation → Systems design (how) → Systems analysis (what) → Design model",
+        "Systems analysis (specify *what* the system should accomplish) → Document analysis outputs as design inputs → Systems design (describe *how* the system will be implemented) → Implementation",
+        "Document design model → Systems analysis (specify requirements) → Implementation → Systems design"
+      ],
+      "answerIndex": 2,
+      "explanation": "Even in iterative projects, analysis comes first to specify what the system should accomplish; its documented outputs serve as inputs to design, which describes how to implement the system and provides the starting point for implementation."
+    },
+    {
+      "id": "softwen1-exam-010",
+      "topic": "Systems Analysis vs. Design",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Systems Analysis** :: **What the system should accomplish** :: **Systems Design** :: _____",
+      "choices": [
+        "Which domain classes exist in the CRUD matrix",
+        "Who the primary stakeholders are in the first iteration",
+        "Why the organization needs to replace legacy hardware",
+        "How the resulting information system will actually be implemented"
+      ],
+      "answerIndex": 3,
+      "explanation": "Systems analysis understands and specifies what the new system should accomplish, while systems design describes in detail how the resulting information system will actually be implemented."
+    },
+    {
+      "id": "softwen1-exam-011",
+      "topic": "Systems Analysis vs. Design",
+      "type": "is_true",
+      "question": "Which of the following statements is **TRUE** about **systems design** compared to **systems analysis**?",
+      "choices": [
+        "Design requires more user involvement and less involvement by other system professionals.",
+        "Design is more oriented toward technical issues, requiring less user involvement and more involvement by other system professionals.",
+        "Design must be the first focus of an iteration before analysis begins.",
+        "Design avoids documenting results because only analysis communicates with downstream activities."
+      ],
+      "answerIndex": 1,
+      "explanation": "Because systems design is much more oriented toward technical issues, it requires less user involvement and more involvement by other system professionals."
+    },
+    {
+      "id": "softwen1-exam-012",
+      "topic": "Systems Analysis vs. Design",
+      "type": "belongs_to",
+      "question": "Which pair of models **belongs to** the category of **dual-stage models** that appear as outputs of **both** systems analysis and systems design?",
+      "choices": [
+        "Class diagrams and state machine diagrams",
+        "Use case diagrams and CRUD matrices",
+        "Storyboards and graphical layouts",
+        "Activity diagrams and mock-ups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Class diagrams and state machine diagrams appear as outputs of both systems analysis and systems design."
+    },
+    {
+      "id": "softwen1-exam-013",
+      "topic": "System Design Activities",
+      "type": "process_order",
+      "question": "What is the correct order of the **5 core system design activities**?",
+      "choices": [
+        "Design the database → Describe the environment → Design user interface → Design the application components → Design the software classes and methods",
+        "Describe the environment → Design the application components → Design user interface → Design the database → Design the software classes and methods",
+        "Describe the environment → Design user interface → Design the database → Design the application components → Design the software classes and methods",
+        "Design the application components → Describe the environment → Design the software classes and methods → Design user interface → Design the database"
+      ],
+      "answerIndex": 1,
+      "explanation": "The 5 core system design activities in order are: (1) Describe the environment, (2) Design the application components, (3) Design user interface, (4) Design the database, and (5) Design the software classes and methods."
+    },
+    {
+      "id": "softwen1-exam-014",
+      "topic": "System Design Activities",
+      "type": "process_order",
+      "question": "Which sequence correctly traces how object-oriented models evolve from **analysis** through **design** so programmers can write code?",
+      "choices": [
+        "Programmers write code for methods → Add attribute data types, keys, and indexes → Define domain classes, attributes, and relationships",
+        "Extend SSDs and state-machine diagrams with software-specific elements → Define domain classes and relationships in analysis → Add keys and indexes in design",
+        "Define attribute data types and class methods in analysis → Remove keys and indexes in design → Write code for functions and methods",
+        "Define classes, attributes, and relationships in analysis → Add attribute data types, keys, indexes, and class methods in design → Extend class diagrams, SSDs, and state-machine diagrams with software-specific elements → Programmers write the code for functions and methods"
+      ],
+      "answerIndex": 3,
+      "explanation": "Analysis defines classes, attributes, and relationships; design adds attribute data types, keys, indexes, and class methods and extends class diagrams, SSDs, and state-machine diagrams with software-specific elements so programmers can write the code."
+    },
+    {
+      "id": "softwen1-exam-015",
+      "topic": "System Design Activities",
+      "type": "two_statements",
+      "question": "Evaluate the following two statements about **Describing the Environment** and **Technology Architecture**:",
+      "statements": [
+        "Because the organization controls its technology architecture, the designer of a single system typically has full control over that architecture.",
+        "During design, interacting with external systems requires additional message details such as precise message formats, web/network addresses, communication protocols, security methods, and error detection and recovery."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement I is incorrect because a single system's designer has limited control and seldom controls the organization's technology architecture. Statement II is correct and lists the 5 additional message details required for external systems."
+    },
+    {
+      "id": "softwen1-exam-016",
+      "topic": "System Design Activities",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** among the three complexities hidden by an **application component**?",
+      "choices": [
+        "Size/Scope (from a single class method to an embedded web script)",
+        "Programming languages (traditional functions/procedures vs. OO classes and methods)",
+        "Dumpster diving prevention for discarded printed reports",
+        "Build or buy sourcing (in-house, reused, purchased/toolkit, or external Web services)"
+      ],
+      "answerIndex": 2,
+      "explanation": "An application component hides size/scope, programming languages, and build-or-buy sourcing, whereas preventing dumpster diving is part of discarded output control."
+    },
+    {
+      "id": "softwen1-exam-017",
+      "topic": "System Design Activities",
+      "type": "two_statements",
+      "question": "Evaluate the following two statements about **User Interface Design** and **Database Design**:",
+      "statements": [
+        "Designing the user interface is both an analysis and a design activity, and it reuses and expands **system sequence diagrams (SSDs)** alongside tools like mock-ups, storyboards, graphical layouts, and prototyping.",
+        "Designing the database starts from the **domain class diagram** (typically implemented as a relational database) and addresses technical issues such as performance (response time), security and encryption, physical configuration, and integration with existing databases."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct: UI design spans analysis and design and expands SSDs with visual UI tools, while database design starts from the domain class diagram and resolves performance, security, physical configuration, and integration issues."
+    },
+    {
+      "id": "softwen1-exam-018",
+      "topic": "System Design Activities",
+      "type": "statement_to_keyword",
+      "question": "Which term refers to a **well-defined unit of software** that performs one or more specific tasks and hides complexities such as size/scope, programming language, and build-versus-buy sourcing?",
+      "choices": [
+        "Application Component",
+        "Technology Architecture",
+        "Design Model",
+        "Integrity Control"
+      ],
+      "answerIndex": 0,
+      "explanation": "An application component is a well-defined unit of software performing specific tasks while hiding size/scope, programming language, and build-or-buy complexities."
+    },
+    {
+      "id": "softwen1-exam-019",
+      "topic": "Integrity, Input & Output Controls",
+      "type": "not_true",
+      "question": "Which of the following statements is **NOT true** about **system controls** and **input controls**?",
+      "choices": [
+        "Controls and security are integral parts of UI, database, and application component design.",
+        "Input controls prevent invalid or erroneous data from entering the system.",
+        "Input controls can be implemented within application programs, the database schema, or both.",
+        "Input controls can only be implemented inside the database schema and never in application programs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Input controls can be implemented within application programs, the database schema, or both—not exclusively inside the database schema."
+    },
+    {
+      "id": "softwen1-exam-020",
+      "topic": "Integrity, Input & Output Controls",
+      "type": "belongs_to",
+      "question": "Which control **belongs to** the category of **input controls** rather than output controls?",
+      "choices": [
+        "Physical access controls to printers",
+        "Field combination controls",
+        "Discarded output control",
+        "Labeling of electronic output"
+      ],
+      "answerIndex": 1,
+      "explanation": "Field combination controls are one of the 4 input controls (alongside value limit, completeness, and data validation), whereas printer access, discarded output control, and electronic output labeling are output controls."
+    },
+    {
+      "id": "softwen1-exam-021",
+      "topic": "Integrity, Input & Output Controls",
+      "type": "analogy",
+      "question": "Complete the analogy:\n**Value Limit Control** :: **Reasonable numeric input** :: **Data Validation Control** :: _____",
+      "choices": [
+        "All required data values are present",
+        "Combination of multiple data inputs reviewed together",
+        "Numeric fields containing codes or identifiers are correct",
+        "Printed reports include control data for completeness"
+      ],
+      "answerIndex": 2,
+      "explanation": "Value limit control checks whether a numeric input is reasonable, whereas data validation control verifies that numeric fields containing codes or identifiers are correct."
+    },
+    {
+      "id": "softwen1-exam-022",
+      "topic": "Integrity, Input & Output Controls",
+      "type": "statement_to_keyword",
+      "question": "Which input control ensures that **all required data values** describing an object or transaction are **present**?",
+      "choices": [
+        "Completeness Control",
+        "Value Limit Control",
+        "Data Validation Control",
+        "Field Combination Control"
+      ],
+      "answerIndex": 0,
+      "explanation": "Completeness control ensures that all required data values describing an object or transaction are present."
+    },
+    {
+      "id": "softwen1-exam-023",
+      "topic": "Integrity, Input & Output Controls",
+      "type": "is_true",
+      "question": "Which of the following statements is **TRUE** about **output controls**?",
+      "choices": [
+        "Discarded output control is rarely overlooked because sensitive printouts are safe in regular trash.",
+        "Printed outputs use internal metadata tags, whereas electronic outputs rely only on physical printer locks.",
+        "Printed outputs include control data on reports for completeness and accuracy, whereas electronic outputs use internal labels or tags identifying source, content, and relevant dates.",
+        "Program access controls apply only to printing functions and do not cover screen display functions."
+      ],
+      "answerIndex": 2,
+      "explanation": "Printed outputs include control data on reports for completeness and accuracy, while electronic outputs include internal labels or tags identifying their source, content, and relevant dates."
+    },
+    {
+      "id": "softwen1-exam-024",
+      "topic": "Integrity, Input & Output Controls",
+      "type": "odd_one_out",
+      "question": "Which of the following is the **odd one out** among the **3 primary objectives of integrity controls**?",
+      "choices": [
+        "Ensure only appropriate and correct business transactions occur",
+        "Ensure every system designer has full control over the organization's technology architecture",
+        "Ensure transactions are recorded and processed correctly",
+        "Protect and safeguard organizational assets (hardware, software, information)"
+      ],
+      "answerIndex": 1,
+      "explanation": "The 3 primary objectives of integrity controls are ensuring appropriate/correct business transactions, accurate recording/processing, and protecting organizational assets—not granting designers control over technology architecture."
+    },
+    {
+      "id": "softwen1-exam-025",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "type": "process_order",
+      "question": "Which sequence correctly represents the **backup and recovery workflow** for restoring access after a hardware failure or catastrophe?",
+      "choices": [
+        "Make partial or full copies of data and software → Store copies on removable media or off-site storage/servers → Read the off-site copies after a failure → Replicate their contents onto a server to restore user and program access",
+        "Read off-site copies → Make partial or full copies of the database → Replicate contents onto removable media → Restore access before a failure occurs",
+        "Replicate contents onto a live server → Store copies on magnetic tape → Make partial or full copies of the file system → Read off-site copies",
+        "Deploy duplicate sites for continuous access → Shred sensitive printouts → Make partial copies of software only → Read off-site copies"
+      ],
+      "answerIndex": 0,
+      "explanation": "Backup makes partial or full copies of data and software to removable media or off-site storage/servers; recovery then reads those off-site copies and replicates them onto a server to restore user and program access."
+    },
+    {
+      "id": "softwen1-exam-026",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "type": "two_statements",
+      "question": "Evaluate the following two statements about **insider fraud** and the **Fraud Triangle**:",
+      "statements": [
+        "Integrity and security controls can completely eliminate fraud committed by authorized users.",
+        "According to the Fraud Triangle, fraud can still occur if a user has Motivation and Rationalization even when Opportunity is absent."
+      ],
+      "choices": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and II are correct",
+        "Neither Statement I nor II is correct"
+      ],
+      "answerIndex": 3,
+      "explanation": "Both statements are incorrect: integrity and security controls cannot completely eliminate fraud, and the Fraud Triangle states that Opportunity, Motivation, and Rationalization must all exist for fraud to occur."
+    },
+    {
+      "id": "softwen1-exam-027",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "type": "not_true",
+      "question": "Which of the following statements is **NOT true** about **redundancy, backup, and recovery procedures**?",
+      "choices": [
+        "They protect software and data from hardware failure and catastrophes such as fire, flood, and malicious destruction.",
+        "Redundancy deploys duplicate servers, databases, and sites for continuous access.",
+        "Backup procedures copy only raw database tables and never include software.",
+        "Recovery procedures read off-site copies and replicate their contents onto a server to restore access."
+      ],
+      "answerIndex": 2,
+      "explanation": "Backup procedures make partial or full copies of a file system (both data and software) or database to removable media or off-site storage."
+    },
+    {
+      "id": "softwen1-exam-028",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "type": "is_true",
+      "question": "Which of the following statements is **TRUE** about the elements of the **Fraud Triangle**?",
+      "choices": [
+        "Rationalization is the ability to take actions that perpetrate fraud.",
+        "Opportunity is a desire or need for the results of the fraud.",
+        "Motivation is an excuse for committing fraud or an intention to \"undo\" it later.",
+        "Rationalization is an excuse for committing fraud or an intention to \"undo\" it later, and system controls focus on removing Opportunity."
+      ],
+      "answerIndex": 3,
+      "explanation": "Opportunity is the ability to perpetrate fraud, Motivation is a desire or need for its results, and Rationalization is an excuse or intention to \"undo\" it later; system controls focus on removing Opportunity."
+    }
   ]
 }
