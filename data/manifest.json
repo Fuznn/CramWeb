@@ -1,0 +1,59 @@
+{
+  "lastUpdated": "2026-12-01T13:51:00Z",
+  "subjects": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "file": "./data/ai.json",
+      "cardCount": 34,
+      "keywordCount": 34,
+      "sources": [
+        "05Hand1_AI(prefi).md",
+        "06Hand1_AI(prefi).md"
+      ]
+    },
+    {
+      "id": "appdev",
+      "name": "Appdev",
+      "file": "./data/appdev.json",
+      "cardCount": 34,
+      "keywordCount": 33,
+      "sources": [
+        "05Hand1_Appdev(prefi).md",
+        "06Hand1_Appdev(prefi).md"
+      ]
+    },
+    {
+      "id": "cyber",
+      "name": "Cyber",
+      "file": "./data/cyber.json",
+      "cardCount": 50,
+      "keywordCount": 50,
+      "sources": [
+        "05Hand1_Cyber(prefi).md",
+        "06Hand1_Cyber(prefi).md"
+      ]
+    },
+    {
+      "id": "qm",
+      "name": "QM",
+      "file": "./data/qm.json",
+      "cardCount": 34,
+      "keywordCount": 32,
+      "sources": [
+        "05Hand1_QM(prefi).md"
+      ]
+    },
+    {
+      "id": "softwen1",
+      "name": "Softwen1",
+      "file": "./data/softwen1.json",
+      "cardCount": 38,
+      "keywordCount": 38,
+      "sources": [
+        "05Hand1_Softwen1(prefi).md",
+        "06Hand1_Softwen1(prefi).md"
+      ]
+    }
+  ]
+}

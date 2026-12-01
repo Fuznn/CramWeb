@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CramWeb — 48-Hour Exam Cram &amp; Reviewer</title>
+  <meta name="description" content="Zero-build 48-hour exam cramming studio with spaced-repetition Anki flashcards and high-yield keyword cheat sheets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">48h</div>
+          <div class="brand-text">
+            <h1 class="brand-title">CramWeb</h1>
+            <span class="brand-sub" id="subject-meta-sub">Exam Reviewer</span>
+          </div>
+        </div>
+
+        <nav class="topbar-controls" aria-label="Study controls">
+          <!-- Subject Selector -->
+          <div class="subject-picker">
+            <label for="subject-select" class="sr-only">Select subject</label>
+            <select id="subject-select" class="select-control" aria-label="Select subject" disabled>
+              <option value="">No subjects loaded</option>
+            </select>
+          </div>
+
+          <!-- Mode Switcher -->
+          <div class="mode-switcher" role="tablist" aria-label="Study mode">
+            <button
+              type="button"
+              id="mode-anki-btn"
+              class="mode-btn is-active"
+              role="tab"
+              aria-selected="true"
+              data-mode="anki"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 10h18" />
+              </svg>
+              <span>Anki</span>
+            </button>
+            <button
+              type="button"
+              id="mode-keywords-btn"
+              class="mode-btn"
+              role="tab"
+              aria-selected="false"
+              data-mode="keywords"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h10" />
+              </svg>
+              <span>Keywords</span>
+            </button>
+          </div>
+
+          <!-- Theme Toggle -->
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="icon-btn"
+            aria-label="Switch to light mode"
+            title="Toggle Dark / Light Mode"
+          >
+            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+        </nav>
+      </div>
+
+      <!-- Quick Subject Pills Strip (shown when 2+ subjects exist) -->
+      <div id="subject-pills-bar" class="subject-pills-bar" hidden aria-label="Quick subject switcher">
+        <div id="subject-pills-list" class="subject-pills-list"></div>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="main-content" id="main-content">
+      <!-- Loading State -->
+      <section id="view-loading" class="state-card" aria-live="polite">
+        <div class="spinner" aria-hidden="true"></div>
+        <p class="state-title">Loading study deck…</p>
+      </section>
+
+      <!-- Empty State (0 subjects in manifest.json) -->
+      <section id="view-empty" class="state-card" hidden>
+        <div class="empty-illustration" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="10" y="14" width="44" height="32" rx="4" />
+            <path d="M18 24h28M18 32h18" />
+            <path d="M16 50h32" opacity="0.45" />
+          </svg>
+        </div>
+        <h2 class="state-title">No subjects uploaded yet</h2>
+        <p class="state-desc">
+          Your 48-hour cram workspace is ready for GitHub Pages. Add your first subject handouts to populate
+          <code>./data/manifest.json</code> with Anki flashcards and high-yield keyword cheat sheets.
+        </p>
+        <div class="empty-features">
+          <div class="empty-feature-item">
+            <span class="feature-label">Anki Cram Engine</span>
+            <span class="feature-text">3D flip cards, 4-tier recall ratings, topic filters, and offline progress in localStorage.</span>
+          </div>
+          <div class="empty-feature-item">
+            <span class="feature-label">Keyword Cheat Sheet</span>
+            <span class="feature-text">Instant live search, topic jump pills, blur self-test mode, and hallway-cram flagging.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Error State -->
+      <section id="view-error" class="state-card" hidden role="alert">
+        <h2 class="state-title">Could not load study data</h2>
+        <p class="state-desc" id="error-message">Unable to fetch <code>./data/manifest.json</code>.</p>
+        <button type="button" id="retry-load-btn" class="btn btn-primary">Retry</button>
+      </section>
+
+      <!-- MODE 1: ANKI CRAM ENGINE -->
+      <section id="view-anki" class="study-view" hidden aria-label="Anki Flashcard Mode">
+        <!-- Session Toolbar -->
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <label for="anki-topic-filter" class="sr-only">Filter flashcards by topic</label>
+            <select id="anki-topic-filter" class="select-control select-sm" aria-label="Filter by topic">
+              <option value="all">All Topics</option>
+            </select>
+
+            <label class="toggle-chip" for="anki-unmastered-toggle">
+              <input type="checkbox" id="anki-unmastered-toggle" checked />
+              <span class="toggle-track" aria-hidden="true"></span>
+              <span>Unmastered Only</span>
+            </label>
+          </div>
+
+          <div class="toolbar-group">
+            <button type="button" id="anki-shuffle-btn" class="btn btn-ghost btn-sm" title="Shuffle remaining deck">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" />
+              </svg>
+              <span>Shuffle</span>
+            </button>
+            <button type="button" id="anki-reset-btn" class="btn btn-ghost btn-sm btn-danger-ghost" title="Reset progress for this subject">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                <path d="M3 3v5h5" />
+              </svg>
+              <span>Reset Progress</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Progress & Mastery Bar -->
+        <div class="progress-panel">
+          <div class="progress-header">
+            <span id="anki-counter" class="progress-counter">Card 0 of 0</span>
+            <div class="mastery-pills" id="anki-mastery-stats" aria-label="Mastery breakdown">
+              <span class="stat-pill stat-mastered"><strong id="stat-mastered">0</strong> Mastered</span>
+              <span class="stat-pill stat-good"><strong id="stat-good">0</strong> Reviewed</span>
+              <span class="stat-pill stat-learning"><strong id="stat-learning">0</strong> Learning</span>
+              <span class="stat-pill stat-new"><strong id="stat-new">0</strong> New</span>
+            </div>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="anki-progress-bar">
+            <div class="progress-seg seg-mastered" id="prog-seg-mastered" style="width: 0%"></div>
+            <div class="progress-seg seg-good" id="prog-seg-good" style="width: 0%"></div>
+            <div class="progress-seg seg-learning" id="prog-seg-learning" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Flashcard Stage -->
+        <div id="anki-stage" class="flashcard-stage">
+          <div class="card-scene">
+            <div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="Flashcard. Press Space or tap to flip.">
+              <!-- Front Face -->
+              <div class="card-face card-front">
+                <div class="card-face-header">
+                  <span id="card-topic-front" class="topic-badge">Topic</span>
+                  <span id="card-status-badge" class="status-badge">New</span>
+                </div>
+                <div class="card-face-body">
+                  <div class="card-label">QUESTION</div>
+                  <div id="card-question" class="card-content"></div>
+                  <div id="card-hint-box" class="card-hint-box" hidden>
+                    <span class="hint-label">Hint:</span>
+                    <span id="card-hint-text"></span>
+                  </div>
+                </div>
+                <div class="card-face-footer">
+                  <button type="button" id="card-hint-btn" class="btn btn-ghost btn-xs" hidden>
+                    <span>Show Hint</span>
+                    <kbd>H</kbd>
+                  </button>
+                  <span class="flip-prompt">Tap card or press <kbd>Space</kbd> to flip</span>
+                </div>
+              </div>
+
+              <!-- Back Face -->
+              <div class="card-face card-back">
+                <div class="card-face-header">
+                  <span id="card-topic-back" class="topic-badge">Topic</span>
+                  <span class="face-tag">ANSWER</span>
+                </div>
+                <div class="card-face-body">
+                  <div class="card-question-recap" id="card-question-recap"></div>
+                  <div class="card-divider" aria-hidden="true"></div>
+                  <div id="card-answer" class="card-content card-answer-content"></div>
+                </div>
+                <div class="card-face-footer">
+                  <span class="flip-prompt">Rate your recall below</span>
+                  <span class="flip-prompt-sub">Press <kbd>1</kbd>–<kbd>4</kbd> or tap</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action / Rating Bar (pinned thumb-friendly on mobile) -->
+          <div class="rating-dock" id="anki-rating-dock">
+            <button type="button" id="flip-card-btn" class="btn btn-primary btn-flip-cta">
+              Show Answer <kbd>Space</kbd>
+            </button>
+
+            <div id="rating-buttons" class="rating-grid" hidden>
+              <button type="button" class="rate-btn rate-again" data-rating="again">
+                <span class="rate-title">Again <kbd>1</kbd></span>
+                <span class="rate-sub">+3 cards</span>
+              </button>
+              <button type="button" class="rate-btn rate-hard" data-rating="hard">
+                <span class="rate-title">Hard <kbd>2</kbd></span>
+                <span class="rate-sub">End of queue</span>
+              </button>
+              <button type="button" class="rate-btn rate-good" data-rating="good">
+                <span class="rate-title">Good <kbd>3</kbd></span>
+                <span class="rate-sub">Reviewed</span>
+              </button>
+              <button type="button" class="rate-btn rate-easy" data-rating="easy">
+                <span class="rate-title">Easy <kbd>4</kbd></span>
+                <span class="rate-sub">Mastered</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Session Complete State -->
+        <div id="anki-complete" class="state-card complete-card" hidden>
+          <div class="complete-icon" aria-hidden="true">✓</div>
+          <h2 class="state-title" id="complete-title">Session Complete!</h2>
+          <p class="state-desc" id="complete-desc">You have cleared every card in this queue.</p>
+          <div class="complete-actions">
+            <button type="button" id="complete-study-all-btn" class="btn btn-primary">Study All Cards</button>
+            <button type="button" id="complete-restart-btn" class="btn btn-ghost">Rebuild Queue</button>
+            <button type="button" id="complete-to-keywords-btn" class="btn btn-ghost">Open Keyword Sheet</button>
+          </div>
+        </div>
+
+        <!-- Desktop Keyboard Legend -->
+        <div class="shortcut-bar" aria-label="Keyboard shortcuts">
+          <span><kbd>Space</kbd> / <kbd>Enter</kbd> Flip</span>
+          <span><kbd>1</kbd> Again</span>
+          <span><kbd>2</kbd> Hard</span>
+          <span><kbd>3</kbd> Good</span>
+          <span><kbd>4</kbd> Easy</span>
+          <span><kbd>H</kbd> Hint</span>
+        </div>
+      </section>
+
+      <!-- MODE 2: KEYWORD & HIGH-YIELD CHEAT SHEET -->
+      <section id="view-keywords" class="study-view" hidden aria-label="Keyword Cheat Sheet Mode">
+        <!-- Search & Filter Controls -->
+        <div class="kw-controls">
+          <div class="search-box">
+            <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <label for="kw-search-input" class="sr-only">Search terms, definitions, and exam tips</label>
+            <input
+              type="search"
+              id="kw-search-input"
+              class="search-input"
+              placeholder="Search terms, definitions, formulas, or exam tips…"
+              autocomplete="off"
+            />
+            <button type="button" id="kw-search-clear" class="search-clear-btn" aria-label="Clear search" hidden>×</button>
+          </div>
+
+          <div class="kw-toggles">
+            <label class="toggle-chip" for="kw-blur-toggle">
+              <input type="checkbox" id="kw-blur-toggle" />
+              <span class="toggle-track" aria-hidden="true"></span>
+              <span>Blur Self-Test</span>
+            </label>
+
+            <label class="toggle-chip" for="kw-flagged-toggle">
+              <input type="checkbox" id="kw-flagged-toggle" />
+              <span class="toggle-track" aria-hidden="true"></span>
+              <span>Flagged Only (<span id="kw-flagged-count">0</span>)</span>
+            </label>
+
+            <button type="button" id="kw-toggle-all-btn" class="btn btn-ghost btn-sm">Collapse All</button>
+          </div>
+        </div>
+
+        <!-- Topic Jump Pills -->
+        <div class="topic-jump-bar" id="kw-topic-pills" aria-label="Jump to topic"></div>
+
+        <!-- Result Count -->
+        <div class="kw-meta-bar">
+          <span id="kw-result-count" class="kw-result-count">0 terms</span>
+          <span id="kw-blur-hint" class="kw-blur-hint" hidden>Tap any blurred item to reveal its definition</span>
+        </div>
+
+        <!-- Accordion Topic List -->
+        <div id="kw-accordion-list" class="kw-accordion-list"></div>
+
+        <!-- Empty Search / Filter State -->
+        <div id="kw-empty-filter" class="state-card" hidden>
+          <h3 class="state-title">No matching keywords</h3>
+          <p class="state-desc" id="kw-empty-filter-desc">Try adjusting your search query or turning off the Flagged Only filter.</p>
+          <button type="button" id="kw-clear-filters-btn" class="btn btn-ghost">Clear Filters</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Subject Sources Footer -->
+    <footer class="app-footer" id="app-footer" hidden>
+      <div class="footer-inner">
+        <span class="footer-sources" id="footer-sources"></span>
+        <span class="footer-updated" id="footer-updated"></span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Confirmation Modal for Reset Progress -->
+  <div id="confirm-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-card">
+      <h3 id="confirm-modal-title" class="modal-title">Reset subject progress?</h3>
+      <p id="confirm-modal-desc" class="modal-desc">
+        This clears all Anki recall ratings for the current subject on this device. Flagged keywords are kept.
+      </p>
+      <div class="modal-actions">
+        <button type="button" id="confirm-cancel-btn" class="btn btn-ghost">Cancel</button>
+        <button type="button" id="confirm-ok-btn" class="btn btn-danger">Reset Progress</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

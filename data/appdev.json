@@ -1,0 +1,482 @@
+{
+  "id": "appdev",
+  "name": "Appdev",
+  "lastUpdated": "2026-12-01T13:50:00Z",
+  "sources": [
+    "05Hand1_Appdev(prefi).md",
+    "06Hand1_Appdev(prefi).md"
+  ],
+  "flashcards": [
+    {
+      "id": "appdev-001",
+      "topic": "Software Quality Assurance",
+      "question": "How does Software Quality differ from Software Quality Assurance (SQA)?",
+      "answer": "- **Software Quality:** The degree to which a software product meets its gathered requirements.\n- **SQA:** A planned set of activities that define and assess the adequacy of software processes to provide evidence and confidence that those processes produce suitable-quality software.",
+      "hint": "Product property vs. process-focused activities."
+    },
+    {
+      "id": "appdev-002",
+      "topic": "Software Quality Assurance",
+      "question": "What are the five (5) key reasons that drive organizations to implement Software Quality Assurance?",
+      "answer": "- **Reputation:** Bugs immediately harm client/customer trust.\n- **Limiting Technical Debt:** Prevents costly long-term maintenance of poor-quality software.\n- **Software Certification:** Provides required evidence of quality control/assessment.\n- **Legality:** Meets legal obligations to prove the system poses no risk to users.\n- **Ethical Codes of Practice:** Fulfills moral obligation to avoid harmful bugs even without legal/certification mandates.",
+      "hint": "Think: Reputation, Debt, Certification, Law, Ethics."
+    },
+    {
+      "id": "appdev-003",
+      "topic": "Software Quality Assurance",
+      "question": "What is Technical Debt in the context of SQA?",
+      "answer": "The **long-term development and maintenance costs** caused by poor-quality software, which negatively affect organizations that must maintain the system over time.",
+      "hint": "Why cheap/rushed code becomes expensive later."
+    },
+    {
+      "id": "appdev-004",
+      "topic": "Software Quality Assurance",
+      "question": "When do Ethical Codes of Practice apply as a driver of SQA?",
+      "answer": "When a software system is **not covered by certification or legislation** and its failure is not necessarily business- or safety-critical—engineers still hold a **moral obligation** to maximize quality and prevent potentially harmful bugs.",
+      "hint": "Applies even when no law or safety-critical requirement forces it."
+    },
+    {
+      "id": "appdev-005",
+      "topic": "Software Quality Assurance",
+      "question": "What four (4) defect-related activities are involved in Software Quality Assurance?",
+      "answer": "1. **Defect prevention**\n2. **Defect detection**\n3. **Defect removal**\n4. **Defect containment**",
+      "hint": "Prevent, detect, remove, contain."
+    },
+    {
+      "id": "appdev-006",
+      "topic": "Prototyping & Models",
+      "question": "What is Software Prototyping, and how does it support SQA?",
+      "answer": "Building application prototypes that **display the product's functionality** without necessarily holding the exact logic of the original software. It **moves QA earlier** in development and makes quality assurance easier.",
+      "hint": "Shows functionality early; doesn't need final logic."
+    },
+    {
+      "id": "appdev-007",
+      "topic": "Prototyping & Models",
+      "question": "What are the four (4) main purposes of prototyping software?",
+      "answer": "- Allow users to **evaluate** the system design and how it actually works.\n- **Clarify functionalities** for both users and developers.\n- **Reduce cost and time** compared to building and iterating the full product.\n- Reduce the need to **recreate** the system due to implementation gaps.",
+      "hint": "Evaluate, clarify, save cost/time, avoid recreation."
+    },
+    {
+      "id": "appdev-008",
+      "topic": "Prototyping & Models",
+      "question": "Compare Throwaway Prototyping vs. Evolutionary Prototyping.",
+      "answer": "- **Throwaway:** Fast method used in **early stages** when requirements are unclear; prototype is **discarded** after testing and feedback.\n- **Evolutionary:** Prototype is **reused and altered** across test cycles until it **becomes the end product**; used in **late stages** when principal design decisions are clear and technical/long-term issues are addressed.",
+      "hint": "Compare stage, fate of prototype, and requirement clarity."
+    },
+    {
+      "id": "appdev-009",
+      "topic": "Prototyping & Models",
+      "question": "What does Prototype Fidelity refer to?",
+      "answer": "How closely a prototype conveys the **look and feel of the final product**, ranging from **low-fidelity** to **high-fidelity**.",
+      "hint": "Think 'look and feel'."
+    },
+    {
+      "id": "appdev-010",
+      "topic": "Prototyping & Models",
+      "question": "Compare Low-Fidelity Prototyping vs. High-Fidelity Prototyping.",
+      "answer": "- **Low-Fidelity:** Tests **visual appearance and user flows**; often used for **throwaway** prototypes (e.g., paper sketches, wireframes).\n- **High-Fidelity:** Built when developers have a **solid understanding** of what to build and need to test with **actual users**; often used for **evolutionary** prototypes using **programming code and IDEs**.",
+      "hint": "Visual flow/throwaway vs. real users/code/evolutionary."
+    },
+    {
+      "id": "appdev-011",
+      "topic": "Prototyping & Models",
+      "question": "What are the two (2) main techniques for creating Low-Fidelity Prototypes?",
+      "answer": "- **Paper-Based Prototyping:** Uses **hand drawings** representing UIs to explore ideas and refine designs quickly.\n- **Wireframing:** Visual representation of a product page used to arrange UI pages and link them into **interactive prototypes**.",
+      "hint": "Hand sketches vs. digital page layouts."
+    },
+    {
+      "id": "appdev-012",
+      "topic": "Prototyping & Models",
+      "question": "Which four (4) low-fidelity UI wireframing tools are cited in the handout?",
+      "answer": "- **Balsamiq Wireframes**\n- **Axure**\n- **MockFlow**\n- **Adobe XD**",
+      "hint": "Balsamiq, Axure, MockFlow, Adobe XD."
+    },
+    {
+      "id": "appdev-013",
+      "topic": "Software Review & Inspection",
+      "question": "What are the two (2) commonly used methods to detect defects in software, and what is the focus of inspections/reviews?",
+      "answer": "The two methods are **software testing** and **software inspection**. Software inspections and reviews specifically focus on reviewing **software artifacts** (including non-executable ones) via a formalized peer review process.",
+      "hint": "Testing vs. Inspection."
+    },
+    {
+      "id": "appdev-014",
+      "topic": "Software Review & Inspection",
+      "question": "What are Software Artifacts? Give four (4) examples.",
+      "answer": "Anything **documented and stored** during the software development process. Examples:\n- **Requirements documents**\n- **Source code**\n- **User documentation**\n- **Test plans and test cases**",
+      "hint": "Any documented deliverable produced during development."
+    },
+    {
+      "id": "appdev-015",
+      "topic": "Software Review & Inspection",
+      "question": "Why are Software Inspections necessary alongside automated testing?",
+      "answer": "Requirements, design, and other **non-executable artifacts cannot be tested by machines** and must be reviewed by humans. Inspection allows reading and analyzing artifacts **without requiring them to be complete or executable**.",
+      "hint": "Machines can't execute a requirements document."
+    },
+    {
+      "id": "appdev-016",
+      "topic": "Software Review & Inspection",
+      "question": "What is the main objective of Software Inspection, and what three (3) factors influence its effectiveness?",
+      "answer": "**Objective:** Build quality into the software product during development (more cost-effective than adding it later).\n**Effectiveness factors:**\n- **Expertise and experience** of the inspectors\n- **Adequate preparation** and **speed** of the inspection\n- **Compliance** to the inspection process",
+      "hint": "People, preparation/pace, and process adherence."
+    },
+    {
+      "id": "appdev-017",
+      "topic": "Fagan Inspection",
+      "question": "Who developed the Fagan Inspection Methodology, what are its two (2) objectives, and who must perform it?",
+      "answer": "Developed by **Michael Fagan**. Its objectives are to:\n1. Identify and remove **errors in software products**.\n2. Identify **systematic defects in the processes** used to create them.\nIt requires formal inspection by **experts independent of the author**.",
+      "hint": "Product errors + process defects; independent experts."
+    },
+    {
+      "id": "appdev-018",
+      "topic": "Fagan Inspection",
+      "question": "What are the four (4) inspector roles in the Fagan Inspection process?",
+      "answer": "- **Moderator:** Leads the inspection team and handles logistics.\n- **Author:** Creator of the artifact; answers questions during the meeting and fixes defects.\n- **Reader:** Experienced peer / subject matter expert on the artifacts.\n- **Tester:** Writes and executes test cases; focuses on how the product will be tested.",
+      "hint": "Moderator, Author, Reader, Tester."
+    },
+    {
+      "id": "appdev-019",
+      "topic": "Fagan Inspection",
+      "question": "List the seven (7) activities of the Fagan Inspection process in order and their responsible roles.",
+      "answer": "1. **Planning** (Moderator)\n2. **Overview** (Author)\n3. **Preparation** (Inspectors)\n4. **Inspection Meeting** (Moderator/Inspectors)\n5. **Process Improvement** (Inspectors)\n6. **Rework** (Author)\n7. **Follow-up** (Moderator/Author)",
+      "hint": "P-O-P-I-P-R-F."
+    },
+    {
+      "id": "appdev-020",
+      "topic": "Fagan Inspection",
+      "question": "During a Fagan Inspection Meeting, what is the core emphasis—finding defects or finding solutions?",
+      "answer": "The emphasis is to **identify as many possible defects, NOT solutions**. The moderator enforces the time limit and focus, defects are recorded and classified, and an inspection outcome is agreed.",
+      "hint": "Classic exam trap: solutions come later in Rework."
+    },
+    {
+      "id": "appdev-021",
+      "topic": "Fagan Inspection",
+      "question": "What happens during the Process Improvement, Rework, and Follow-up phases of Fagan Inspection?",
+      "answer": "- **Process Improvement (Inspectors):** Records major defect causes, performs **root cause analysis** for systemic process defects, and recommends corrective actions.\n- **Rework (Author):** Corrects defects and performs necessary investigations.\n- **Follow-up (Moderator/Author):** Moderator **verifies** that the author resolved all defects and investigations.",
+      "hint": "Root cause -> Fix -> Verify."
+    },
+    {
+      "id": "appdev-022",
+      "topic": "Fagan Inspection",
+      "question": "What are the four (4) types of Inspection Meetings and what does each verify against?",
+      "answer": "- **Requirements Inspection:** Finds requirements defects; confirms requirements are correct.\n- **Design Inspection:** Finds design defects; verifies design against **requirements**.\n- **Code Inspection:** Finds source code defects; verifies code against **design and/or requirements**.\n- **Test Plan Inspection:** Finds test plan/case defects; confirms test cases can verify **design and requirements**.",
+      "hint": "Requirements -> Design -> Code -> Test Plan."
+    },
+    {
+      "id": "appdev-023",
+      "topic": "Structured Walkthrough",
+      "question": "What is a Structured Walkthrough, and what are its two (2) objectives?",
+      "answer": "A peer review where the **author brings one or more reviewers through a deliverable** (document or source code). Objectives:\n1. Get **feedback** on the quality of the document or code.\n2. **Familiarize** the review audience with the author's work.",
+      "hint": "Author-led walkthrough for feedback + familiarization."
+    },
+    {
+      "id": "appdev-024",
+      "topic": "Structured Walkthrough",
+      "question": "What are the four (4) roles in a Structured Walkthrough?",
+      "answer": "- **Review Leader:** Chairs the meeting.\n- **Author:** Circulates the deliverable, schedules the meeting, explains each section, and fixes agreed items.\n- **Scribe:** Records errors, decisions, and action items.\n- **Review Audience:** Familiarizes themselves with the deliverable, gives comments, and signs off.",
+      "hint": "Leader, Author, Scribe, Audience (note: Scribe replaces Moderator's recording role)."
+    },
+    {
+      "id": "appdev-025",
+      "topic": "Structured Walkthrough",
+      "question": "Summarize the 9 steps of a Structured Walkthrough.",
+      "answer": "1. Author **circulates** deliverable.\n2. Author **schedules** meeting.\n3. Reviewers **familiarize** themselves.\n4. Review leader **chairs** meeting.\n5. Author **walks through** deliverable, explains each section, requests comments.\n6. Scribe **records** errors, decisions, action items.\n7. Outcome agreed; author **addresses items** (loop to Step 1 if 2nd review needed).\n8. Circulated for reviewer **sign-off**.\n9. Author/project leader **stores** comments and sign-offs.",
+      "hint": "Circulate -> Schedule -> Familiarize -> Chair -> Walkthrough -> Record -> Fix/Loop -> Sign-off -> Store."
+    },
+    {
+      "id": "appdev-026",
+      "topic": "Structured Walkthrough",
+      "question": "How does a Structured Walkthrough differ from a Fagan Inspection?",
+      "answer": "- **Fagan Inspection:** Highly formal, led by a **Moderator** with **independent experts** (Moderator, Author, Reader, Tester), 7 structured phases including formal **Process Improvement** (root cause analysis).\n- **Structured Walkthrough:** **Author-led** explanation of each section to get feedback and **familiarize** the audience; roles are Review Leader, Author, **Scribe**, and Review Audience.",
+      "hint": "Independent formal inspection vs. author-led walkthrough."
+    },
+    {
+      "id": "appdev-027",
+      "topic": "Code Review Techniques",
+      "question": "What is Code Reviewing, and what can it focus on?",
+      "answer": "Systematically convening with fellow programmers to check each other's code for faults so it meets quality standards. It may focus on **coding standards only** or also on **finding defects** in the software code.",
+      "hint": "Peer checking for coding standards and/or defects."
+    },
+    {
+      "id": "appdev-028",
+      "topic": "Code Review Techniques",
+      "question": "Compare Tool-Driven Code Review vs. Developer-Driven Code Review (defect identification families).",
+      "answer": "- **Tool-Driven:** Uses **automated code analysis** (often built into IDEs) to flag **localized** issues in a single method/class (e.g., unused or uninitialized variables) without explicit invocation.\n- **Developer-Driven:** **Manual** review before deployment for hard-to-automate properties like **security and maintainability**, using a **2-step process**: (1) understand the program first, then (2) evaluate it.",
+      "hint": "Automated/IDE localized checks vs. manual 2-step review."
+    },
+    {
+      "id": "appdev-029",
+      "topic": "Code Review Techniques",
+      "question": "What is the two-step process used in Developer-Driven Code Review?",
+      "answer": "1. **Understand the program first** to form an opinion of its implementation and design.\n2. **Evaluate the program** against specific goals (such as **security** and **maintainability**).",
+      "hint": "Understand first, evaluate second."
+    },
+    {
+      "id": "appdev-030",
+      "topic": "Modern Code Review",
+      "question": "What makes Modern Code Review 'lightweight' compared to traditional code inspections?",
+      "answer": "It **does not rely on face-to-face meetings**; instead, it operates on **tools and development processes** (varying by process, team makeup, and review tool workflow).",
+      "hint": "No face-to-face meetings required."
+    },
+    {
+      "id": "appdev-031",
+      "topic": "Modern Code Review",
+      "question": "What is a Version Repository in modern code review?",
+      "answer": "A **central file storage location** used by version control systems to store **multiple versions of files** that can be accessed by multiple users.",
+      "hint": "Central storage for versioned files."
+    },
+    {
+      "id": "appdev-032",
+      "topic": "Modern Code Review",
+      "question": "How does Tool-Driven Modern Code Review work with version repositories, and what are two (2) example tools?",
+      "answer": "Reviewing tools like **Google's Gerrit** and **Microsoft's CodeFlow** act as **gatekeepers to commits**:\n1. Developer checks out version & makes changes.\n2. Change is submitted for review (often auto-triggered on push).\n3. A **pool of reviewers** reviews the patch.\n4. If accepted, a verifier **tests** it and **commits** it to the repository.",
+      "hint": "Gerrit & CodeFlow act as commit gatekeepers."
+    },
+    {
+      "id": "appdev-033",
+      "topic": "Modern Code Review",
+      "question": "How does Pull-Based Development enforce modern code review without dedicated code reviewing tools?",
+      "answer": "It revolves around a **pull request** workflow:\n1. A developer **without direct push privileges** clones the repo and makes changes.\n2. Developer submits proposed changes as a **pull request**.\n3. A privileged developer (called an **integrator**) examines the changes, integrates them into their own clone, and makes the commit.",
+      "hint": "No push privileges -> Pull Request -> Integrator commits."
+    },
+    {
+      "id": "appdev-034",
+      "topic": "Modern Code Review",
+      "question": "Compare Tool-Driven (Repository Gatekeeper) vs. Pull-Based Development in Modern Code Review.",
+      "answer": "- **Tool-Driven:** Uses dedicated review tools (**Gerrit**, **CodeFlow**) as **commit gatekeepers**; a pool of reviewers accepts the patch, then a verifier tests and commits it.\n- **Pull-Based:** Uses **no dedicated code reviewing tool**; unprivileged devs submit a **pull request**, and a privileged **integrator** reviews, integrates into their clone, and commits.",
+      "hint": "Gatekeeper tool + reviewer pool vs. Pull Request + integrator."
+    }
+  ],
+  "keywords": [
+    {
+      "id": "appdev-kw-001",
+      "topic": "Software Quality Assurance",
+      "term": "Software Quality",
+      "definition": "The **degree to which a software product meets the gathered requirements**.",
+      "examTip": "Distinguish from SQA: quality is the product attribute; SQA is the set of process activities."
+    },
+    {
+      "id": "appdev-kw-002",
+      "topic": "Software Quality Assurance",
+      "term": "Software Quality Assurance (SQA)",
+      "definition": "A **structured set of activities** that define and assess the adequacy of software processes to provide evidence and confidence that they produce suitable-quality software; covers **defect prevention, detection, removal, and containment**.",
+      "examTip": "Focuses on the **process**, not just end-stage testing."
+    },
+    {
+      "id": "appdev-kw-003",
+      "topic": "Software Quality Assurance",
+      "term": "Technical Debt",
+      "definition": "The **higher long-term development and maintenance costs** incurred by producing poor-quality software.",
+      "examTip": "One of the 5 SQA drivers: Reputation, Limiting Technical Debt, Software Certification, Legality, Ethical Codes of Practice."
+    },
+    {
+      "id": "appdev-kw-004",
+      "topic": "Software Quality Assurance",
+      "term": "Ethical Codes of Practice",
+      "definition": "The **moral obligation** of software engineers to maximize quality and prevent harmful bugs even when a system is **not covered by certification or legislation** and is not safety- or business-critical.",
+      "examTip": "Often tested as the 'fallback' SQA driver when laws/certifications don't apply."
+    },
+    {
+      "id": "appdev-kw-005",
+      "topic": "Prototyping & Models",
+      "term": "Software Prototyping",
+      "definition": "Building application prototypes that **display product functionality** without necessarily containing the exact logic of the final software; **moves QA earlier** and makes it easier.",
+      "examTip": "Key trap: prototypes do NOT need to hold the exact underlying logic."
+    },
+    {
+      "id": "appdev-kw-006",
+      "topic": "Prototyping & Models",
+      "term": "Throwaway Prototyping",
+      "definition": "A fast paradigm used in **early design stages** when requirements are **unclear**; prototypes generate design insights and are **discarded** after testing and feedback.",
+      "examTip": "Pairs naturally with **low-fidelity** prototypes."
+    },
+    {
+      "id": "appdev-kw-007",
+      "topic": "Prototyping & Models",
+      "term": "Evolutionary Prototyping",
+      "definition": "A paradigm where prototypes are **reused and altered** after each test cycle until they **evolve into the end product**; used in **late stages** once principal design decisions are clear.",
+      "examTip": "Pairs naturally with **high-fidelity** prototypes."
+    },
+    {
+      "id": "appdev-kw-008",
+      "topic": "Prototyping & Models",
+      "term": "Prototype Fidelity",
+      "definition": "The degree to which a prototype conveys the **look and feel of the final product**, ranging from low-fidelity to high-fidelity.",
+      "examTip": "Look-and-feel realism = fidelity."
+    },
+    {
+      "id": "appdev-kw-009",
+      "topic": "Prototyping & Models",
+      "term": "Low-Fidelity Prototyping",
+      "definition": "Prototyping used to check and test **visual appearance and user flows** (e.g., paper-based prototyping and wireframing); commonly used for **throwaway** prototypes.",
+      "examTip": "Remember the 2 techniques: Paper-Based Prototyping and Wireframing."
+    },
+    {
+      "id": "appdev-kw-010",
+      "topic": "Prototyping & Models",
+      "term": "Paper-Based Prototyping",
+      "definition": "A low-fidelity technique using **hand drawings** of user interfaces to explore ideas and refine designs quickly.",
+      "examTip": "Fastest low-fidelity method—no computer required."
+    },
+    {
+      "id": "appdev-kw-011",
+      "topic": "Prototyping & Models",
+      "term": "Wireframing",
+      "definition": "Creating a **visual representation of a product page** to arrange UI elements and **link wireframes together** into interactive low-fidelity prototypes.",
+      "examTip": "Handout tools: **Balsamiq Wireframes, Axure, MockFlow, Adobe XD**."
+    },
+    {
+      "id": "appdev-kw-012",
+      "topic": "Prototyping & Models",
+      "term": "High-Fidelity Prototyping",
+      "definition": "Prototypes built with **programming code and IDEs** when developers have a **solid understanding** of what to build and need to test with **actual users** (e.g., evolutionary prototypes).",
+      "examTip": "Uses real code/IDEs, unlike low-fidelity sketching/wireframing."
+    },
+    {
+      "id": "appdev-kw-013",
+      "topic": "Software Review & Inspection",
+      "term": "Software Inspection / Review",
+      "definition": "A **formalized peer review process** for detecting and correcting defects in **software artifacts** (including non-executable ones) without needing them to be complete or executable.",
+      "examTip": "Complements software testing, which requires executable code."
+    },
+    {
+      "id": "appdev-kw-014",
+      "topic": "Software Review & Inspection",
+      "term": "Software Artifacts",
+      "definition": "Any items **documented and stored** during software development, such as **requirements documents, source code, user documentation, and test plans/cases**.",
+      "examTip": "Non-executable artifacts (requirements, design) can ONLY be reviewed by humans, not machines."
+    },
+    {
+      "id": "appdev-kw-015",
+      "topic": "Fagan Inspection",
+      "term": "Fagan Inspection Methodology",
+      "definition": "A formal inspection method by **Michael Fagan** where **experts independent of the author** inspect artifacts to remove **product errors** and identify **systematic process defects**.",
+      "examTip": "7 activities in order: Planning -> Overview -> Preparation -> Inspection Meeting -> Process Improvement -> Rework -> Follow-up."
+    },
+    {
+      "id": "appdev-kw-016",
+      "topic": "Fagan Inspection",
+      "term": "Moderator (Fagan)",
+      "definition": "Leads the inspection team, manages **logistics** (Planning), sets **time limits** and keeps focus (Meeting), records defects, and **verifies resolution** (Follow-up).",
+      "examTip": "Involved in Planning, Inspection Meeting, and Follow-up."
+    },
+    {
+      "id": "appdev-kw-017",
+      "topic": "Fagan Inspection",
+      "term": "Author (Fagan)",
+      "definition": "Creator of the artifact under inspection; briefs participants (**Overview**), answers questions during the meeting, and fixes defects during **Rework**.",
+      "examTip": "Author does NOT lead the Fagan inspection—the Moderator does."
+    },
+    {
+      "id": "appdev-kw-018",
+      "topic": "Fagan Inspection",
+      "term": "Reader (Fagan)",
+      "definition": "An **experienced peer** who acts as a **subject matter expert (SME)** on the software artifacts being inspected.",
+      "examTip": "Don't confuse with Review Leader or Scribe (those belong to Structured Walkthrough)."
+    },
+    {
+      "id": "appdev-kw-019",
+      "topic": "Fagan Inspection",
+      "term": "Tester (Fagan)",
+      "definition": "Responsible for **writing and executing test cases** for the module/product; focuses on **how the product will be tested**.",
+      "examTip": "Unique to Fagan Inspection's 4 roles (Moderator, Author, Reader, Tester)."
+    },
+    {
+      "id": "appdev-kw-020",
+      "topic": "Fagan Inspection",
+      "term": "Inspection Meeting (Fagan)",
+      "definition": "Formal meeting between author and inspectors emphasizing **identifying as many defects as possible—NOT solutions**—recording/classifying defects, and agreeing on an outcome.",
+      "examTip": "4 meeting types: **Requirements, Design, Code, and Test Plan Inspection**."
+    },
+    {
+      "id": "appdev-kw-021",
+      "topic": "Fagan Inspection",
+      "term": "Process Improvement (Fagan)",
+      "definition": "Phase where inspectors perform **root cause analysis** on major defects to identify **systemic defects** in the development or inspection process and recommend corrective actions.",
+      "examTip": "Occurs right after Inspection Meeting and before Rework in Table 1."
+    },
+    {
+      "id": "appdev-kw-022",
+      "topic": "Fagan Inspection",
+      "term": "Rework & Follow-up (Fagan)",
+      "definition": "**Rework (Author):** Corrects defects and runs investigations. **Follow-up (Moderator/Author):** Moderator **verifies** that all defects and investigations are resolved.",
+      "examTip": "Follow-up is verification, not fixing."
+    },
+    {
+      "id": "appdev-kw-023",
+      "topic": "Structured Walkthrough",
+      "term": "Structured Walkthrough",
+      "definition": "A peer review where the **author walks one or more reviewers through a deliverable** to gather **quality feedback** and **familiarize the review audience** with the author's work.",
+      "examTip": "Has **9 steps** and **4 roles**: Review Leader, Author, Scribe, Review Audience."
+    },
+    {
+      "id": "appdev-kw-024",
+      "topic": "Structured Walkthrough",
+      "term": "Scribe (Walkthrough)",
+      "definition": "The walkthrough participant who **records errors, decisions, and action items** during Step 6 of the structured walkthrough.",
+      "examTip": "Distinct from Fagan Inspection, where the Moderator records defects."
+    },
+    {
+      "id": "appdev-kw-025",
+      "topic": "Structured Walkthrough",
+      "term": "Review Leader (Walkthrough)",
+      "definition": "The participant who **chairs the structured walkthrough meeting** (Step 4), while the author explains each section of the deliverable.",
+      "examTip": "Leader chairs; Author presents; Scribe records."
+    },
+    {
+      "id": "appdev-kw-026",
+      "topic": "Code Review Techniques",
+      "term": "Code Reviewing",
+      "definition": "Systematically convening with fellow programmers to **check each other's code for faults** and verify adherence to **coding/quality standards**.",
+      "examTip": "Two defect-identification families: **Tool-Driven** and **Developer-Driven**."
+    },
+    {
+      "id": "appdev-kw-027",
+      "topic": "Code Review Techniques",
+      "term": "Tool-Driven Code Review (Automated)",
+      "definition": "Uses **automated source code analysis** (often built into IDEs) to flag **localized** code problems in a single method or class (e.g., unused or uninitialized variables) without explicit invocation.",
+      "examTip": "Depends on the tool and underlying programming language; weak on broad design/security."
+    },
+    {
+      "id": "appdev-kw-028",
+      "topic": "Code Review Techniques",
+      "term": "Developer-Driven Code Review",
+      "definition": "**Manual pre-deployment review** by developers for hard-to-automate properties like **security and maintainability**, using a **2-step process**: understand the program first, then evaluate it.",
+      "examTip": "Remember the 2 steps: (1) Understand implementation/design -> (2) Evaluate."
+    },
+    {
+      "id": "appdev-kw-029",
+      "topic": "Modern Code Review",
+      "term": "Modern Code Review",
+      "definition": "A **lightweight variant** of code inspection that **does not rely on face-to-face meetings**, operating instead through **tools and development processes**.",
+      "examTip": "Two repository-based approaches: **Tool-Driven (Gatekeeper)** and **Pull-Based Development**."
+    },
+    {
+      "id": "appdev-kw-030",
+      "topic": "Modern Code Review",
+      "term": "Repository",
+      "definition": "A **central file storage location** used by version control systems to store **multiple versions of files** accessible by multiple users.",
+      "examTip": "Foundation for both Gerrit/CodeFlow gatekeepers and pull-based workflows."
+    },
+    {
+      "id": "appdev-kw-031",
+      "topic": "Modern Code Review",
+      "term": "Gerrit & CodeFlow",
+      "definition": "Code reviewing tools (**Google's Gerrit**, **Microsoft's CodeFlow**) integrated with version repositories to act as **gatekeepers to commits** in Tool-Driven Modern Code Review.",
+      "examTip": "4-step flow: Checkout/edit -> Submit on push -> Reviewer pool accepts -> Verifier tests & commits."
+    },
+    {
+      "id": "appdev-kw-032",
+      "topic": "Modern Code Review",
+      "term": "Pull-Based Development",
+      "definition": "A modern code review approach that **does not use dedicated code reviewing tools**, relying instead on **pull requests** submitted by developers without direct push privileges.",
+      "examTip": "3-step flow: Clone & edit -> Submit Pull Request -> Integrator examines, integrates, and commits."
+    },
+    {
+      "id": "appdev-kw-033",
+      "topic": "Modern Code Review",
+      "term": "Integrator",
+      "definition": "A **developer with appropriate repository privileges** in Pull-Based Development who examines pull requests, integrates them into their own clone, and makes the final commit.",
+      "examTip": "High-probability identification question term from Figure 2."
+    }
+  ]
+}

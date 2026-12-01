@@ -1,0 +1,489 @@
+{
+  "id": "ai",
+  "name": "AI",
+  "lastUpdated": "2026-12-01T13:50:00Z",
+  "sources": [
+    "05Hand1_AI(prefi).md",
+    "06Hand1_AI(prefi).md"
+  ],
+  "flashcards": [
+    {
+      "id": "ai-001",
+      "topic": "Expert Systems Basics",
+      "question": "What is an Expert System?",
+      "answer": "An intelligent computer program that uses **knowledge** and **inference procedures** to solve problems difficult enough to require significant human expertise.",
+      "hint": "Two core things it combines to solve expert-level problems."
+    },
+    {
+      "id": "ai-002",
+      "topic": "Expert Systems Basics",
+      "question": "What are the 8 key capabilities/characteristics an expert system should have?",
+      "answer": "- Solve complex problems with equal/greater solvency than human experts\n- Perform **heuristic reasoning**\n- Work with **data containing errors**\n- Consider **multiple hypotheses** simultaneously\n- Perform at the level of a human expert\n- Respond in a **reasonable time**\n- Maintain **reliability** (should not crash)\n- **Explain** and justify its reasoning steps",
+      "hint": "Think: solvency, heuristics, noisy data, multi-hypothesis, expert-level, fast, reliable, explainable."
+    },
+    {
+      "id": "ai-003",
+      "topic": "Expert Systems Basics",
+      "question": "Enumerate the 7 fundamental components (modules) of an expert system.",
+      "answer": "- **Knowledge base**\n- **Inference engine**\n- **User interface**\n- **Explanation facility**\n- **Knowledge acquisition facility**\n- **External interface**\n- **Database**",
+      "hint": "2 core brains (KB, IE), 2 interfaces (User, External), 2 facilities (Explanation, Acquisition), plus working storage."
+    },
+    {
+      "id": "ai-004",
+      "topic": "Expert Systems Basics",
+      "question": "Distinguish between Factual Knowledge and Heuristic Knowledge in a knowledge base.",
+      "answer": "- **Factual knowledge:** Based on established **facts**.\n- **Heuristic knowledge:** Based on **practice, evaluation, experiences, and the ability to guess**.",
+      "hint": "Objective facts vs. rules of thumb from experience."
+    },
+    {
+      "id": "ai-005",
+      "topic": "Expert Systems Basics",
+      "question": "What are the 3 forms in which a User Interface can present explanations to a user?",
+      "answer": "- **Natural language** displayed on the screen\n- **Verbal narrations** in natural language\n- A **listing of rule numbers** displayed on the screen",
+      "hint": "Text, speech, or raw rule IDs."
+    },
+    {
+      "id": "ai-006",
+      "topic": "Expert Systems Basics",
+      "question": "What are the 4 design requirements of an expert system's User Interface?",
+      "answer": "- Help users accomplish goals in the **shortest possible way**\n- Work with users' **existing or desired work practices**\n- **Adapt to the user's requirements** (not the other way around)\n- Make **efficient use of the user's input**",
+      "hint": "Fast, fits workflow, adapts to user, efficient input."
+    },
+    {
+      "id": "ai-007",
+      "topic": "Expert Systems Basics",
+      "question": "What two key questions does the Explanation Facility allow users to ask?",
+      "answer": "- **How** the expert system reached a particular conclusion\n- **Why** a specific task (fact) is needed\n\nIt justifies the system's advice, analysis, or conclusion.",
+      "hint": "The 'How' and 'Why' of reasoning."
+    },
+    {
+      "id": "ai-008",
+      "topic": "Expert Systems Basics",
+      "question": "What is Knowledge Acquisition, and why is it critical in expert system development?",
+      "answer": "It includes **eliciting, collecting, analyzing, modeling, and validating** knowledge for knowledge engineering/management. It is considered the **major bottleneck** in expert system development.",
+      "hint": "Famous development bottleneck."
+    },
+    {
+      "id": "ai-009",
+      "topic": "Expert Systems Basics",
+      "question": "What is the role of the External Interface in an expert system?",
+      "answer": "It provides the communication link to the external environment, allowing the expert system to work with **external files** using programs written in conventional languages like `C` and `C++`.",
+      "hint": "Connects the expert system to external files and conventional code."
+    },
+    {
+      "id": "ai-010",
+      "topic": "Expert Systems Basics",
+      "question": "What 4 types of current-task data does the Database hold for the inference engine?",
+      "answer": "- The **user's answers** to questions\n- Any **data from outside sources**\n- Any **intermediate results** of the reasoning\n- Any **conclusions reached so far**",
+      "hint": "Inputs (user + outside) and reasoning outputs (intermediate + conclusions)."
+    },
+    {
+      "id": "ai-011",
+      "topic": "Inference Engine & Chaining",
+      "question": "What are the 3 functional elements of an Inference Engine and their roles?",
+      "answer": "- **Control system:** Determines the **order of testing** knowledge base rules.\n- **Rule interpreter:** Defines the **Boolean application rules**.\n- **Explanation mechanism:** **Justifies the outcome** to the user with the reasoning process.",
+      "hint": "Order of rules, Boolean logic, and justification."
+    },
+    {
+      "id": "ai-012",
+      "topic": "Inference Engine & Chaining",
+      "question": "How does Forward Chaining work, and what problems is it best used for?",
+      "answer": "Moves from **facts → goal (conclusion)** by matching each rule's condition (`IF`) with facts in working memory. Best for **open-ended problems** involving **design or planning**.",
+      "hint": "Data-driven: matches IF part first."
+    },
+    {
+      "id": "ai-013",
+      "topic": "Inference Engine & Chaining",
+      "question": "How does Backward Chaining work, and when is it best suited?",
+      "answer": "Starts from an assumed **goal/sub-goal** and matches it with a rule's conclusion (`THEN`); its premise becomes the new sub-goal. Best when **possible conclusions are limited in number and well defined**.",
+      "hint": "Goal-driven: matches THEN part first."
+    },
+    {
+      "id": "ai-014",
+      "topic": "Inference Engine & Chaining",
+      "question": "Forward Chaining vs. Backward Chaining: What is the key difference in rule matching and use cases?",
+      "answer": "- **Forward:** Matches `IF` (condition) from facts → conclusion; best for **open-ended design/planning**.\n- **Backward:** Matches `THEN` (conclusion) from goal → sub-goals; best for **limited, well-defined conclusions**.",
+      "hint": "Compare IF vs THEN matching and open-ended vs limited goals."
+    },
+    {
+      "id": "ai-015",
+      "topic": "Expert System Architectures",
+      "question": "What are the two main types of Expert System Architectures?",
+      "answer": "- **Rule-based system architecture** (production systems)\n- **Non-production system architecture**",
+      "hint": "Production (rules) vs. Non-production (structured schemes)."
+    },
+    {
+      "id": "ai-016",
+      "topic": "Expert System Architectures",
+      "question": "How does a Rule-Based (Production) System architecture represent knowledge and perform inference?",
+      "answer": "It stores knowledge as **production rules (`IF-THEN`)** with a condition on the **left-hand side** and conclusion/action on the **right-hand side**. Inference chains recursively through rules (forward or backward) until a conclusion is reached or failure occurs.",
+      "hint": "Most common expert system architecture; LHS condition, RHS action."
+    },
+    {
+      "id": "ai-017",
+      "topic": "Expert System Architectures",
+      "question": "What 4 structured representation schemes are used in Non-Production Systems instead of rules?",
+      "answer": "- **Semantic/associative networks**\n- **Frames**\n- **Tree structures (decision trees)**\n- **Neural networks**",
+      "hint": "Networks, frames, trees, and brain-inspired nets."
+    },
+    {
+      "id": "ai-018",
+      "topic": "Expert System Architectures",
+      "question": "How is a Decision Tree structured, and what do its internal nodes, branches, and terminal nodes represent?",
+      "answer": "Structured **top-to-bottom**, taking object properties as input and outputting a **Boolean value (yes/no)**.\n- **Internal nodes:** Test of one property/attribute\n- **Branches:** Possible values of that test\n- **Terminal nodes:** Object identities or final decisions",
+      "hint": "Top-to-bottom yes/no tree: node = test, branch = value, leaf = outcome."
+    },
+    {
+      "id": "ai-019",
+      "topic": "Expert System Architectures",
+      "question": "What are the 3 functional components of a Blackboard System Architecture?",
+      "answer": "- **Blackboard:** Global database for sharing input data, partial solutions, alternatives, and final solutions.\n- **Knowledge sources:** Independent modules containing problem-solving knowledge.\n- **Control unit:** Determines which knowledge sources to execute for an optimal solution.",
+      "hint": "Shared global board, independent experts, and a scheduler."
+    },
+    {
+      "id": "ai-020",
+      "topic": "Expert System Architectures",
+      "question": "How is knowledge represented in a Neural Network?",
+      "answer": "By the **pattern of connections** formed between interconnected processing elements (**neurons**) and by **adjusting the weights** of those connections.",
+      "hint": "Connections + weights, modeled on the human brain."
+    },
+    {
+      "id": "ai-021",
+      "topic": "Machine Learning Paradigms",
+      "question": "Define Machine Learning and an ML Model.",
+      "answer": "- **Machine Learning:** The process of **training a model** to make useful predictions from data.\n- **ML Model:** A complex collection of numbers representing the **mathematical relationship** between input feature patterns and output label values.",
+      "hint": "Training process vs. mathematical relationship."
+    },
+    {
+      "id": "ai-022",
+      "topic": "Machine Learning Paradigms",
+      "question": "Compare the 3 categories of Machine Learning based on how they learn.",
+      "answer": "- **Supervised learning:** Learns from **labeled data** (established dataset with answers).\n- **Unsupervised learning:** Finds patterns in **unlabeled data** (no specific answers provided).\n- **Reinforcement learning:** Learns through **trial and error** using feedback from action outcomes.",
+      "hint": "Labeled vs. Unlabeled vs. Trial-and-error feedback."
+    },
+    {
+      "id": "ai-023",
+      "topic": "Machine Learning Paradigms",
+      "question": "Regression vs. Classification in Supervised Learning: How do they differ?",
+      "answer": "- **Regression:** Predicts values of a **continuous variable** (e.g., predicting rainfall amount/weather).\n- **Classification:** Predicts the likelihood an item belongs to a **distinct set of categories** (e.g., spam detection, cat in photo).",
+      "hint": "Continuous number vs. discrete category."
+    },
+    {
+      "id": "ai-024",
+      "topic": "Machine Learning Paradigms",
+      "question": "Binary Classification vs. Multiclass Classification: Give the definition and an example of each.",
+      "answer": "- **Binary classification:** Outputs from a class with **only 2 values** (e.g., `rain` or `no rain`).\n- **Multiclass classification:** Outputs from a class with **more than 2 values** (e.g., `rain`, `hail`, `snow`, or `sleet`).",
+      "hint": "Exactly 2 outcomes vs. 3 or more outcomes."
+    },
+    {
+      "id": "ai-025",
+      "topic": "Machine Learning Paradigms",
+      "question": "What is Clustering in Unsupervised Learning, and what is a common application?",
+      "answer": "**Clustering** groups items with **common properties** from unlabeled data (e.g., suggesting contacts to add to a group). Clustering and **association** are also used in classifiers to identify spam e-mail.",
+      "hint": "Grouping similar unlabeled items together."
+    },
+    {
+      "id": "ai-026",
+      "topic": "Machine Learning Paradigms",
+      "question": "How does Reinforcement Learning work in robotics or game playing?",
+      "answer": "The agent learns via **trial and error** and receives feedback from outcomes to reach the best result (e.g., a robot learning to climb stairs **recalibrates its data** whenever it falls until it succeeds).",
+      "hint": "Robot climbing stairs example."
+    },
+    {
+      "id": "ai-027",
+      "topic": "Supervised Learning Pipeline",
+      "question": "What are the 5 core concepts of Supervised Machine Learning?",
+      "answer": "- **Data**\n- **Model**\n- **Training**\n- **Evaluation**\n- **Inference**",
+      "hint": "The end-to-end lifecycle from raw input to real-world prediction."
+    },
+    {
+      "id": "ai-028",
+      "topic": "Supervised Learning Pipeline",
+      "question": "Distinguish between Features and Labels, and between Labeled and Unlabeled Examples.",
+      "answer": "- **Features:** Input values used to predict the label.\n- **Label:** The answer/target value to predict.\n- **Labeled example:** Has **both features and a label**.\n- **Unlabeled example:** Has **features only (no label)**.",
+      "hint": "Inputs vs. target answer."
+    },
+    {
+      "id": "ai-029",
+      "topic": "Supervised Learning Pipeline",
+      "question": "Why does a large dataset NOT guarantee diversity, and why does high diversity NOT guarantee sufficient size?",
+      "answer": "- **Large ≠ Diverse:** 100 years of weather data for **July only** predicts other months poorly.\n- **Diverse ≠ Large enough:** Data covering **every month** for only a **few years** lacks enough examples to capture variability.",
+      "hint": "Think of the July-only vs. few-years weather dataset examples."
+    },
+    {
+      "id": "ai-030",
+      "topic": "Supervised Learning Pipeline",
+      "question": "Do datasets with more features always produce better ML models? Why or why not?",
+      "answer": "**No.** While more features can help discover additional patterns, some features may have **no causal relationship to the label**, which fails to improve (or hurts) predictions.",
+      "hint": "Think about causal relationship to the label."
+    },
+    {
+      "id": "ai-031",
+      "topic": "Supervised Learning Pipeline",
+      "question": "What is Loss in machine learning training?",
+      "answer": "The **difference between the model's predicted value and the label's actual value**. The model uses loss to gradually update its solution for better predictions (e.g., predicted `1.15` vs. actual `0.75`).",
+      "hint": "Prediction error that drives model updates."
+    },
+    {
+      "id": "ai-032",
+      "topic": "Supervised Learning Pipeline",
+      "question": "What are the 3 steps in training a supervised ML model?",
+      "answer": "1. Take in a **single labeled example** and output a prediction.\n2. **Compare** the predicted value with the actual value (loss) and **update its solution**.\n3. **Repeat** this process for every labeled example in the dataset.",
+      "hint": "Predict → Compare & Update → Repeat."
+    },
+    {
+      "id": "ai-033",
+      "topic": "Supervised Learning Pipeline",
+      "question": "How does Model Evaluation work?",
+      "answer": "Uses a **labeled dataset**, but feeds the model **only the features**, then compares the model's predictions against the **labels' true values** to measure how well it has learned before deployment.",
+      "hint": "Hide the labels from the model, then grade its predictions."
+    },
+    {
+      "id": "ai-034",
+      "topic": "Supervised Learning Pipeline",
+      "question": "What is Inference in machine learning, and how does it differ from Evaluation?",
+      "answer": "- **Inference:** Using a trained, evaluated model to make predictions on **unlabeled examples** in real-world use (e.g., predicting rainfall from current temp/pressure/humidity).\n- **Evaluation:** Tests the model on **labeled examples** (withholding labels) to check accuracy before deployment.",
+      "hint": "Evaluation = testing with known answers; Inference = real predictions on unlabeled data."
+    }
+  ],
+  "keywords": [
+    {
+      "id": "ai-kw-001",
+      "topic": "Expert Systems Basics",
+      "term": "Expert System",
+      "definition": "An intelligent computer program using **knowledge** and **inference procedures** to solve complex problems requiring significant human expertise.",
+      "examTip": "Must be able to explain its reasoning, handle errors, and consider multiple hypotheses simultaneously."
+    },
+    {
+      "id": "ai-kw-002",
+      "topic": "Expert Systems Basics",
+      "term": "Knowledge Base",
+      "definition": "A collection of domain information storing both **factual knowledge** (facts) and **heuristic knowledge** (practice, evaluation, experience, guessing).",
+      "examTip": "Don't confuse with the Database—the Knowledge Base holds domain rules/facts, while the Database holds current task/working data."
+    },
+    {
+      "id": "ai-kw-003",
+      "topic": "Expert Systems Basics",
+      "term": "Factual vs. Heuristic Knowledge",
+      "definition": "**Factual** is based on objective facts; **Heuristic** is based on **practice, evaluation, experiences, and the ability to guess**.",
+      "examTip": "Classic MCQ pair: 'ability to guess' and 'experience' always point to heuristic knowledge."
+    },
+    {
+      "id": "ai-kw-004",
+      "topic": "Expert Systems Basics",
+      "term": "User Interface",
+      "definition": "Component enabling user-system communication; displays explanations via **on-screen natural language**, **verbal narrations**, or **rule number listings**.",
+      "examTip": "Must adapt to the user's requirements—not force the user to adapt to the system."
+    },
+    {
+      "id": "ai-kw-005",
+      "topic": "Expert Systems Basics",
+      "term": "Explanation Facility",
+      "definition": "Module allowing users to ask **how** a conclusion was reached and **why** a specific fact/task is needed, justifying advice or analysis.",
+      "examTip": "Remember the two magic words: **How** (conclusion) and **Why** (fact needed)."
+    },
+    {
+      "id": "ai-kw-006",
+      "topic": "Expert Systems Basics",
+      "term": "Knowledge Acquisition Facility",
+      "definition": "Process of **eliciting, collecting, analyzing, modeling, and validating** knowledge for knowledge engineering projects.",
+      "examTip": "High-yield MCQ fact: Knowledge acquisition is the **major bottleneck** in expert system development."
+    },
+    {
+      "id": "ai-kw-007",
+      "topic": "Expert Systems Basics",
+      "term": "External Interface",
+      "definition": "Communication link between the expert system and external environment, allowing interaction with external files via conventional languages like `C` and `C++`.",
+      "examTip": "Key trigger phrase: 'external files' and conventional languages (`C`/`C++`)."
+    },
+    {
+      "id": "ai-kw-008",
+      "topic": "Expert Systems Basics",
+      "term": "Database (Working Memory)",
+      "definition": "Organized data store used by the inference engine during problem solving to hold **user answers, outside data, intermediate results, and conclusions reached so far**.",
+      "examTip": "Holds **current task** data—distinct from the permanent domain rules in the Knowledge Base."
+    },
+    {
+      "id": "ai-kw-009",
+      "topic": "Inference Engine & Chaining",
+      "term": "Inference Engine",
+      "definition": "Module that acquires insights from the knowledge base by repeatedly applying rules to working memory until a goal state is produced or confirmed.",
+      "examTip": "Consists of 3 elements: **Control system**, **Rule interpreter**, and **Explanation mechanism**."
+    },
+    {
+      "id": "ai-kw-010",
+      "topic": "Inference Engine & Chaining",
+      "term": "Control System (Inference Engine)",
+      "definition": "Functional element of the inference engine that determines the **order of testing** in the knowledge base rules.",
+      "examTip": "Don't mix up with Rule Interpreter (Boolean rules) or Blackboard Control Unit (chooses knowledge sources)."
+    },
+    {
+      "id": "ai-kw-011",
+      "topic": "Inference Engine & Chaining",
+      "term": "Rule Interpreter",
+      "definition": "Functional element of the inference engine that defines the **Boolean application rules**.",
+      "examTip": "Keyword trigger: **Boolean** application rules."
+    },
+    {
+      "id": "ai-kw-012",
+      "topic": "Inference Engine & Chaining",
+      "term": "Forward Chaining",
+      "definition": "Inference strategy moving from **facts → goal** by matching rule conditions (`IF`) with working memory facts.",
+      "examTip": "Best for **open-ended problems** of **design** or **planning**."
+    },
+    {
+      "id": "ai-kw-013",
+      "topic": "Inference Engine & Chaining",
+      "term": "Backward Chaining",
+      "definition": "Inference strategy starting from an assumed goal/sub-goal and matching rule conclusions (`THEN`), turning premises into new sub-goals.",
+      "examTip": "Best when **possible conclusions are limited in number and well defined**."
+    },
+    {
+      "id": "ai-kw-014",
+      "topic": "Expert System Architectures",
+      "term": "Rule-Based (Production) System",
+      "definition": "The **most common** expert system architecture; represents knowledge as `IF-THEN` production rules (**LHS** = condition, **RHS** = conclusion/action).",
+      "examTip": "Also called **production systems**; chains recursively forward or backward until conclusion or failure."
+    },
+    {
+      "id": "ai-kw-015",
+      "topic": "Expert System Architectures",
+      "term": "Non-Production System",
+      "definition": "Expert system architecture using structured representations instead of rules: **semantic/associative networks, frames, decision trees, and neural networks**.",
+      "examTip": "Know all 4 examples—common enumeration or 'which is NOT a non-production scheme' MCQ."
+    },
+    {
+      "id": "ai-kw-016",
+      "topic": "Expert System Architectures",
+      "term": "Decision Tree",
+      "definition": "**Top-to-bottom** tree taking object properties as input and outputting a **Boolean (yes/no)** decision; internal nodes = property tests, branches = test values, terminal nodes = outcomes.",
+      "examTip": "Restaurant example attributes: `Alternative`, `Bar`, `Fri/Sat`, `Hungry`, `Customers`, `Raining`, `Reservation`, `Wait Estimate`."
+    },
+    {
+      "id": "ai-kw-017",
+      "topic": "Expert System Architectures",
+      "term": "Blackboard System Architecture",
+      "definition": "Knowledge-based architecture where independent **knowledge sources** communicate via a shared **blackboard** (global database), coordinated by a **control unit**.",
+      "examTip": "3 components: **Blackboard** (global DB), **Knowledge sources** (independent modules), **Control unit** (execution selector)."
+    },
+    {
+      "id": "ai-kw-018",
+      "topic": "Expert System Architectures",
+      "term": "Neural Network",
+      "definition": "Computing system modeled on the human brain's mesh of **neurons** (each accepts inputs and outputs a **single output**); knowledge is stored in **connection patterns and weights**.",
+      "examTip": "Remember: each neuron produces a **single output**, and learning adjusts **connection weights**."
+    },
+    {
+      "id": "ai-kw-019",
+      "topic": "Machine Learning Paradigms",
+      "term": "Machine Learning (ML)",
+      "definition": "The process of **training a model** to make useful predictions from data.",
+      "examTip": "Three main categories: **Supervised**, **Unsupervised**, and **Reinforcement** learning."
+    },
+    {
+      "id": "ai-kw-020",
+      "topic": "Machine Learning Paradigms",
+      "term": "ML Model",
+      "definition": "A complex collection of numbers defining the **mathematical relationship** from specific input feature patterns to specific output label values.",
+      "examTip": "Discovers patterns through **training** to predict on unseen data."
+    },
+    {
+      "id": "ai-kw-021",
+      "topic": "Machine Learning Paradigms",
+      "term": "Supervised Learning",
+      "definition": "ML paradigm trained on an established set of **labeled data**; divided into **regression** and **classification**.",
+      "examTip": "Key trigger: **labeled data** (answers are provided during training)."
+    },
+    {
+      "id": "ai-kw-022",
+      "topic": "Machine Learning Paradigms",
+      "term": "Regression",
+      "definition": "Supervised learning type that predicts values of a **continuous variable** (e.g., predicting rainfall amount or weather measurements).",
+      "examTip": "Continuous numeric value = Regression; discrete category = Classification."
+    },
+    {
+      "id": "ai-kw-023",
+      "topic": "Machine Learning Paradigms",
+      "term": "Classification",
+      "definition": "Supervised learning type predicting the likelihood an item belongs to a **distinct set of categories** (e.g., spam e-mail, cat in photo).",
+      "examTip": "Split into **Binary** (2 values) and **Multiclass** (>2 values)."
+    },
+    {
+      "id": "ai-kw-024",
+      "topic": "Machine Learning Paradigms",
+      "term": "Binary vs. Multiclass Classification",
+      "definition": "**Binary** outputs from a class of **only 2 values** (`rain`/`no rain`); **Multiclass** outputs from a class of **more than 2 values** (`rain`/`hail`/`snow`/`sleet`).",
+      "examTip": "Watch the exact boundary: 2 values = Binary, >2 values = Multiclass."
+    },
+    {
+      "id": "ai-kw-025",
+      "topic": "Machine Learning Paradigms",
+      "term": "Unsupervised Learning & Clustering",
+      "definition": "Learns from **unlabeled data** (no answers provided); **clustering** groups items with common properties (e.g., contact suggestions, social media data).",
+      "examTip": "Note: Classifiers using **clustering and association** are also applied to detect spam e-mail."
+    },
+    {
+      "id": "ai-kw-026",
+      "topic": "Machine Learning Paradigms",
+      "term": "Reinforcement Learning",
+      "definition": "ML paradigm learning through **trial and error** using feedback from action outcomes to reach the best result (e.g., **robotics** climbing stairs, **game playing**).",
+      "examTip": "Key trigger phrases: **trial and error**, **feedback**, **recalibrated**, robotics/games."
+    },
+    {
+      "id": "ai-kw-027",
+      "topic": "Supervised Learning Pipeline",
+      "term": "5 Core Concepts of Supervised ML",
+      "definition": "**Data**, **Model**, **Training**, **Evaluation**, and **Inference**.",
+      "examTip": "Easy sequence mnemonic: **D-M-T-E-I** (Data → Model → Training → Evaluation → Inference)."
+    },
+    {
+      "id": "ai-kw-028",
+      "topic": "Supervised Learning Pipeline",
+      "term": "Features vs. Label",
+      "definition": "**Features** are the input values used to predict; the **Label** is the target answer the model must predict.",
+      "examTip": "A dataset entry (example) with both = **labeled example**; features only = **unlabeled example**."
+    },
+    {
+      "id": "ai-kw-029",
+      "topic": "Supervised Learning Pipeline",
+      "term": "Dataset Size vs. Diversity",
+      "definition": "**Size** = number of examples; **Diversity** = range those examples cover. Neither guarantees the other.",
+      "examTip": "Trap: 100 years of July-only data = large but not diverse; few years of all 12 months = diverse but too small."
+    },
+    {
+      "id": "ai-kw-030",
+      "topic": "Supervised Learning Pipeline",
+      "term": "Feature Count Trap",
+      "definition": "More features can reveal more patterns, but do **not always** improve models because some features lack a **causal relationship** to the label.",
+      "examTip": "During training, practitioners can add/remove features (like `time_of_day`) to test if predictions improve."
+    },
+    {
+      "id": "ai-kw-031",
+      "topic": "Supervised Learning Pipeline",
+      "term": "Loss",
+      "definition": "The **difference between the predicted value and the label's actual value**, used by the model to gradually update its solution during training.",
+      "examTip": "Lower loss = predictions closer to true values on average across the dataset."
+    },
+    {
+      "id": "ai-kw-032",
+      "topic": "Supervised Learning Pipeline",
+      "term": "Model Training",
+      "definition": "Iterative process on **labeled examples**: (1) predict on one example, (2) compare to actual value & update solution, (3) repeat for every example in the dataset.",
+      "examTip": "Goal is learning the relationship to predict well on **unseen data**."
+    },
+    {
+      "id": "ai-kw-033",
+      "topic": "Supervised Learning Pipeline",
+      "term": "Model Evaluation",
+      "definition": "Testing a trained model using a **labeled dataset** by feeding **only the features** and comparing predictions to the labels' true values.",
+      "examTip": "If results are unsatisfactory, perform more training and evaluation before deployment."
+    },
+    {
+      "id": "ai-kw-034",
+      "topic": "Supervised Learning Pipeline",
+      "term": "Inference",
+      "definition": "Using a satisfied, evaluated model to make predictions on **unlabeled examples** in real-world applications.",
+      "examTip": "Contrast with Training & Evaluation: **Inference** is the ONLY stage that uses **unlabeled examples**."
+    }
+  ]
+}

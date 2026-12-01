@@ -1,0 +1,474 @@
+{
+  "id": "qm",
+  "name": "QM",
+  "lastUpdated": "2026-12-01T13:50:00Z",
+  "sources": [
+    "05Hand1_QM(prefi).md"
+  ],
+  "flashcards": [
+    {
+      "id": "qm-001",
+      "topic": "Random Variables",
+      "question": "What is a **random variable**, what are its three alternate names, and how are the variable and its values denoted?",
+      "answer": "A **random variable** (a.k.a. **chance variable**, **stochastic variable**, or **variate**) is a function whose **domain is a sample space** and whose **range is a set of real numbers**. The variable is denoted by an **uppercase letter** (e.g., `X`), while its possible values use the **lowercase letter** (e.g., `x`).",
+      "hint": "Think: domain -> range, uppercase vs. lowercase."
+    },
+    {
+      "id": "qm-002",
+      "topic": "Random Variables",
+      "question": "**Discrete** vs. **Continuous** random variable: what is the key distinction?",
+      "answer": "- **Discrete:** Assumes a **finite or countable** number of outcomes that can be **listed** (typically counted).\n- **Continuous:** Assumes an **uncountable** number of values represented by **intervals on a number line** (typically measured).",
+      "hint": "Counted and listable vs. measured on an interval."
+    },
+    {
+      "id": "qm-003",
+      "topic": "Random Variables",
+      "question": "Classify each as **Discrete** or **Continuous**: (1) defective products in a batch, (2) lifespan of a light bulb, (3) text messages received per day, (4) time to finish an exam, (5) rainfall in a day.",
+      "answer": "- **Discrete (countable):** defective products in a batch, text messages received per day.\n- **Continuous (measured interval):** lifespan of a light bulb, time to finish an exam, amount of rainfall in a day.",
+      "hint": "Time, weight, volume, distance, temperature, height, and rainfall are always continuous."
+    },
+    {
+      "id": "qm-004",
+      "topic": "Random Variables",
+      "question": "If a coin is flipped 10 times and `X` counts the number of heads, what is the set of possible values of `X`, and what type of random variable is it?",
+      "answer": "`X = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10}`. It is a **discrete random variable** because its outcomes are finite and countable (11 possible values, including `0`).",
+      "hint": "Don't forget 0 heads is a valid outcome!"
+    },
+    {
+      "id": "qm-005",
+      "topic": "Probability Distributions",
+      "question": "What is a **probability distribution**, and what does it allow engineers and analysts to do?",
+      "answer": "A **probability distribution** describes how the possible values of a random variable are distributed and **how likely each value is to occur**. It moves from individual random outcomes to a mathematical model for estimating **risks**, predicting **system behavior**, evaluating **performance**, and making data-driven decisions under uncertainty.",
+      "hint": "Pairs every possible outcome with its likelihood."
+    },
+    {
+      "id": "qm-006",
+      "topic": "Probability Distributions",
+      "question": "What are the **3 fundamental properties** of any valid probability distribution?",
+      "answer": "- **Non-negativity:** `P(X = x) >= 0` (probabilities cannot be negative).\n- **Sum to 1:** `∑ P(X = x) = 1` (all probabilities must total exactly 1).\n- **Event structure:** Events are **mutually exclusive** and **collectively exhaustive**.",
+      "hint": "Non-negative, sums to 1, and two properties of the events."
+    },
+    {
+      "id": "qm-007",
+      "topic": "Probability Distributions",
+      "question": "**Mutually Exclusive** vs. **Collectively Exhaustive** events: what is the difference?",
+      "answer": "- **Mutually exclusive:** Events **cannot occur at the same time** (no overlap).\n- **Collectively exhaustive:** The events **cover all possible outcomes** of the experiment (at least one must occur).",
+      "hint": "No overlap vs. covers 100% of possibilities."
+    },
+    {
+      "id": "qm-008",
+      "topic": "Probability Distributions",
+      "question": "Classify each experiment as mutually exclusive and/or collectively exhaustive: (1) Rolling a 6-sided die, (2) Home type: detached house vs. multi-unit/townhouse, (3) Driving an American, European, or Japanese car, (4) Random day in 2018 is weekday or weekend.",
+      "answer": "- **6-sided die:** Mutually exclusive **and** collectively exhaustive.\n- **Home structure:** **Mutually exclusive** (cannot be both, though other types exist).\n- **Car origin:** **Neither** (not mutually exclusive—can drive multiple; not collectively exhaustive—e.g., Korean cars).\n- **Weekday vs. weekend:** **Collectively exhaustive** (covers all days).",
+      "hint": "Check if two options can happen together, and whether any option is missing."
+    },
+    {
+      "id": "qm-009",
+      "topic": "Probability Distributions",
+      "question": "What are the **8 steps** in the procedure for solving a discrete probability distribution problem?",
+      "answer": "- 1. Identify the **Given: Experiment**\n- 2. **Define `X`**\n- 3. **List possible values** of `X`\n- 4. **Calculate `P(X = x)`**\n- 5. **Check `∑ P(X = x) = 1`**\n- 6. **Construct probability table**\n- 7. **Construct probability graph**\n- 8. **Interpret the distribution**",
+      "hint": "Experiment -> Define X -> List -> Calculate -> Check sum=1 -> Table -> Graph -> Interpret."
+    },
+    {
+      "id": "qm-010",
+      "topic": "Expected Value",
+      "question": "What is the **expected value** `E(X)` of a discrete random variable, and what is its formula?",
+      "answer": "The **expected value** is the **weighted average** of all possible values of `X`, where the weights are their corresponding probabilities:\n`E(X) = ∑ x · P(X = x)`",
+      "hint": "Multiply each value by its probability and sum them all."
+    },
+    {
+      "id": "qm-011",
+      "topic": "Expected Value",
+      "question": "If a system's expected number of errors is `E(X) = 0.75` per operation, does that mean it will have 0.75 errors in one operation? How is `E(X)` properly interpreted?",
+      "answer": "**No**—you cannot have three-quarters of an error in a single operation. `E(X) = 0.75` means that **over a large number of operations**, the **long-run average** number of errors per operation tends toward `0.75`.",
+      "hint": "Expected value does NOT need to be a possible single-trial value."
+    },
+    {
+      "id": "qm-012",
+      "topic": "Expected Value",
+      "question": "An admin tracks monthly SSD failures per rack: `P(0)=0.50`, `P(1)=0.30`, `P(2)=0.15`, `P(3)=0.05`. Compute `E(X)` and state its practical interpretation.",
+      "answer": "`E(X) = (0×0.50) + (1×0.30) + (2×0.15) + (3×0.05) = 0 + 0.30 + 0.30 + 0.15 = 0.75` failed drives/month.\n**Interpretation:** Stocking **1 replacement drive per rack monthly** covers the expected average loss.",
+      "hint": "Sum x · P(X = x) for x = 0, 1, 2, 3."
+    },
+    {
+      "id": "qm-013",
+      "topic": "Expected Value",
+      "question": "A reseller's daily phone sales probabilities are: `0 (5%)`, `1 (10%)`, `2 (12%)`, `3 (15%)`, `4 (18%)`, `5 (40%)`. What is `E(X)`?",
+      "answer": "`E(X) = 0(0.05) + 1(0.10) + 2(0.12) + 3(0.15) + 4(0.18) + 5(0.40) = 0 + 0.10 + 0.24 + 0.45 + 0.72 + 2.00 = 3.51` phones/day (**~3–4 phones per day**).",
+      "hint": "Convert percentages to decimals first and verify they sum to 1.00."
+    },
+    {
+      "id": "qm-014",
+      "topic": "Discrete Distributions",
+      "question": "Name the **5 discrete probability distributions** covered in the handout.",
+      "answer": "- **Bernoulli Distribution**\n- **Binomial Distribution**\n- **Poisson Distribution**\n- **Geometric Distribution**\n- **Discrete Uniform Distribution**",
+      "hint": "B-B-P-G-DU."
+    },
+    {
+      "id": "qm-015",
+      "topic": "Discrete Distributions",
+      "question": "**Bernoulli** vs. **Binomial** vs. **Geometric** distribution: how do they differ?",
+      "answer": "- **Bernoulli:** A **single trial** with two outcomes: success (`1`, prob `p`) or failure (`0`, prob `1 - p`).\n- **Binomial:** Number of successes (`k`) in **`n` independent** Bernoulli trials.\n- **Geometric:** Number of repeated Bernoulli trials needed **until the first success** occurs.",
+      "hint": "1 trial vs. n trials counting successes vs. trials until 1st success."
+    },
+    {
+      "id": "qm-016",
+      "topic": "Discrete Distributions",
+      "question": "What does the **Discrete Uniform Distribution** model? Give an example with its probability formula.",
+      "answer": "It assigns **equal probability** to every outcome in a **finite set**. Example: rolling a fair six-sided die, where `P(X = x) = 1/6` for each face `x ∈ {1, 2, 3, 4, 5, 6}`.",
+      "hint": "Every finite outcome has probability 1/N."
+    },
+    {
+      "id": "qm-017",
+      "topic": "Discrete Distributions",
+      "question": "What does the **Geometric Distribution** measure, and is it discrete or continuous?",
+      "answer": "It is a **discrete** distribution that measures the **number of repeated independent Bernoulli trials needed until the first success occurs**.",
+      "hint": "Stops as soon as the 1st success happens."
+    },
+    {
+      "id": "qm-018",
+      "topic": "Discrete Distributions",
+      "question": "According to the distribution overview table, what are the **primary parameters** and **classic applications** of the Binomial and Poisson distributions?",
+      "answer": "- **Binomial (Discrete):** Parameters `n` (trials) and `p` (probability) — **pass/fail counts in quality control**.\n- **Poisson (Discrete):** Parameter `λ` (rate) — **customer arrivals per hour**.",
+      "hint": "Fixed trials + probability vs. average rate per interval."
+    },
+    {
+      "id": "qm-019",
+      "topic": "Discrete Distributions",
+      "question": "Two independent chips each have a `10%` defect rate (`X` = defective chips). What are `P(X=0)`, `P(X=1)`, and `P(X=2)`, and how do you verify the distribution?",
+      "answer": "`P(X=0) = 0.81` (81%), `P(X=1) = 0.18` (18%), `P(X=2) = 0.01` (1%).\n**Verification:** Every probability is `>= 0`, and `0.81 + 0.18 + 0.01 = 1.00`.",
+      "hint": "0.9×0.9, 2×0.1×0.9, and 0.1×0.1."
+    },
+    {
+      "id": "qm-020",
+      "topic": "Continuous Distributions",
+      "question": "Name the **5 continuous probability distributions** covered in the handout.",
+      "answer": "- **Normal (Gaussian) Distribution**\n- **Continuous Uniform Distribution**\n- **Exponential Distribution**\n- **Student's t-Distribution**\n- **Chi-Square (`χ²`) Distribution**",
+      "hint": "N-CU-E-t-Chi2."
+    },
+    {
+      "id": "qm-021",
+      "topic": "Continuous Distributions",
+      "question": "What are the parameters, shape, classic applications, and **Empirical Rule** percentages of the **Normal (Gaussian) Distribution**?",
+      "answer": "A **symmetric, bell-shaped** continuous distribution parameterized by **mean `μ`** and **standard deviation `σ`** (e.g., heights, standardized test scores).\n- **Empirical Rule:** `68.27%` within `±1σ`, `95.45%` within `±2σ`, and `99.73%` within `±3σ`.",
+      "hint": "68.27% – 95.45% – 99.73%."
+    },
+    {
+      "id": "qm-022",
+      "topic": "Continuous Distributions",
+      "question": "What is the **Continuous Uniform Distribution**, and what is its probability density function `f(x)`?",
+      "answer": "It assigns **constant probability density** across a bounded interval `[a, b]`:\n`f(x) = 1 / (b - a)` for `a <= x <= b`.",
+      "hint": "Height of a rectangle with width (b - a) and total area 1."
+    },
+    {
+      "id": "qm-023",
+      "topic": "Continuous Distributions",
+      "question": "**Poisson** vs. **Exponential** distribution: how are they related, and how do their categories and applications differ?",
+      "answer": "- **Poisson (Discrete, param `λ`):** Counts the **number of events** occurring in a fixed interval (e.g., customer arrivals per hour).\n- **Exponential (Continuous, param `λ`):** Models the **waiting time between consecutive events** in a Poisson process (e.g., component lifespan, wait times).",
+      "hint": "Count of events (discrete) vs. time between events (continuous)."
+    },
+    {
+      "id": "qm-024",
+      "topic": "Continuous Distributions",
+      "question": "How does **Student's t-Distribution** compare to the Normal distribution, and when should you use it?",
+      "answer": "It is a **bell-shaped curve with heavier tails** than the Normal distribution. It is heavily used in **hypothesis testing** when **sample sizes are small** or **population variance is unknown**.",
+      "hint": "Heavier tails + small n or unknown σ²."
+    },
+    {
+      "id": "qm-025",
+      "topic": "Continuous Distributions",
+      "question": "How is the **Chi-Square (`χ²`) Distribution** constructed, and what are its two primary applications?",
+      "answer": "It is formed by **summing the squares of independent standard normal variables**. It is widely applied in **variance testing** and **goodness-of-fit** evaluations.",
+      "hint": "Sum of squared Z's -> variance & goodness-of-fit."
+    },
+    {
+      "id": "qm-026",
+      "topic": "Binomial Distribution",
+      "question": "What are the **4 defining characteristics** required for an experiment to follow a Binomial distribution?",
+      "answer": "- 1. **Fixed number of trials (`n`)** — each repetition is a trial.\n- 2. **Independent trials** — one trial's outcome does not affect another.\n- 3. **Two mutually exclusive outcomes** per trial — **success** or **failure**.\n- 4. **Fixed probability of success (`p`)** across every trial.",
+      "hint": "Fixed n, Independent, Two outcomes, Fixed p."
+    },
+    {
+      "id": "qm-027",
+      "topic": "Binomial Distribution",
+      "question": "Write the **Binomial Distribution formula** and define `n`, `p`, `q`, and `r`.",
+      "answer": "`P(X = r) = [n! / ((n - r)! r!)] × p^r · q^(n - r)`\n- `n` = number of trials (sample size)\n- `p` = probability of success on a single trial\n- `r` = number of successes (`0, 1, 2, ..., n`)\n- `q = 1 - p` = probability of failure",
+      "hint": "Combinations C(n, r) times p^r times q^(n-r)."
+    },
+    {
+      "id": "qm-028",
+      "topic": "Binomial Distribution",
+      "question": "Do these follow a Binomial distribution? (1) `X` = wins in 10 random 8-horse races when picking 1 horse at random. (2) `X` = number of 6s in 20 rolls of a fair 6-sided die.",
+      "answer": "**Yes to both.** Even though each race has 8 horses and a die has 6 faces, we collapse each trial into **two mutually exclusive outcomes** (win vs. lose; rolling a 6 vs. not rolling a 6) with fixed `n`, independent trials, and constant `p`.",
+      "hint": "Multi-outcome trials become binomial when grouped into 'target event' vs. 'not target event'."
+    },
+    {
+      "id": "qm-029",
+      "topic": "Binomial Distribution",
+      "question": "Worked Binomial Problem: `85%` of adults have a Facebook account. What is the probability that **exactly 3 of 5** randomly selected adults have one?",
+      "answer": "Given `n = 5`, `p = 0.85`, `q = 0.15`, `r = 3`:\n`P(X = 3) = [5! / (2! 3!)] × (0.85)^3 × (0.15)^2 = 10 × 0.01382 = 0.1382` (**13.82%**).",
+      "hint": "C(5, 3) = 10; don't forget to square q = 0.15."
+    },
+    {
+      "id": "qm-030",
+      "topic": "Poisson Distribution",
+      "question": "What are the **4 characteristics** of a Poisson distribution?",
+      "answer": "- 1. Outcomes of interest are **rare** relative to possible outcomes.\n- 2. Constant average number of outcomes per time/space interval is **`λ`** (or `μ`).\n- 3. Occurrences are **random and independent** (one does not influence another).\n- 4. Probability of an occurrence in a given segment is the **same for all segments**.",
+      "hint": "Rare events, constant rate λ, independent, uniform across segments."
+    },
+    {
+      "id": "qm-031",
+      "topic": "Poisson Distribution",
+      "question": "Write the **Poisson Distribution formula** and define each symbol (`μ`/`λ`, `e`, `x`).",
+      "answer": "`P(X = x) = (μ^x · e^(-μ)) / x!`\n- `μ` (or `λ`) = **mean number of occurrences** per unit (time, volume, area, distance)\n- `e ≈ 2.71828` = **base of the natural logarithm**\n- `x` = number of occurrences (`0, 1, 2, ...`)",
+      "hint": "Mean to the x, times e to the negative mean, divided by x factorial."
+    },
+    {
+      "id": "qm-032",
+      "topic": "Poisson Distribution",
+      "question": "In Poisson problems, how do you solve **\"fewer than 2\"** (`P(X < 2)`) vs. **\"more than 2\"** (`P(X > 2)`)?",
+      "answer": "- **Fewer than 2 (`P(X < 2)`):** Sum `P(X = 0) + P(X = 1)` (strictly `< 2` **excludes** 2).\n- **More than 2 (`P(X > 2)`):** Use the **complement rule**: `1 - P(X <= 2) = 1 - [P(X = 0) + P(X = 1) + P(X = 2)]`, because `x` has no upper bound.",
+      "hint": "Poisson has infinite upper tail (0, 1, 2, ...), so 'more than k' requires 1 - P(X <= k)."
+    },
+    {
+      "id": "qm-033",
+      "topic": "Poisson Distribution",
+      "question": "Worked Poisson Problem: Over 100 years, Calabarzon had 530 flash floods. Find the yearly mean `μ` and the probability of **exactly 2 flash floods** in a year.",
+      "answer": "- Step 1: `μ = 530 / 100 = 5.3` floods/year.\n- Step 2: `P(X = 2) = ((5.3)^2 · e^(-5.3)) / 2! = 0.0701` (**7.01%**).",
+      "hint": "Always scale total occurrences to the target single interval first."
+    },
+    {
+      "id": "qm-034",
+      "topic": "Poisson Distribution",
+      "question": "Worked Poisson Problem: A cloud payment gateway averages `μ = 3` requests/sec. How do you find `P(X > 2)`?",
+      "answer": "Use the **complement rule** `P(X > 2) = 1 - P(X <= 2)`:\n- `P(X = 0) = (3^0 e^(-3))/0! = 0.0498`\n- `P(X = 1) = (3^1 e^(-3))/1! = 0.1493`\n- `P(X = 2) = (3^2 e^(-3))/2! = 0.2241`\n- `P(X <= 2) = 0.4232` -> `P(X > 2) = 1 - 0.4232 = 0.5768` (**57.68%**).",
+      "hint": "Remember 0! = 1 and 3^0 = 1."
+    }
+  ],
+  "keywords": [
+    {
+      "id": "qm-kw-001",
+      "topic": "Random Variables",
+      "term": "Random Variable (X)",
+      "definition": "A function whose **domain is a sample space** and whose **range is a set of real numbers**. Also called a **chance variable**, **stochastic variable**, or **variate**.",
+      "examTip": "MCQs often test the alternate names: chance variable, stochastic variable, variate."
+    },
+    {
+      "id": "qm-kw-002",
+      "topic": "Random Variables",
+      "term": "Uppercase vs. Lowercase Notation",
+      "definition": "The random variable itself is denoted by an **uppercase letter** (`X`), while its specific possible numerical values are denoted by the **corresponding lowercase letter** (`x`).",
+      "examTip": "Write `P(X = x)` — capital `X` is the variable, lowercase `x` is the realized value."
+    },
+    {
+      "id": "qm-kw-003",
+      "topic": "Random Variables",
+      "term": "Discrete Random Variable",
+      "definition": "A random variable that assumes a **finite or countable** number of outcomes that can be **listed** (e.g., defective items, absent students, goals scored, text messages/day, customers, books borrowed, children).",
+      "examTip": "Look for keywords like **'number of...'** — counts are discrete."
+    },
+    {
+      "id": "qm-kw-004",
+      "topic": "Random Variables",
+      "term": "Continuous Random Variable",
+      "definition": "A random variable that assumes an **uncountable** number of outcomes represented by **intervals on a number line** (e.g., height, distance, time, rainfall, weight, volume, temperature, bulb lifespan).",
+      "examTip": "Look for **measured** quantities (time, length, weight, volume, temp) — measurements are continuous."
+    },
+    {
+      "id": "qm-kw-005",
+      "topic": "Probability Distributions",
+      "term": "Probability Distribution",
+      "definition": "A systematic description of **all possible values** of a random variable and **how likely each value is to occur**, used to model uncertainty over many observations.",
+      "examTip": "Used across engineering, telecom, reliability analysis, manufacturing, and data science."
+    },
+    {
+      "id": "qm-kw-006",
+      "topic": "Probability Distributions",
+      "term": "Non-Negativity Property",
+      "definition": "Property 1 of a probability distribution: probabilities **cannot be negative**, written as `P(X = x) >= 0` for all `x`.",
+      "examTip": "If any table entry is `< 0` (or `> 1`), it is NOT a valid probability distribution."
+    },
+    {
+      "id": "qm-kw-007",
+      "topic": "Probability Distributions",
+      "term": "Total Probability Property",
+      "definition": "Property 2 of a probability distribution: the sum of all outcome probabilities must equal **exactly 1**, written as `∑ P(X = x) = 1`.",
+      "examTip": "Always check `∑ P(X = x) = 1` (Step 5 of the 8-step discrete distribution procedure)."
+    },
+    {
+      "id": "qm-kw-008",
+      "topic": "Probability Distributions",
+      "term": "Mutually Exclusive Events",
+      "definition": "Events that **cannot happen at the same time** (e.g., a home being a detached single-family house vs. a multi-unit townhouse).",
+      "examTip": "Driving an American/European/Japanese car is **NOT** mutually exclusive (one person can own/drive multiple)."
+    },
+    {
+      "id": "qm-kw-009",
+      "topic": "Probability Distributions",
+      "term": "Collectively Exhaustive Events",
+      "definition": "A set of events that **covers every possible outcome** in the sample space (e.g., a random day in 2018 is either a weekday or a weekend; rolling a 6-sided die is both mutually exclusive and collectively exhaustive).",
+      "examTip": "Car origin (American/European/Japanese) is **NOT** collectively exhaustive because other origins (e.g., Korean) exist."
+    },
+    {
+      "id": "qm-kw-010",
+      "topic": "Expected Value",
+      "term": "Expected Value E(X)",
+      "definition": "The **weighted average** of all possible values of a random variable, weighted by their corresponding probabilities.",
+      "examTip": "Also represents the theoretical mean of a discrete probability distribution."
+    },
+    {
+      "id": "qm-kw-011",
+      "topic": "Expected Value",
+      "term": "Expected Value Formula",
+      "definition": "`E(X) = ∑ x · P(X = x)` — multiply each possible outcome `x` by its probability `P(X = x)` and sum the products.",
+      "examTip": "Convert percentage probabilities to decimals (e.g., `5% -> 0.05`) before multiplying."
+    },
+    {
+      "id": "qm-kw-012",
+      "topic": "Expected Value",
+      "term": "Long-Run Average Interpretation",
+      "definition": "`E(X)` represents the **average outcome over a large number of repetitions**, NOT necessarily an outcome that can occur in a single trial (e.g., `0.75` SSD failures/month or `3.51` phones/day).",
+      "examTip": "Classic MCQ trap: do NOT round `E(X)` during calculation, and never say 'exactly 0.75 errors happen in one run'."
+    },
+    {
+      "id": "qm-kw-013",
+      "topic": "Discrete Distributions",
+      "term": "Bernoulli Distribution",
+      "definition": "Models a **single trial** with exactly **two outcomes**: success (`1`) with probability `p`, or failure (`0`) with probability `1 - p`.",
+      "examTip": "Bernoulli is just a special case of Binomial with `n = 1`."
+    },
+    {
+      "id": "qm-kw-014",
+      "topic": "Discrete Distributions",
+      "term": "Binomial Distribution (Overview)",
+      "definition": "Models the **number of successes (`k`) in `n` independent Bernoulli trials**; parameters `n` (trials) and `p` (probability). Used for **pass/fail counts in quality control**.",
+      "examTip": "Formula: `P(X = k) = C(n, k) p^k (1 - p)^(n - k)`."
+    },
+    {
+      "id": "qm-kw-015",
+      "topic": "Discrete Distributions",
+      "term": "Poisson Distribution (Overview)",
+      "definition": "Models the **number of independent events** occurring in a **fixed interval of time or space** at constant average rate `λ`. Used for **customer arrivals per hour**.",
+      "examTip": "Formula: `P(X = k) = (λ^k e^(-λ)) / k!`."
+    },
+    {
+      "id": "qm-kw-016",
+      "topic": "Discrete Distributions",
+      "term": "Geometric Distribution",
+      "definition": "Discrete distribution measuring the **number of repeated Bernoulli trials needed until the first success** occurs.",
+      "examTip": "Distinguish from Binomial: Binomial fixes `n` and counts successes; Geometric counts trials until **1st success**."
+    },
+    {
+      "id": "qm-kw-017",
+      "topic": "Discrete Distributions",
+      "term": "Discrete Uniform Distribution",
+      "definition": "Assigns **equal probability** to every outcome in a **finite set**, such as rolling a fair 6-sided die (`P(X = x) = 1/6`).",
+      "examTip": "Compare with Continuous Uniform (`f(x) = 1 / (b - a)` over an interval `[a, b]`)."
+    },
+    {
+      "id": "qm-kw-018",
+      "topic": "Continuous Distributions",
+      "term": "Normal (Gaussian) Distribution",
+      "definition": "A **symmetric, bell-shaped** continuous distribution parameterized by **mean `μ`** and **standard deviation `σ`**; applied to heights and standardized test scores.",
+      "examTip": "Parameters are `μ` (center) and `σ` (spread)."
+    },
+    {
+      "id": "qm-kw-019",
+      "topic": "Continuous Distributions",
+      "term": "Empirical Rule",
+      "definition": "For a Normal distribution: **`68.27%`** of observations lie within **`±1σ`**, **`95.45%`** within **`±2σ`**, and **`99.73%`** within **`±3σ`**.",
+      "examTip": "Memorize the exact two-decimal values from the handout: `68.27%`, `95.45%`, `99.73%`."
+    },
+    {
+      "id": "qm-kw-020",
+      "topic": "Continuous Distributions",
+      "term": "Continuous Uniform Distribution",
+      "definition": "Assigns **constant probability density** across a bounded interval `[a, b]`, with density function `f(x) = 1 / (b - a)`.",
+      "examTip": "Defined over an interval `[a, b]`, NOT a discrete list of values."
+    },
+    {
+      "id": "qm-kw-021",
+      "topic": "Continuous Distributions",
+      "term": "Exponential Distribution",
+      "definition": "Continuous distribution (parameter `λ`) modeling the **waiting time between consecutive events** in a Poisson process; used for **component lifespan and wait times**.",
+      "examTip": "Trap: Both Poisson and Exponential use parameter `λ`, but Poisson is **discrete** (counts) and Exponential is **continuous** (wait time)."
+    },
+    {
+      "id": "qm-kw-022",
+      "topic": "Continuous Distributions",
+      "term": "Student's t-Distribution",
+      "definition": "Bell-shaped continuous curve with **heavier tails** than the Normal distribution; used in **hypothesis testing** when **sample sizes are small** or **population variance is unknown**.",
+      "examTip": "Keywords to spot on exams: **heavier tails**, **small sample size**, **unknown population variance**."
+    },
+    {
+      "id": "qm-kw-023",
+      "topic": "Continuous Distributions",
+      "term": "Chi-Square (χ²) Distribution",
+      "definition": "Continuous distribution formed by **summing the squares of independent standard normal variables**; widely used in **variance testing** and **goodness-of-fit** evaluations.",
+      "examTip": "Always non-negative because it is a sum of squares."
+    },
+    {
+      "id": "qm-kw-024",
+      "topic": "Binomial Distribution",
+      "term": "4 Binomial Characteristics",
+      "definition": "1. **Fixed number of trials** (`n`); 2. **Independent** trials; 3. **Two mutually exclusive outcomes** (success/failure); 4. **Fixed probability of success** (`p`) per trial.",
+      "examTip": "If trials are dependent (e.g., sampling without replacement from a small group) or `p` changes, it is NOT binomial."
+    },
+    {
+      "id": "qm-kw-025",
+      "topic": "Binomial Distribution",
+      "term": "Binomial Formula",
+      "definition": "`P(X = r) = [n! / ((n - r)! r!)] × p^r · q^(n - r)` where `q = 1 - p` and `r = 0, 1, 2, ..., n`.",
+      "examTip": "Check that the exponents `r` and `n - r` always add up to `n`."
+    },
+    {
+      "id": "qm-kw-026",
+      "topic": "Binomial Distribution",
+      "term": "Binomial Parameters (n, p, q, r)",
+      "definition": "`n` = number of trials (sample size); `p` = probability of success on one trial; `q = 1 - p` = probability of failure; `r` (or `k`) = desired number of successes.",
+      "examTip": "Don't confuse `p` (single-trial probability) with `P(X = r)` (probability of `r` successes in `n` trials)."
+    },
+    {
+      "id": "qm-kw-027",
+      "topic": "Binomial Distribution",
+      "term": "Combination Factor C(n, r)",
+      "definition": "`n! / ((n - r)! r!)` counts the number of distinct ways `r` successes can occur across `n` trials (e.g., `C(5, 3) = 5! / (2! 3!) = 10`).",
+      "examTip": "Forgetting the combination factor is the #1 mistake in Binomial calculations."
+    },
+    {
+      "id": "qm-kw-028",
+      "topic": "Poisson Distribution",
+      "term": "4 Poisson Characteristics",
+      "definition": "1. Outcomes are **rare** relative to possible outcomes; 2. Constant average rate **`λ`** per interval; 3. Occurrences are **random and independent**; 4. Probability of occurrence is **identical across all equal segments**.",
+      "examTip": "Interval can be **time, distance, area, or volume** — not just time!"
+    },
+    {
+      "id": "qm-kw-029",
+      "topic": "Poisson Distribution",
+      "term": "Poisson Formula",
+      "definition": "`P(X = x) = (μ^x · e^(-μ)) / x!` where `μ` (or `λ`) is the mean occurrences per unit and `x = 0, 1, 2, ...`.",
+      "examTip": "When `x = 0`, remember `0! = 1` and `μ^0 = 1`, so `P(X = 0) = e^(-μ)`."
+    },
+    {
+      "id": "qm-kw-030",
+      "topic": "Poisson Distribution",
+      "term": "Poisson Rate / Mean (λ or μ)",
+      "definition": "The **average number of event occurrences per unit interval** (e.g., `530 floods / 100 years = 5.3/year`, `4 tickets/hour`, `3 requests/second`).",
+      "examTip": "Always match `μ` to the exact interval asked in the question before plugging into the formula."
+    },
+    {
+      "id": "qm-kw-031",
+      "topic": "Poisson Distribution",
+      "term": "Euler's Number (e)",
+      "definition": "Mathematical constant approximately equal to **`2.71828`**, the **base of the natural logarithm** system, used in `e^(-μ)` in the Poisson formula.",
+      "examTip": "Use the `e^x` button on your calculator (or `2.71828`) and keep the negative sign in `e^(-μ)`."
+    },
+    {
+      "id": "qm-kw-032",
+      "topic": "Poisson Distribution",
+      "term": "Complement Rule for Poisson",
+      "definition": "Used for **'more than k'** (`P(X > k)`) or **'at least k'** (`P(X >= k)`) probabilities: `P(X > k) = 1 - P(X <= k)` (e.g., `P(X > 2) = 1 - [P(0) + P(1) + P(2)]`).",
+      "examTip": "Watch strict vs. inclusive wording: **'fewer than 2'** is `P(0)+P(1)` (`X < 2`); **'more than 2'** subtracts `P(0)+P(1)+P(2)` (`X <= 2`)."
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "id": "softwen1",
+  "name": "Softwen1",
+  "lastUpdated": "2026-12-01T13:50:00Z",
+  "sources": [
+    "05Hand1_Softwen1(prefi).md",
+    "06Hand1_Softwen1(prefi).md"
+  ],
+  "flashcards": [
+    {
+      "id": "softwen1-001",
+      "topic": "Use Cases & CRUD",
+      "question": "What is the CRUD technique in use case modeling, and what does CRUD stand for?",
+      "answer": "A validation technique that verifies **all needed use cases** have been identified to maintain the data of each domain class. `CRUD` stands for **Create**, **Read (or Report)**, **Update**, and **Delete**.",
+      "hint": "Four basic database data-maintenance operations."
+    },
+    {
+      "id": "softwen1-002",
+      "topic": "Use Cases & CRUD",
+      "question": "How is the CRUD technique best used alongside another use case identification technique?",
+      "answer": "It is most useful as a **cross-check** alongside the **user goal technique**—applied to already identified use cases to verify whether any `Create`, `Read`, `Update`, or `Delete` use cases were missed.",
+      "hint": "Pair CRUD with the technique focused on what users want to accomplish."
+    },
+    {
+      "id": "softwen1-003",
+      "topic": "Use Cases & CRUD",
+      "question": "What are the two main uses of the CRUD technique?",
+      "answer": "- **Cross-check** already identified use cases to spot missing create/read/update/delete use cases.\n- **Summarize** all use cases and domain classes in a matrix (`C`, `R`, `U`, `D` cells) to show the connection between use cases and data.",
+      "hint": "One is for validation; the other is for mapping/summarizing."
+    },
+    {
+      "id": "softwen1-004",
+      "topic": "Use Cases & CRUD",
+      "question": "What are the 4 steps of the CRUD technique for validating and refining use cases?",
+      "answer": "1. Identify all **domain classes** in the new system.\n2. Verify each class has use cases to **create**, **update**, **read/report**, and **delete (or archive)** instances.\n3. If a use case was overlooked, **add it** and **identify the stakeholders**.\n4. For **integrated applications**, clarify which app **adds/maintains** the data vs. which **merely uses** it.",
+      "hint": "Classes → verify C/R/U/D → add missing + stakeholders → integrated app ownership."
+    },
+    {
+      "id": "softwen1-005",
+      "topic": "Use Cases & CRUD",
+      "question": "In a CRUD matrix, how do you detect insufficient use case coverage for a domain class like `Sale`?",
+      "answer": "Check its column/row for missing `C`, `R`, `U`, or `D` entries. If `Sale` lacks `C`, `U`, and `D`, the system needs **additional use cases** to create, update, and delete `Sale` objects.",
+      "hint": "Every domain class should have its full lifecycle covered."
+    },
+    {
+      "id": "softwen1-006",
+      "topic": "Integrating Requirements Models",
+      "question": "Why should a complete use case diagram be built early, whereas detailed use case descriptions, activity diagrams, and SSDs can wait?",
+      "answer": "A complete **use case diagram** establishes the new system's **total scope**. Supporting details (**use case descriptions**, **activity diagrams**, and **system sequence diagrams**) only need to be completed for use cases in the **specific iteration**.",
+      "hint": "Total scope vs. iteration-specific detail."
+    },
+    {
+      "id": "softwen1-007",
+      "topic": "Integrating Requirements Models",
+      "question": "Why is the domain model class diagram considered a special case in iterative development?",
+      "answer": "It should be **as complete as possible for the entire system early** in the project—even though refinement and implementation wait for later iterations—because it indicates **total scope**, identifies all required domain classes, and is used to **design the database**.",
+      "hint": "Think about total scope and database design."
+    },
+    {
+      "id": "softwen1-008",
+      "topic": "Integrating Requirements Models",
+      "question": "In object-oriented requirements modeling, what is the difference between what the use case diagram captures vs. what the class diagram captures?",
+      "answer": "- **Use case diagram** (and left-side diagrams): captures the new system's **process**.\n- **Class diagram** (and its dependent diagrams): captures **information** about the new system.",
+      "hint": "Process vs. information."
+    },
+    {
+      "id": "softwen1-009",
+      "topic": "Integrating Requirements Models",
+      "question": "In the relationships diagram among OO requirements models, what do solid arrows vs. dashed arrows represent, and which two models are primary?",
+      "answer": "- **Solid arrow** = **major dependencies**; **dashed arrow** = **minor dependencies**.\n- The two **primary models** (from which others draw information) are the **use case diagram** and the **domain model class diagram**.",
+      "hint": "Solid = major, dashed = minor; two foundational diagrams."
+    },
+    {
+      "id": "softwen1-010",
+      "topic": "Integrating Requirements Models",
+      "question": "What consistency rule applies to detailed descriptions, activity diagrams, and system sequence diagrams?",
+      "answer": "Detailed descriptions (narrative or activity diagrams) provide internal documentation supporting the use case diagram, and **detailed descriptions, activity diagrams, and system sequence diagrams must all be consistent** with the steps of a particular use case.",
+      "hint": "All three supporting models must align with the same use case steps."
+    },
+    {
+      "id": "softwen1-011",
+      "topic": "Systems Analysis vs. Design",
+      "question": "Distinguish between systems analysis and systems design.",
+      "answer": "- **Systems analysis**: activities to understand and specify **what** the new system should accomplish.\n- **Systems design**: activities to describe in detail **how** the resulting information system will actually be implemented.",
+      "hint": "What vs. How."
+    },
+    {
+      "id": "softwen1-012",
+      "topic": "Systems Analysis vs. Design",
+      "question": "How do analysis, design, and implementation link together, and why do analysis and design document their results?",
+      "answer": "**Analysis** provides the starting point for **design**, and **design** provides the starting point for **implementation**. Documenting results **coordinates the work of multiple people** and **communicates with downstream activities**.",
+      "hint": "Sequential handoff + team coordination."
+    },
+    {
+      "id": "softwen1-013",
+      "topic": "Systems Analysis vs. Design",
+      "question": "In iterative projects where analysis and design run concurrently, which must be the first focus of any iteration?",
+      "answer": "**Analysis** (identifying and specifying requirements for that part of the system) must still come **first**; **design** (determining solutions) comes later, since **analysis outputs are design inputs**.",
+      "hint": "Requirements before solutions."
+    },
+    {
+      "id": "softwen1-014",
+      "topic": "Systems Analysis vs. Design",
+      "question": "How does stakeholder involvement differ between systems analysis and systems design?",
+      "answer": "Because design is much more oriented toward **technical issues**, it requires **less user involvement** and **more involvement by other system professionals**.",
+      "hint": "Users vs. technical specialists."
+    },
+    {
+      "id": "softwen1-015",
+      "topic": "Systems Analysis vs. Design",
+      "question": "Which model types appear as outputs of BOTH analysis and design, and what gets added to class diagrams during design?",
+      "answer": "**Class diagrams** and **state machine diagrams** appear in both stages.\n- **Analysis**: defines classes, attributes, and relationships.\n- **Design**: adds **attribute data types**, **keys**, **indexes**, and **class methods/functions**.",
+      "hint": "Structural + behavioral dual-stage models; think implementation details."
+    },
+    {
+      "id": "softwen1-016",
+      "topic": "System Design Activities",
+      "question": "What are the 5 core system design activities?",
+      "answer": "1. **Describe the environment**\n2. **Design the application components**\n3. **Design user interface**\n4. **Design the database**\n5. **Design the software classes and methods**",
+      "hint": "Environment → Components → UI → Database → Classes & Methods."
+    },
+    {
+      "id": "softwen1-017",
+      "topic": "System Design Activities",
+      "question": "What are the two key elements of the system environment in 'Describe the Environment'?",
+      "answer": "- **External systems** (how information and messages flow to/from other systems)\n- **Technology architecture** (the organization's computing hardware, network hardware/topology, and software)",
+      "hint": "Outside systems + internal tech stack."
+    },
+    {
+      "id": "softwen1-018",
+      "topic": "System Design Activities",
+      "question": "What 5 additional message details about external systems are needed during design (beyond analysis information flows)?",
+      "answer": "- **Precise message formats**\n- **Web or network addresses** of sources and destinations\n- **Communication protocols**\n- **Security methods**\n- **Error detection and recovery**",
+      "hint": "Formats, addresses, protocols, security, error handling."
+    },
+    {
+      "id": "softwen1-019",
+      "topic": "System Design Activities",
+      "question": "How much control does a single system's designer typically have over the environment and technology architecture?",
+      "answer": "A designer has **limited (relative) control** over the environment. Even though the **organization** controls its technology architecture, that control **seldom extends to the designer of a single system**.",
+      "hint": "Exam trap: the organization controls it, not the individual system designer."
+    },
+    {
+      "id": "softwen1-020",
+      "topic": "System Design Activities",
+      "question": "What is an application component, and what are the key decisions when designing them?",
+      "answer": "A **well-defined unit of software** that performs one or more specific tasks and hides complex details. Key decisions: how system functions are **grouped or packaged** and how they **interact** once built/acquired and assembled.",
+      "hint": "Packaging + interaction."
+    },
+    {
+      "id": "softwen1-021",
+      "topic": "System Design Activities",
+      "question": "What three complexities does an application component hide?",
+      "answer": "- **Size/Scope**: can be as small as one class method or an embedded web script.\n- **Programming languages**: traditional (C/FORTRAN: programs, functions, subroutines, procedures) vs. OO (Java/C#: classes and methods).\n- **Build or buy?**: built in-house, reused, purchased/toolkit, or external **Web services** (e.g., Google Maps, FedEx tracking).",
+      "hint": "Scope, language paradigm, sourcing."
+    },
+    {
+      "id": "softwen1-022",
+      "topic": "System Design Activities",
+      "question": "Why is designing the user interface considered BOTH an analysis and a design activity?",
+      "answer": "- **Analysis aspects**: understanding user needs, how users do their jobs, and locations, devices, and physical contexts.\n- **Design aspects**: distribution/packaging of software and deciding which **device capabilities** and **embedded software** to incorporate.",
+      "hint": "User context (analysis) vs. software/device packaging (design)."
+    },
+    {
+      "id": "softwen1-023",
+      "topic": "System Design Activities",
+      "question": "What models/tools are used in user interface design, and which analysis diagram is reused and expanded here?",
+      "answer": "Tools/models include **mock-ups**, **storyboards**, **graphical layouts**, and **prototyping with screen-modeling tools**. **System sequence diagrams (SSDs)** from analysis are reused and expanded to detail user-interface interactions.",
+      "hint": "4 visual UI tools + 1 reused UML interaction diagram."
+    },
+    {
+      "id": "softwen1-024",
+      "topic": "System Design Activities",
+      "question": "What are the major decisions and technical issues in 'Design the Database'?",
+      "answer": "- Start from the **domain class diagram** (usually implemented as a **relational database**).\n- Decisions: **database structure**, **centralized vs. distributed**, and **internal properties** (attribute types, default values, access controls).\n- Technical issues: **performance (response time)**, **security & encryption**, **physical configuration**, and **integration with existing databases**.",
+      "hint": "Structure → centralized/distributed → internal properties → technical issues → integration."
+    },
+    {
+      "id": "softwen1-025",
+      "topic": "System Design Activities",
+      "question": "What happens during 'Design the Software Classes and Methods', and what is its purpose?",
+      "answer": "Analysis models (**class diagrams**, **system sequence diagrams**, and **state-machine diagrams**) are extended with **software-specific elements** so programmers have enough detail to **write the code** for functions and methods.",
+      "hint": "Extends 3 analysis models to make them code-ready."
+    },
+    {
+      "id": "softwen1-026",
+      "topic": "Integrity, Input & Output Controls",
+      "question": "What are system controls, and where do controls and security fit in system design?",
+      "answer": "**Controls** are mechanisms and procedures built into a system to **safeguard the system and its information**. Controls and security are integral parts of other design activities—such as **UI**, **database**, and **application component** design (e.g., identity management and access controls).",
+      "hint": "Not isolated—woven across UI, DB, and components."
+    },
+    {
+      "id": "softwen1-027",
+      "topic": "Integrity, Input & Output Controls",
+      "question": "Define integrity controls and list their 3 primary objectives.",
+      "answer": "**Integrity controls** reject invalid data inputs, prevent unauthorized outputs, and protect data/programs from accidental or malicious tampering. Objectives:\n1. Ensure only **appropriate and correct business transactions** occur.\n2. Ensure transactions are **recorded and processed correctly**.\n3. **Protect and safeguard organizational assets** (hardware, software, information).",
+      "hint": "Valid transactions, accurate recording, asset protection."
+    },
+    {
+      "id": "softwen1-028",
+      "topic": "Integrity, Input & Output Controls",
+      "question": "What are input controls, and where can they be implemented?",
+      "answer": "**Input controls** prevent **invalid or erroneous data** from entering the system. They can be implemented within **application programs**, the **database schema**, or **both**.",
+      "hint": "Two places: app code, DB schema, or both."
+    },
+    {
+      "id": "softwen1-029",
+      "topic": "Integrity, Input & Output Controls",
+      "question": "What are the 4 common types of input controls?",
+      "answer": "- **Value limit control**: checks **numeric** input to ensure the value is reasonable.\n- **Completeness control**: ensures **all required data values** are present.\n- **Data validation controls**: ensure numeric fields with **codes or identifiers** are correct.\n- **Field combination controls**: check a **combination of data inputs** together for validity.",
+      "hint": "Limit, Completeness, Validation (codes/IDs), Combination."
+    },
+    {
+      "id": "softwen1-030",
+      "topic": "Integrity, Input & Output Controls",
+      "question": "Distinguish between Value Limit Control and Data Validation Control.",
+      "answer": "- **Value limit control** checks whether a **numeric input** falls within a **reasonable range**.\n- **Data validation control** verifies that numeric fields storing **codes or identifiers** (e.g., product/account codes) are **correct/valid**.",
+      "hint": "Reasonable numeric value vs. valid code/identifier."
+    },
+    {
+      "id": "softwen1-031",
+      "topic": "Integrity, Input & Output Controls",
+      "question": "What are output controls, and what are their 5 common types?",
+      "answer": "Controls ensuring output arrives at the **proper destination** and is **accurate, current, and complete**:\n1. **Physical access controls to printers**\n2. **Discarded output control**\n3. **Access control to programs that display or print**\n4. **Formatting and labeling of printed outputs**\n5. **Labeling of electronic output**",
+      "hint": "Printers, discarded trash, program access, printed labels, electronic labels."
+    },
+    {
+      "id": "softwen1-032",
+      "topic": "Integrity, Input & Output Controls",
+      "question": "Why is discarded output control critical yet often ignored during system design?",
+      "answer": "Sensitive printed outputs thrown in regular trash are vulnerable to **dumpster diving** (unauthorized access). Sensitive printouts must be **segregated from other trash** and **shredded or burned**.",
+      "hint": "Think physical trash security."
+    },
+    {
+      "id": "softwen1-033",
+      "topic": "Integrity, Input & Output Controls",
+      "question": "How does labeling differ between printed outputs and electronic outputs?",
+      "answer": "- **Printed outputs**: print **control data** on the report to ensure completeness and accuracy.\n- **Electronic outputs**: include **internal labels or tags** identifying their **source, content, and relevant dates**.",
+      "hint": "Report control data vs. internal metadata tags."
+    },
+    {
+      "id": "softwen1-034",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "question": "What threats do redundancy, backup, and recovery procedures protect against?",
+      "answer": "They protect software and data from **hardware failure** and catastrophes such as **fire, flood, and malicious destruction**.",
+      "hint": "Hardware failure + natural/man-made disasters."
+    },
+    {
+      "id": "softwen1-035",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "question": "Distinguish between redundancy, backup procedures, and recovery procedures.",
+      "answer": "- **Redundancy**: duplicate servers, databases, and sites for **continuous access**.\n- **Backup**: making **partial or full copies** of files/databases to removable media (e.g., magnetic tape) or off-site storage.\n- **Recovery**: reading **off-site copies** and **replicating** them onto a server to restore user/program access.",
+      "hint": "Always-on duplicates vs. making copies vs. restoring copies."
+    },
+    {
+      "id": "softwen1-036",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "question": "What major security threat do system designers often overlook compared to external breaches?",
+      "answer": "The use of the system by **authorized users to commit fraud** (insider fraud). Integrity and security controls **cannot completely eliminate fraud**, so developers must design controls targeting the elements that enable it.",
+      "hint": "Internal vs. external threat."
+    },
+    {
+      "id": "softwen1-037",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "question": "What is the Fraud Triangle, and what are its 3 required elements?",
+      "answer": "A model stating that **all three** elements must exist for fraud to occur:\n- **Opportunity**: the **ability** to take actions that perpetrate fraud.\n- **Motivation**: a **desire or need** for the results of the fraud.\n- **Rationalization**: an **excuse** for committing fraud or an **intention to \"undo\"** it later.",
+      "hint": "O-M-R: ability, desire/need, excuse."
+    },
+    {
+      "id": "softwen1-038",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "question": "True or False: If a user has Motivation and Rationalization, fraud can still occur without Opportunity.",
+      "answer": "**False.** According to the **Fraud Triangle**, **opportunity, motivation, and rationalization must ALL exist** for fraud to occur—which is why system controls focus on removing **opportunity**.",
+      "hint": "All three sides of the triangle are mandatory."
+    }
+  ],
+  "keywords": [
+    {
+      "id": "softwen1-kw-001",
+      "topic": "Use Cases & CRUD",
+      "term": "CRUD Technique",
+      "definition": "A use case validation technique verifying that **all needed use cases** exist to maintain data for each domain class (**Create, Read/Report, Update, Delete**).",
+      "examTip": "Most useful as a **cross-check** with the **user goal technique**, not as a standalone replacement."
+    },
+    {
+      "id": "softwen1-kw-002",
+      "topic": "Use Cases & CRUD",
+      "term": "CRUD Table (Matrix)",
+      "definition": "A summary mapping **use cases to domain classes** using `C`, `R`, `U`, or `D` in cells to reveal missing use cases and show data-process connections.",
+      "examTip": "Missing `C`, `U`, or `D` for a class (e.g., `Sale`) signals **insufficient use cases**."
+    },
+    {
+      "id": "softwen1-kw-003",
+      "topic": "Use Cases & CRUD",
+      "term": "User Goal Technique",
+      "definition": "The primary use case identification technique that the **CRUD technique cross-checks** to catch overlooked data-maintenance use cases.",
+      "examTip": "MCQ trap: CRUD pairs specifically with the **user goal technique**."
+    },
+    {
+      "id": "softwen1-kw-004",
+      "topic": "Use Cases & CRUD",
+      "term": "Integrated Applications (CRUD Step 4)",
+      "definition": "In multi-system environments, teams must clarify which application **adds and maintains** data versus which system **merely uses** it.",
+      "examTip": "Don't forget Step 4 of the CRUD process—data ownership matters in integrated apps."
+    },
+    {
+      "id": "softwen1-kw-005",
+      "topic": "Integrating Requirements Models",
+      "term": "Use Case Diagram (Scope & Process)",
+      "definition": "A **primary requirements model** that captures the system's **process** and should be complete early to show the system's **total scope**.",
+      "examTip": "Left-side diagrams = **process**; complete early for total scope."
+    },
+    {
+      "id": "softwen1-kw-006",
+      "topic": "Integrating Requirements Models",
+      "term": "Domain Model Class Diagram",
+      "definition": "A **primary requirements model** capturing system **information**; a special case that must be **as complete as possible early** to gauge scope, list domain classes, and **design the database**.",
+      "examTip": "Even in iterative development, do NOT defer the overall domain model—only defer class refinement/implementation."
+    },
+    {
+      "id": "softwen1-kw-007",
+      "topic": "Integrating Requirements Models",
+      "term": "Iteration-Specific Supporting Models",
+      "definition": "**Use case descriptions**, **activity diagrams**, and **system sequence diagrams** only need to be created for use cases in the **specific iteration**.",
+      "examTip": "Contrast with the complete use case diagram and domain model, which are done early."
+    },
+    {
+      "id": "softwen1-kw-008",
+      "topic": "Integrating Requirements Models",
+      "term": "Solid vs. Dashed Dependency Arrows",
+      "definition": "In the OO requirements model relationship diagram, a **solid arrow** represents **major dependencies** and a **dashed arrow** represents **minor dependencies**.",
+      "examTip": "Easy MCQ swap trap: solid = major, dashed = minor."
+    },
+    {
+      "id": "softwen1-kw-009",
+      "topic": "Integrating Requirements Models",
+      "term": "Internal Documentation Consistency",
+      "definition": "**Detailed descriptions** (narrative or activity diagrams) must completely support the use case diagram, and **descriptions, activity diagrams, and SSDs** must stay **consistent** with the use case steps.",
+      "examTip": "All three supporting views must match the exact steps of the same use case."
+    },
+    {
+      "id": "softwen1-kw-010",
+      "topic": "Systems Analysis vs. Design",
+      "term": "Systems Analysis",
+      "definition": "System development activities that enable a person to understand and specify **what** the new system should accomplish.",
+      "examTip": "Keyword: **WHAT** (requirements). Provides the starting point for design."
+    },
+    {
+      "id": "softwen1-kw-011",
+      "topic": "Systems Analysis vs. Design",
+      "term": "Systems Design",
+      "definition": "System development activities that describe in detail **how** the resulting information system will actually be implemented.",
+      "examTip": "Keyword: **HOW** (solution). Directly and sequentially links to **implementation**."
+    },
+    {
+      "id": "softwen1-kw-012",
+      "topic": "Systems Analysis vs. Design",
+      "term": "Design Model",
+      "definition": "A set of **diagrams and documents** modeling various aspects of the **solution system**, built using **analysis outputs as design inputs**.",
+      "examTip": "Design is still model-building, but more technical (**less user involvement**, more system professionals)."
+    },
+    {
+      "id": "softwen1-kw-013",
+      "topic": "Systems Analysis vs. Design",
+      "term": "Dual-Stage Models (Analysis & Design)",
+      "definition": "Models that appear as outputs of **both** analysis and design—specifically **class diagrams** and **state machine diagrams**.",
+      "examTip": "In class diagrams, analysis adds classes/attributes/relationships; design adds **data types, keys, indexes, and methods**."
+    },
+    {
+      "id": "softwen1-kw-014",
+      "topic": "System Design Activities",
+      "term": "Describe the Environment",
+      "definition": "Design activity determining how the system interacts with **external systems** and the organization's **technology architecture**.",
+      "examTip": "Requires 5 message details: formats, addresses, protocols, security, error detection/recovery."
+    },
+    {
+      "id": "softwen1-kw-015",
+      "topic": "System Design Activities",
+      "term": "Technology Architecture",
+      "definition": "The set of **computing hardware**, **network hardware and topology**, and **software** employed by an organization.",
+      "examTip": "A single system's designer **seldom has control** over the organization's technology architecture."
+    },
+    {
+      "id": "softwen1-kw-016",
+      "topic": "System Design Activities",
+      "term": "Application Component",
+      "definition": "A **well-defined unit of software** performing one or more specific tasks that hides complexities of **size/scope**, **programming language**, and **build vs. buy**.",
+      "examTip": "Traditional (C/FORTRAN) = functions/procedures; OO (Java/C#) = **classes and methods**."
+    },
+    {
+      "id": "softwen1-kw-017",
+      "topic": "System Design Activities",
+      "term": "Build or Buy (Component Sourcing)",
+      "definition": "Deciding whether components are **written by in-house IT**, **reused**, **purchased/acquired via toolkit**, or accessed externally via **Web services** (e.g., Google Maps, FedEx tracking).",
+      "examTip": "Web services are deployed by an **outside organization**."
+    },
+    {
+      "id": "softwen1-kw-018",
+      "topic": "System Design Activities",
+      "term": "Design the User Interface",
+      "definition": "Both an **analysis** (user needs, jobs, devices, physical context) and **design** (software packaging, device capabilities, embedded software) activity.",
+      "examTip": "Uses **mock-ups, storyboards, graphical layouts, prototyping**, and expanded **SSDs**."
+    },
+    {
+      "id": "softwen1-kw-019",
+      "topic": "System Design Activities",
+      "term": "Design the Database",
+      "definition": "Translating the analysis **domain class diagram** into an implementation model (typically a **relational database**), deciding structure, centralized vs. distributed, internal properties, technical issues, and legacy integration.",
+      "examTip": "Technical issues = **performance (response time)**, **security/encryption**, and **physical configuration**."
+    },
+    {
+      "id": "softwen1-kw-020",
+      "topic": "System Design Activities",
+      "term": "Design Software Classes and Methods",
+      "definition": "Extending analysis **class diagrams, SSDs, and state-machine diagrams** with software-specific elements so **programmers can write the code**.",
+      "examTip": "Ensures efficient construction, rapid deployment, and reliable operation."
+    },
+    {
+      "id": "softwen1-kw-021",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Controls",
+      "definition": "**Mechanisms and procedures** built into a system to **safeguard the system and the information within it**.",
+      "examTip": "Embedded inside UI, database, and application component design—not an afterthought."
+    },
+    {
+      "id": "softwen1-kw-022",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Identity Management & Access Controls",
+      "definition": "A unified organizational method for **identifying authorized users** and granting **only them** access to the data and applications needed for their jobs.",
+      "examTip": "Key example of system controls and security in practice."
+    },
+    {
+      "id": "softwen1-kw-023",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Integrity Controls",
+      "definition": "Controls that **reject invalid data inputs**, **prevent unauthorized outputs**, and **protect data and programs** against accidental or malicious tampering.",
+      "examTip": "3 objectives: valid transactions, accurate recording/processing, safeguarding hardware/software/info."
+    },
+    {
+      "id": "softwen1-kw-024",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Input Controls",
+      "definition": "Controls that **prevent invalid or erroneous data from entering** the system; implemented in **application programs, the database schema, or both**.",
+      "examTip": "4 types: Value limit, Completeness, Data validation, Field combination."
+    },
+    {
+      "id": "softwen1-kw-025",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Value Limit Control",
+      "definition": "An input control that checks **numeric data input** to ensure the value is **reasonable**.",
+      "examTip": "Applies specifically to **numeric values** (e.g., rejecting negative quantity or extreme price)."
+    },
+    {
+      "id": "softwen1-kw-026",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Completeness Control",
+      "definition": "An input control ensuring **all required data values** describing an object or transaction are **present**.",
+      "examTip": "Think required/mandatory fields—catches missing data."
+    },
+    {
+      "id": "softwen1-kw-027",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Data Validation Controls",
+      "definition": "Input controls ensuring that **numeric fields containing codes or identifiers** are **correct**.",
+      "examTip": "Don't confuse with value limit: validation checks **codes/IDs**, not value reasonableness."
+    },
+    {
+      "id": "softwen1-kw-028",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Field Combination Controls",
+      "definition": "Input controls that review a **combination of data inputs** together to ensure correct data are entered.",
+      "examTip": "Cross-field check (e.g., matching item category with valid discount or shipping type)."
+    },
+    {
+      "id": "softwen1-kw-029",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Output Controls",
+      "definition": "Controls ensuring output arrives at the **proper destination** and is **accurate, current, and complete**.",
+      "examTip": "Covers both **physical** (printers, shredded trash) and **logical** (program access, labels) safeguards."
+    },
+    {
+      "id": "softwen1-kw-030",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Discarded Output Control",
+      "definition": "Physical control of **sensitive discarded printed outputs** (segregated from trash and **shredded or burned**) to prevent **dumpster diving**.",
+      "examTip": "Frequently tested because it is **often ignored during system design**."
+    },
+    {
+      "id": "softwen1-kw-031",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Program Access Controls (Output)",
+      "definition": "Output controls restricting **which users can access specific programs or functions** that display or print data, usually via **username and password**.",
+      "examTip": "Protects both screen display and printing functions."
+    },
+    {
+      "id": "softwen1-kw-032",
+      "topic": "Integrity, Input & Output Controls",
+      "term": "Printed vs. Electronic Output Labeling",
+      "definition": "**Printed outputs** include **control data** on reports for completeness/accuracy; **electronic outputs** use **internal labels or tags** identifying **source, content, and relevant dates**.",
+      "examTip": "Printed = control data; Electronic = internal labels/tags (source, content, dates)."
+    },
+    {
+      "id": "softwen1-kw-033",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "term": "Redundancy",
+      "definition": "Deploying **duplicate servers, databases, and sites** for organizations requiring **continuous access** to their data and systems.",
+      "examTip": "Protects uptime against hardware failure and catastrophes."
+    },
+    {
+      "id": "softwen1-kw-034",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "term": "Backup Procedures",
+      "definition": "Making **partial or full copies** of a file system (data and software) or database to **removable storage media** (e.g., magnetic tape) or **off-site storage/servers**.",
+      "examTip": "Backs up both **data and software**."
+    },
+    {
+      "id": "softwen1-kw-035",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "term": "Recovery Procedures",
+      "definition": "Reading **off-site copies** and **replicating their contents** onto a server that can restore access for programs and users.",
+      "examTip": "Backup = copying out; Recovery = reading back and replicating to a live server."
+    },
+    {
+      "id": "softwen1-kw-036",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "term": "Fraud Triangle",
+      "definition": "A fraud model stating that **Opportunity**, **Motivation**, and **Rationalization** must **all exist** for fraud to occur.",
+      "examTip": "Insider fraud by **authorized users** is often overlooked compared to external breaches."
+    },
+    {
+      "id": "softwen1-kw-037",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "term": "Opportunity & Motivation (Fraud Triangle)",
+      "definition": "**Opportunity** is the **ability** to take actions that perpetrate fraud; **Motivation** is a **desire or need** for the results of the fraud.",
+      "examTip": "System controls primarily reduce **opportunity**."
+    },
+    {
+      "id": "softwen1-kw-038",
+      "topic": "Backup, Recovery & Fraud Prevention",
+      "term": "Rationalization (Fraud Triangle)",
+      "definition": "An **excuse** for committing fraud or an **intention to \"undo\"** the fraud in the future.",
+      "examTip": "Look for keywords **excuse** or **intention to undo** on exams."
+    }
+  ]
+}

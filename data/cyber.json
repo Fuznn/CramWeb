@@ -1,0 +1,713 @@
+{
+  "id": "cyber",
+  "name": "Cyber",
+  "lastUpdated": "2026-12-01T13:50:00Z",
+  "sources": [
+    "05Hand1_Cyber(prefi).md",
+    "06Hand1_Cyber(prefi).md"
+  ],
+  "flashcards": [
+    {
+      "id": "cyber-001",
+      "topic": "Social Engineering Concepts",
+      "question": "What is social engineering, and what primary vulnerability does it target?",
+      "answer": "**Social engineering** is the art of manipulating people into divulging sensitive information for malicious actions. It exploits **human vulnerability** (trust, helpfulness, and oversight) rather than technical flaws.",
+      "hint": "Think about what bypasses even strong technical security policies."
+    },
+    {
+      "id": "cyber-002",
+      "topic": "Social Engineering Concepts",
+      "question": "What are three key reasons social engineering is so effective?",
+      "answer": "- **Human susceptibility:** Humans vary and are hard to secure completely.\n- **No hardware/software silver bullet:** No dedicated tool can fully block it, and attempts are hard to detect.\n- **Low cost & OSINT:** Cheap or free to execute using publicly available information.",
+      "hint": "Focus on humans, tools, and cost."
+    },
+    {
+      "id": "cyber-003",
+      "topic": "Social Engineering Concepts",
+      "question": "List the six common organizational targets of social engineering.",
+      "answer": "- **Receptionists & Help-Desk Personnel**\n- **Technical Support Executives**\n- **System Administrators**\n- **Users and Clients**\n- **Vendors** of the target organization\n- **Senior Executives** (Finance, HR, CxOs)",
+      "hint": "Ranges from front-desk perimeter staff to C-level executives and external vendors."
+    },
+    {
+      "id": "cyber-004",
+      "topic": "Social Engineering Concepts",
+      "question": "What are the four organizational factors that make companies vulnerable to social engineering?",
+      "answer": "- **Insufficient Security Training**\n- **Unregulated Access to Information** (e.g., unrestricted database access)\n- **Several Organizational Units** (dispersed geographic locations)\n- **Lack of Security Policies**",
+      "hint": "Think training, access, structure, and policies."
+    },
+    {
+      "id": "cyber-005",
+      "topic": "Social Engineering Concepts",
+      "question": "What are the four phases of a social engineering attack in order?",
+      "answer": "1. **Research the Target Company** (websites, dumpster diving, employee details)\n2. **Select a Target** (often disgruntled employees)\n3. **Develop a Relationship**\n4. **Exploit the Relationship** to extract sensitive data",
+      "hint": "Research -> Select -> Develop -> Exploit."
+    },
+    {
+      "id": "cyber-006",
+      "topic": "Social Engineering Concepts",
+      "question": "What are the major impacts of a social engineering attack on an organization?",
+      "answer": "- **Economic Losses** and **Damage to Goodwill**\n- **Loss of Privacy** (stakeholder/customer trust)\n- **Dangers of Terrorism** (target blueprints)\n- **Lawsuits and Arbitration**\n- **Temporary or Permanent Closure**",
+      "hint": "Covers financial, reputational, legal, physical, and operational survival."
+    },
+    {
+      "id": "cyber-007",
+      "topic": "Vulnerable Human Behaviors",
+      "question": "How do Authority and Intimidation differ as vulnerable human behaviors in social engineering?",
+      "answer": "- **Authority:** Attacker claims a position of power (e.g., network admin or executive) to make compliance feel legitimate.\n- **Intimidation:** Attacker uses **bullying tactics** or high-pressure demands (often while impersonating someone) to coerce immediate disclosure.",
+      "hint": "One relies on legitimacy of rank; the other relies on bullying/coercion."
+    },
+    {
+      "id": "cyber-008",
+      "topic": "Vulnerable Human Behaviors",
+      "question": "How do Scarcity and Urgency differ in social engineering attacks?",
+      "answer": "- **Scarcity:** Exploits **limited supply/availability** (e.g., sold-out product link) to manipulate decision-making.\n- **Urgency:** Exploits **time pressure** to force immediate action (e.g., ransomware countdown timer or \"Buy Now\" flash deal).",
+      "hint": "Limited quantity vs. limited time."
+    },
+    {
+      "id": "cyber-009",
+      "topic": "Vulnerable Human Behaviors",
+      "question": "How do Consensus (Social Proof), Familiarity/Liking, Trust, and Greed get exploited?",
+      "answer": "- **Consensus/Social Proof:** Fake reviews/testimonials for rogueware.\n- **Familiarity/Liking:** Charm or celebrity appeal (e.g., lowering guard against shoulder surfing).\n- **Trust:** Building rapport as a \"security expert\" before sending malware.\n- **Greed:** Promising \"something for nothing\" or rewards for company secrets.",
+      "hint": "Match each psychological trigger to its classic lure."
+    },
+    {
+      "id": "cyber-010",
+      "topic": "Human-based Social Engineering",
+      "question": "What are the three main categories of social engineering attacks?",
+      "answer": "- **Human-based** (direct human interaction)\n- **Computer-based** (computers and Internet systems)\n- **Mobile-based** (mobile apps and SMS)",
+      "hint": "People, PCs, and phones."
+    },
+    {
+      "id": "cyber-011",
+      "topic": "Human-based Social Engineering",
+      "question": "What is the key difference between Piggybacking and Tailgating?",
+      "answer": "- **Piggybacking:** Entering a secured area **with the consent** of an authorized person (e.g., asking them to unlock a door because you \"forgot your badge\").\n- **Tailgating:** Entering a secured area **without the consent** of an authorized person (closely following them through a door).",
+      "hint": "With consent vs. without consent."
+    },
+    {
+      "id": "cyber-012",
+      "topic": "Human-based Social Engineering",
+      "question": "How does Reverse Social Engineering work, and why is it difficult to execute?",
+      "answer": "The attacker **creates a problem**, then presents themselves as a **knowledgeable problem solver** so employees proactively ask them for help and reveal sensitive info. It is difficult because it requires **extensive preparation and skill**.",
+      "hint": "The victim comes to the attacker instead of the attacker chasing the victim."
+    },
+    {
+      "id": "cyber-013",
+      "topic": "Human-based Social Engineering",
+      "question": "Distinguish between Vishing, Eavesdropping, Shoulder Surfing, and Dumpster Diving.",
+      "answer": "- **Vishing:** Voice/VoIP phishing using caller ID spoofing to steal financial/personal data.\n- **Eavesdropping:** Unauthorized listening to conversations or intercepting messages.\n- **Shoulder Surfing:** Looking over a victim's shoulder (or using optics/cameras) to capture PINs/passwords.\n- **Dumpster Diving:** Searching trash bins for sensitive paper or disk data.",
+      "hint": "Phone, listening, looking, and trash."
+    },
+    {
+      "id": "cyber-014",
+      "topic": "Computer & Mobile Social Engineering",
+      "question": "Compare Phishing, Spear Phishing, Whaling, and Pharming.",
+      "answer": "- **Phishing:** Broad fake emails/links to lookalike sites.\n- **Spear Phishing:** Targeted at a **specific employee or small group**.\n- **Whaling:** Targets **high-profile executives** (CEOs, CFOs, politicians, celebrities).\n- **Pharming:** \"Phishing without a lure\"—malicious code automatically redirects any entered URL to an attacker's site.",
+      "hint": "Broad -> specific group -> big fish -> automatic redirect without a lure."
+    },
+    {
+      "id": "cyber-015",
+      "topic": "Computer & Mobile Social Engineering",
+      "question": "What is the difference between a Hoax Letter and a Chain Letter?",
+      "answer": "- **Hoax Letter:** Warns recipients of a **non-existent computer virus**; causes productivity loss and wastes network resources.\n- **Chain Letter:** Promises free gifts/money (or threatens bad luck) if the user **forwards the email** to a set number of recipients.",
+      "hint": "Fake virus warning vs. forward-to-win/avoid-bad-luck."
+    },
+    {
+      "id": "cyber-016",
+      "topic": "Computer & Mobile Social Engineering",
+      "question": "What is Scareware, and how does it trick victims?",
+      "answer": "**Scareware** is malware (often via realistic antivirus pop-ups) that falsely warns a user their machine is infected and creates **urgency** to buy or download malicious software to \"fix\" it.",
+      "hint": "Fake antivirus alert + urgency."
+    },
+    {
+      "id": "cyber-017",
+      "topic": "Computer & Mobile Social Engineering",
+      "question": "What is Spimming, and how does Spam Mail hide malicious attachments?",
+      "answer": "- **Spimming:** Spam sent over **Instant Messaging (IM)** platforms (by a *Spimmer*).\n- **Spam Mail trick:** Attackers use a **long filename** to hide the true malicious file extension of an attachment.",
+      "hint": "IM spam + hiding file extensions."
+    },
+    {
+      "id": "cyber-018",
+      "topic": "Computer & Mobile Social Engineering",
+      "question": "What are the four mobile-based social engineering techniques covered in the handout?",
+      "answer": "- **Publishing Malicious Apps:** Imitating popular apps on major stores.\n- **Repackaging Legitimate Apps:** Adding malware to a real app and uploading to third-party stores.\n- **Fake Security Applications:** PC malware prompts victim to install a fake phone security app to steal banking credentials and SMS 2FA.\n- **SMiShing:** SMS phishing provoking instant action via text.",
+      "hint": "Three app-based tricks + one SMS trick."
+    },
+    {
+      "id": "cyber-019",
+      "topic": "Social Engineering Countermeasures",
+      "question": "Why is merely writing security policies not enough, and what three actions make them effective?",
+      "answer": "Policies only work when reinforced by:\n- **Disseminating policies** with proper (and role-specialized) **education and training**\n- Obtaining **employee signatures** acknowledging policy understanding\n- **Defining consequences** for policy violations",
+      "hint": "Train, sign, enforce."
+    },
+    {
+      "id": "cyber-020",
+      "topic": "Social Engineering Countermeasures",
+      "question": "What are the key elements of a strong Password Policy according to the handout?",
+      "answer": "- Change passwords regularly and **lock accounts** after failed attempts\n- Minimum **6–8 characters** using alphanumeric and special characters\n- Avoid guessable answers (pet name, birthplace) and never share, reuse, write down, or send passwords via phone/email/SMS\n- Lock or shut down computers when stepping away",
+      "hint": "Length, complexity, lockout, and no writing/sharing."
+    },
+    {
+      "id": "cyber-021",
+      "topic": "Social Engineering Countermeasures",
+      "question": "What are the three sequential stages of a Social Engineering Defense Strategy?",
+      "answer": "1. **Social Engineering Campaign:** Run simulated exercises to test employee reactions.\n2. **Gap Analysis:** Evaluate results against industry best practices and emerging threats.\n3. **Remediation Strategies:** Build a targeted plan (especially role-based awareness training) to close identified loopholes.",
+      "hint": "Test -> Evaluate -> Fix."
+    },
+    {
+      "id": "cyber-022",
+      "topic": "Social Engineering Countermeasures",
+      "question": "What physical security countermeasures defend against impersonation and dumpster diving?",
+      "answer": "- Issue **ID cards and uniforms** with access controls\n- **Escort visitors** to designated rooms/lounges\n- Restrict access to sensitive areas and use security guards, alarms, and cameras\n- Dispose of sensitive documents using **paper shredders and burn bins** (stops dumpster diving)",
+      "hint": "Badges, escorts, restricted zones, and shredders/burn bins."
+    },
+    {
+      "id": "cyber-023",
+      "topic": "Insider Threats",
+      "question": "Why are insider attacks considered especially dangerous to an organization?",
+      "answer": "Insiders are **trusted individuals with privileged access** who can easily bypass security rules, corrupt resources, and access sensitive data. They are **easy to launch and difficult to detect**.",
+      "hint": "Trusted access + ease of launch + hard detection."
+    },
+    {
+      "id": "cyber-024",
+      "topic": "Insider Threats",
+      "question": "List the six groups of people who generally perform insider attacks.",
+      "answer": "- **Privileged Users** (managers, sysadmins)\n- **Disgruntled Employees**\n- **Terminated Employees** (using old credentials/backdoors)\n- **Accident-Prone Employees** (unintentional leaks)\n- **Third Parties** (vendors, partners, remote workers)\n- **Undertrained Staff**",
+      "hint": "Includes both intentional actors and unintentional/external-trusted actors."
+    },
+    {
+      "id": "cyber-025",
+      "topic": "Insider Threats",
+      "question": "What are the four types of insider threats, and which is the most harmful?",
+      "answer": "- **Malicious Insider:** Disgruntled/terminated employee intentionally stealing data or injecting malware.\n- **Negligent Insider:** Uneducated or lax employee bypassing security for efficiency.\n- **Professional Insider (Most Harmful):** Uses technical skill to find vulnerabilities and sell secrets to competitors/black market.\n- **Compromised Insider:** Outsider hijacks a genuine insider's access (hardest to detect).",
+      "hint": "Malicious, Negligent, Professional (most harmful), Compromised (hardest to detect)."
+    },
+    {
+      "id": "cyber-026",
+      "topic": "Insider Threats",
+      "question": "How do Separation of Duties, Rotation of Duties, and Least Privilege reduce insider threats?",
+      "answer": "- **Separation of Duties:** Divides responsibilities among multiple people so no single person holds excessive power.\n- **Rotation of Duties:** Rotates roles at random intervals to deter fraud and privilege abuse.\n- **Least Privilege:** Grants users **only the minimum access** needed for their assigned tasks.",
+      "hint": "Split power, rotate roles, minimize permissions."
+    },
+    {
+      "id": "cyber-027",
+      "topic": "Insider Threats",
+      "question": "What should an organization do immediately when an employee is terminated, and why monitor privileged users?",
+      "answer": "- **Terminated employees:** Immediately **deactivate all credentials** and access profiles (physical, network, apps, data) to stop post-termination access.\n- **Privileged users:** Apply extra monitoring because admin accounts can deploy **malicious code or a logic bomb**.",
+      "hint": "Revoke immediately; watch admins for logic bombs."
+    },
+    {
+      "id": "cyber-028",
+      "topic": "Identity Theft",
+      "question": "Which US law defines identity theft, and how does it define it?",
+      "answer": "The **Identity Theft and Assumption Deterrence Act of 1998** defines identity theft as the **illegal use of someone's identification**—stealing Personally Identifiable Information (PII) for fraudulent or criminal purposes.",
+      "hint": "1998 US federal act."
+    },
+    {
+      "id": "cyber-029",
+      "topic": "Identity Theft",
+      "question": "Which type of identity theft is considered the MOST DANGEROUS, and why?",
+      "answer": "**Medical Identity Theft** is the most dangerous because unauthorized use of a victim's identity for healthcare introduces **erroneous entries in medical records**, which can cause **false diagnoses and life-threatening decisions** by doctors.",
+      "hint": "Can literally put a victim's life at risk."
+    },
+    {
+      "id": "cyber-030",
+      "topic": "Identity Theft",
+      "question": "Which type of identity theft is the EASIEST, and which is one of the MOST SOPHISTICATED?",
+      "answer": "- **Easiest:** **Driver's License Identity Theft** (requires little sophistication; easily lost or stolen).\n- **Most Sophisticated:** **Synthetic Identity Theft** (combines a stolen SSN with fake names, DOB, and addresses from multiple sources to build a brand-new identity).",
+      "hint": "Lost card vs. Frankensteined identity."
+    },
+    {
+      "id": "cyber-031",
+      "topic": "Identity Theft",
+      "question": "Why is Child Identity Theft especially desirable to attackers?",
+      "answer": "Because a minor's SSN is rarely monitored for credit activity, allowing the theft to **go undetected for a long time** while thieves open credit accounts, loans, utilities, or claim benefits.",
+      "hint": "Think detection time."
+    },
+    {
+      "id": "cyber-032",
+      "topic": "Identity Theft",
+      "question": "Distinguish between Criminal, Financial, Tax, Insurance, and Identity Cloning/Concealment theft.",
+      "answer": "- **Criminal:** Giving a victim's identity upon arrest to escape charges.\n- **Financial:** Stealing bank/credit details to withdraw money or open loans.\n- **Tax:** Using a stolen SSN to file fraudulent tax returns/refunds.\n- **Insurance:** Using a victim's medical info to access their health insurance (raises premiums/bills).\n- **Identity Cloning & Concealment:** Impersonating someone simply to hide one's own identity.",
+      "hint": "Arrests, banks, tax refunds, health coverage, and anonymity."
+    },
+    {
+      "id": "cyber-033",
+      "topic": "Identity Theft",
+      "question": "What are key personal countermeasures against identity theft?",
+      "answer": "- Shred private documents, empty mailboxes quickly, and avoid sharing PII over phone or social media\n- Monitor credit card statements and online banking regularly\n- Enable **two-factor authentication (2FA)** on all online accounts\n- Never use **public Wi-Fi** for sensitive data; use host firewall and antivirus",
+      "hint": "Physical shredding, monitoring, 2FA, and avoiding public Wi-Fi."
+    },
+    {
+      "id": "cyber-034",
+      "topic": "Sniffing Fundamentals",
+      "question": "What is packet sniffing, and what is its subnet limitation?",
+      "answer": "**Packet sniffing** is monitoring and capturing all data packets passing through a network via software or hardware. A sniffer can only capture packets **within its own subnet** (it cannot sniff packets from another network).",
+      "hint": "Scope is limited to the local subnet."
+    },
+    {
+      "id": "cyber-035",
+      "topic": "Sniffing Fundamentals",
+      "question": "What is the major difference between a Hub and a Switch regarding traffic delivery?",
+      "answer": "- **Hub:** Broadcasts line data to **every port** with no line mapping (easy to passively sniff).\n- **Switch:** Inspects each frame's **MAC address** and forwards data **only to the specific destination port** using a MAC-to-port table.",
+      "hint": "Broadcast to all vs. MAC-table forwarding."
+    },
+    {
+      "id": "cyber-036",
+      "topic": "Sniffing Fundamentals",
+      "question": "What is Promiscuous Mode on a NIC, and why does it matter for sniffing?",
+      "answer": "By default, a NIC drops frames not addressed to its own MAC address. **Promiscuous mode** disables this filter so the NIC **accepts and listens to all packets** transmitted on its network segment.",
+      "hint": "Turns off the NIC's destination MAC filter."
+    },
+    {
+      "id": "cyber-037",
+      "topic": "Sniffing Fundamentals",
+      "question": "Compare Shared Ethernet vs. Switched Ethernet for sniffing.",
+      "answer": "- **Shared Ethernet (Hub/single bus):** All hosts receive all frames; sniffing is **passive and difficult to detect**.\n- **Switched Ethernet (Switch):** Packets go only to the destination port; plain promiscuous mode alone fails, so attackers must use **active sniffing**.",
+      "hint": "Passive on shared; active on switched."
+    },
+    {
+      "id": "cyber-038",
+      "topic": "Sniffing Fundamentals",
+      "question": "Compare Passive Sniffing vs. Active Sniffing.",
+      "answer": "- **Passive Sniffing:** Sends **no packets**; works only in a **common collision domain** (hub-based). High stealth, hard to detect.\n- **Active Sniffing:** **Actively injects traffic** to sniff through a **switch**. Harder to perform and easier to detect.",
+      "hint": "No packets/hub/stealthy vs. injects packets/switch/detectable."
+    },
+    {
+      "id": "cyber-039",
+      "topic": "Sniffing Fundamentals",
+      "question": "What are two methods attackers use to perform passive sniffing on a target network?",
+      "answer": "- **Compromising physical security:** Walking in and plugging a laptop directly into the network.\n- **Using a Trojan horse:** Installing a Trojan (which often has built-in sniffing capability) on a victim's machine.",
+      "hint": "Physical plug-in or malware on an internal host."
+    },
+    {
+      "id": "cyber-040",
+      "topic": "Sniffing Fundamentals",
+      "question": "Summarize the 6 steps an attacker follows to hack a network using sniffers.",
+      "answer": "1. Discover and plug into a **switch port**.\n2. Determine **network topology** using discovery tools.\n3. Identify the **victim's machine**.\n4. Launch **ARP spoofing** (fake ARP messages).\n5. Divert victim traffic to attacker (**MITM**).\n6. Capture and extract **sensitive data** (passwords, PINs, credit cards).",
+      "hint": "Connect -> Discover -> Target -> ARP Spoof -> MITM -> Extract."
+    },
+    {
+      "id": "cyber-041",
+      "topic": "Sniffing Attacks & Tools",
+      "question": "What is the goal of a MAC Flooding attack?",
+      "answer": "**MAC flooding** overwhelms a network switch to **force the switch to act like a hub**, broadcasting traffic to all ports so the attacker can easily sniff it.",
+      "hint": "Turns a switch into a hub."
+    },
+    {
+      "id": "cyber-042",
+      "topic": "Sniffing Attacks & Tools",
+      "question": "How does a DHCP Starvation Attack work, what is its result, and which tools are used?",
+      "answer": "An attacker floods a DHCP server with requests using **spoofed MAC addresses** to exhaust the entire IP address pool, causing a **Denial of Service (DoS)** so valid users cannot obtain/renew IPs. Tools: **Yersinia**, **Hyenae**, and **Gobbler**.",
+      "hint": "Exhausts IP pool -> DoS. Remember 3 tool names."
+    },
+    {
+      "id": "cyber-043",
+      "topic": "Sniffing Attacks & Tools",
+      "question": "What protocol flaw enables ARP Spoofing (Poisoning), and what attacks does it enable?",
+      "answer": "ARP has **no mechanism to verify the authenticity** of responding devices—hosts even accept unsolicited ARP replies. Attackers poison ARP caches with forged IP-to-MAC mappings as an intermediary for **DoS, MITM, and session hijacking**.",
+      "hint": "Stateless/unauthenticated replies -> 3 downstream attacks."
+    },
+    {
+      "id": "cyber-044",
+      "topic": "Sniffing Attacks & Tools",
+      "question": "How does MAC Spoofing (MAC Duplicating) work?",
+      "answer": "The attacker sniffs the network to retrieve the **MAC address of an active legitimate client**, then configures their own interface with that same MAC address to **receive traffic destined for the victim** and take over their network identity.",
+      "hint": "Copy an active client's hardware address."
+    },
+    {
+      "id": "cyber-045",
+      "topic": "Sniffing Attacks & Tools",
+      "question": "What is DNS Poisoning (DNS Spoofing), and what does it accomplish?",
+      "answer": "The attacker manipulates **DNS table entries** to trick a DNS server into substituting a **false IP address** for a domain name, redirecting victims to a **malicious server** instead of the legitimate site.",
+      "hint": "Corrupts domain-to-IP translation."
+    },
+    {
+      "id": "cyber-046",
+      "topic": "Sniffing Attacks & Tools",
+      "question": "What is Wireshark, what capture library does it use (per the handout), and how is its output filtered?",
+      "answer": "**Wireshark** is an interactive packet capture and analysis tool that uses **`WinPcap`** to capture live traffic across Ethernet, IEEE 802.11, Bluetooth, USB, PPP/HDLC, ATM, Token Ring, Frame Relay, and FDDI. Captured files can be edited via CLI and refined using a **display filter**.",
+      "hint": "Think `WinPcap` and display filters."
+    },
+    {
+      "id": "cyber-047",
+      "topic": "Sniffing Attacks & Tools",
+      "question": "Name the five additional sniffing/network analysis tools listed alongside Wireshark.",
+      "answer": "- **SteelCentral Packet Analyzer**\n- **Capsa Network Analyzer**\n- **Observer Analyzer**\n- **PRTG Network Monitor**\n- **SolarWinds Deep Packet Inspection and Analysis**",
+      "hint": "SteelCentral, Capsa, Observer, PRTG, SolarWinds."
+    },
+    {
+      "id": "cyber-048",
+      "topic": "Sniffing Countermeasures",
+      "question": "Match each insecure protocol to the secure replacement recommended against sniffing.",
+      "answer": "- `Telnet` -> **`SSH`**\n- `FTP` -> **`SCP`** or **`SFTP`**\n- `HTTP` -> **`HTTPS`**\n- `POP` -> **`POP2` / `POP3`** (and `SSL` for email)\n- `SNMPv1 / SNMPv2` -> **`SNMPv3`**\n- `IPv4` -> **`IPv6`**",
+      "hint": "Classic exam matching table of insecure vs. secure protocols."
+    },
+    {
+      "id": "cyber-049",
+      "topic": "Sniffing Countermeasures",
+      "question": "How can an organization defend specifically against ARP Spoofing and MAC Spoofing?",
+      "answer": "- **Against ARP Spoofing:** Permanently add the **gateway's MAC address** to the ARP cache, and use **static IP addresses and static ARP tables**.\n- **Against MAC Spoofing:** Retrieve MAC addresses **directly from NICs** instead of the OS, and implement **MAC filtering** on routers.",
+      "hint": "Static ARP entries + NIC-level MAC lookup."
+    },
+    {
+      "id": "cyber-050",
+      "topic": "Sniffing Countermeasures",
+      "question": "What network, wireless, and monitoring controls defend against sniffing?",
+      "answer": "- **Physical & Switching:** Restrict physical access to network media; use **switches instead of hubs**.\n- **Wireless:** Encrypt with **WPA/WPA2** and **stop broadcasting SSIDs**.\n- **Access & Encryption:** Use **ACLs** (trusted IP ranges), **end-to-end encryption** (PGP, S/MIME, VPN, IPSec, SSL/TLS, OTP).\n- **Detection:** Use tools to detect **promiscuous-mode NICs** and rogue devices.",
+      "hint": "Physical, switch, WPA/WPA2 + hidden SSID, ACLs, encryption, promiscuous detection."
+    }
+  ],
+  "keywords": [
+    {
+      "id": "cyber-kw-001",
+      "topic": "Social Engineering Concepts",
+      "term": "Social Engineering",
+      "definition": "The art and science of **manipulating people** into divulging sensitive information or performing malicious actions by exploiting **human vulnerability**.",
+      "examTip": "No hardware or software guarantees complete protection against it."
+    },
+    {
+      "id": "cyber-kw-002",
+      "topic": "Social Engineering Concepts",
+      "term": "OSINT (Open-Source Intelligence)",
+      "definition": "**Publicly available information** on the Internet (official websites, media ads, blogs, forums) used by attackers to plan social engineering attacks.",
+      "examTip": "Collected during Phase 1: Research the Target Company."
+    },
+    {
+      "id": "cyber-kw-003",
+      "topic": "Social Engineering Concepts",
+      "term": "4 Phases of Social Engineering",
+      "definition": "1. **Research the Target Company** -> 2. **Select a Target** -> 3. **Develop a Relationship** -> 4. **Exploit the Relationship**.",
+      "examTip": "Disgruntled employees are a prime choice in Phase 2 (Select a Target)."
+    },
+    {
+      "id": "cyber-kw-004",
+      "topic": "Vulnerable Human Behaviors",
+      "term": "Authority vs. Intimidation",
+      "definition": "**Authority** exploits the right to exercise organizational power (posing as an admin/exec); **Intimidation** uses **bullying tactics** to coerce compliance.",
+      "examTip": "Watch for scenario questions: claiming to be IT support = Authority; pressuring a receptionist with an angry/urgent demand = Intimidation."
+    },
+    {
+      "id": "cyber-kw-005",
+      "topic": "Vulnerable Human Behaviors",
+      "term": "Consensus (Social Proof)",
+      "definition": "People's tendency to do or like what **other people like or do**—exploited via **fake testimonials** for rogueware/anti-malware.",
+      "examTip": "Linked to fake reviews and rogueware downloads."
+    },
+    {
+      "id": "cyber-kw-006",
+      "topic": "Vulnerable Human Behaviors",
+      "term": "Scarcity vs. Urgency",
+      "definition": "**Scarcity** exploits **limited supply** (e.g., out-of-stock iPhone phishing); **Urgency** exploits **time limits** (e.g., ransomware countdown timer or \"Buy Now\" deal).",
+      "examTip": "Trap: Scarcity = short supply; Urgency = short time."
+    },
+    {
+      "id": "cyber-kw-007",
+      "topic": "Vulnerable Human Behaviors",
+      "term": "Familiarity / Liking",
+      "definition": "People are more easily persuaded by someone they **like or recognize** (e.g., sweet talk, celebrity endorsements, or allowing shoulder surfing).",
+      "examTip": "Example in handout: victims let familiar/liked people look over their shoulder."
+    },
+    {
+      "id": "cyber-kw-008",
+      "topic": "Vulnerable Human Behaviors",
+      "term": "Trust & Greed",
+      "definition": "**Trust** builds rapport (e.g., posing as a security expert) before delivering malware; **Greed** lures victims by promising **something for nothing** or financial rewards.",
+      "examTip": "Competitor offering a reward for secrets = Greed."
+    },
+    {
+      "id": "cyber-kw-009",
+      "topic": "Human-based Social Engineering",
+      "term": "Impersonation",
+      "definition": "Pretending to be a **legitimate or authorized person** (delivery person, janitor, technician, visitor) in person or by phone to steal sensitive info.",
+      "examTip": "Most common human-based technique; often combined with dumpster diving or shoulder surfing."
+    },
+    {
+      "id": "cyber-kw-010",
+      "topic": "Human-based Social Engineering",
+      "term": "Vishing (Voice/VoIP Phishing)",
+      "definition": "Using **VoIP technology and caller ID spoofing** (often with pre-recorded bank messages) to trick victims into revealing financial/personal info over the phone.",
+      "examTip": "V = Voice/VoIP (categorized under Human-based in the handout)."
+    },
+    {
+      "id": "cyber-kw-011",
+      "topic": "Human-based Social Engineering",
+      "term": "Eavesdropping",
+      "definition": "**Unauthorized listening** to conversations or intercepting audio, video, or written communications (phone lines, email, IM).",
+      "examTip": "Covers any intercepted communication channel, not just spoken words."
+    },
+    {
+      "id": "cyber-kw-012",
+      "topic": "Human-based Social Engineering",
+      "term": "Shoulder Surfing",
+      "definition": "**Looking over someone's shoulder** (or using binoculars/small cameras) to capture passwords, PINs, or account numbers as they are typed.",
+      "examTip": "Can involve optical devices or hidden cameras, not just bare eyes."
+    },
+    {
+      "id": "cyber-kw-013",
+      "topic": "Human-based Social Engineering",
+      "term": "Dumpster Diving",
+      "definition": "Searching through **trash bins** to retrieve confidential paper or disk data (passwords, network diagrams, org charts, source code).",
+      "examTip": "Primary countermeasure: **paper shredders and burn bins**."
+    },
+    {
+      "id": "cyber-kw-014",
+      "topic": "Human-based Social Engineering",
+      "term": "Reverse Social Engineering",
+      "definition": "Attacker **creates an incident/problem**, then poses as the **expert problem solver** so employees proactively ask them for help and leak info.",
+      "examTip": "Difficult to execute because it requires extensive preparation and skill."
+    },
+    {
+      "id": "cyber-kw-015",
+      "topic": "Human-based Social Engineering",
+      "term": "Piggybacking vs. Tailgating",
+      "definition": "**Piggybacking** = entry **with consent** of an authorized person (e.g., \"forgot my badge\"). **Tailgating** = entry **without consent** by closely following through a secure door.",
+      "examTip": "High-frequency MCQ trap—memorize **with consent** (Piggy) vs. **without consent** (Tail)."
+    },
+    {
+      "id": "cyber-kw-016",
+      "topic": "Computer & Mobile Social Engineering",
+      "term": "Phishing, Spear Phishing & Whaling",
+      "definition": "**Phishing** = mass fake emails/lookalike sites; **Spear Phishing** = targeted at a **specific employee/small group**; **Whaling** = targets **high-profile executives** (CEO, CFO, VIPs).",
+      "examTip": "Whaling is a specialized subset of phishing aimed at top executives."
+    },
+    {
+      "id": "cyber-kw-017",
+      "topic": "Computer & Mobile Social Engineering",
+      "term": "Pharming",
+      "definition": "Known as **\"Phishing without a Lure\"**—malicious code on a PC or server automatically redirects any entered URL to an attacker-controlled website.",
+      "examTip": "Memorize the exact alias: **Phishing without a Lure**."
+    },
+    {
+      "id": "cyber-kw-018",
+      "topic": "Computer & Mobile Social Engineering",
+      "term": "Spimming",
+      "definition": "**Spam over Instant Messaging (IM)** platforms; the sender is called a **Spimmer**.",
+      "examTip": "IM = Spimming; SMS = SMiShing; Voice = Vishing."
+    },
+    {
+      "id": "cyber-kw-019",
+      "topic": "Computer & Mobile Social Engineering",
+      "term": "Hoax Letter vs. Chain Letter",
+      "definition": "**Hoax Letter** warns of a **non-existent virus** (wastes productivity/bandwidth); **Chain Letter** promises rewards or threatens bad luck to force **forwarding**.",
+      "examTip": "Hoaxes usually cause no direct physical damage or data loss."
+    },
+    {
+      "id": "cyber-kw-020",
+      "topic": "Computer & Mobile Social Engineering",
+      "term": "Scareware",
+      "definition": "Malware using **fake antivirus pop-ups** with high urgency to scare users into downloading or buying malicious software.",
+      "examTip": "Combines Pop-up Windows + Urgency."
+    },
+    {
+      "id": "cyber-kw-021",
+      "topic": "Computer & Mobile Social Engineering",
+      "term": "SMiShing (SMS Phishing)",
+      "definition": "Using **SMS text messages** to provoke instant action (clicking a malicious link, downloading malware, or calling a fraudulent number).",
+      "examTip": "Categorized under **Mobile-based Social Engineering**."
+    },
+    {
+      "id": "cyber-kw-022",
+      "topic": "Computer & Mobile Social Engineering",
+      "term": "Fake Security Applications",
+      "definition": "PC malware prompts a banking user to install a **fake mobile security app** from an attacker's store to intercept credentials and **SMS 2FA codes**.",
+      "examTip": "Two-stage attack linking an infected PC and a mobile phone."
+    },
+    {
+      "id": "cyber-kw-023",
+      "topic": "Social Engineering Countermeasures",
+      "term": "Social Engineering Defense Strategy",
+      "definition": "3-step cycle: **Social Engineering Campaign** (simulated tests) -> **Gap Analysis** (evaluate vs. best practices) -> **Remediation Strategies** (role-based awareness & fixes).",
+      "examTip": "Know the exact order of the three stages."
+    },
+    {
+      "id": "cyber-kw-024",
+      "topic": "Social Engineering Countermeasures",
+      "term": "Password Policy Standards",
+      "definition": "Minimum **6–8 characters**, alphanumeric + special characters, regular changes, **account lockout** after failed attempts, no sharing/reuse/writing down.",
+      "examTip": "Handout specifically cites **6–8 characters** minimum."
+    },
+    {
+      "id": "cyber-kw-025",
+      "topic": "Insider Threats",
+      "term": "Insider / Insider Attack",
+      "definition": "A **trusted employee** with access to critical assets who uses privileged access to violate rules or harm organizational systems—**easy to launch, hard to detect**.",
+      "examTip": "Can be intentional (disgruntled/malicious) or unintentional (accident-prone/undertrained)."
+    },
+    {
+      "id": "cyber-kw-026",
+      "topic": "Insider Threats",
+      "term": "Malicious Insider",
+      "definition": "A **disgruntled or terminated employee** who intentionally steals data or destroys corporate networks (e.g., injecting malware).",
+      "examTip": "Driven by intent to harm or steal."
+    },
+    {
+      "id": "cyber-kw-027",
+      "topic": "Insider Threats",
+      "term": "Negligent Insider",
+      "definition": "An insider who is **uneducated on security threats** or **bypasses security procedures** for workplace efficiency, making them vulnerable to social engineering.",
+      "examTip": "Key phrase: laxity toward security policies for efficiency."
+    },
+    {
+      "id": "cyber-kw-028",
+      "topic": "Insider Threats",
+      "term": "Professional Insider",
+      "definition": "The **most harmful** insider type; uses **technical knowledge** to find network vulnerabilities and sell confidential data to competitors or black-market bidders.",
+      "examTip": "Exam trap: **Most harmful** = Professional Insider."
+    },
+    {
+      "id": "cyber-kw-029",
+      "topic": "Insider Threats",
+      "term": "Compromised Insider",
+      "definition": "An **outsider compromises a genuine insider** who has access to critical assets; **more difficult to detect** because the attacker masquerades as a real insider.",
+      "examTip": "Exam trap: **Most difficult to detect** = Compromised Insider."
+    },
+    {
+      "id": "cyber-kw-030",
+      "topic": "Insider Threats",
+      "term": "Separation & Rotation of Duties",
+      "definition": "**Separation** divides tasks among multiple employees to limit individual power; **Rotation** shifts roles at **random intervals** to deter fraud and privilege abuse.",
+      "examTip": "Helps detect control failures and prevent conflict of interest."
+    },
+    {
+      "id": "cyber-kw-031",
+      "topic": "Insider Threats",
+      "term": "Least Privileges",
+      "definition": "Granting users **only enough access privileges** required to perform their assigned tasks.",
+      "examTip": "Core insider-threat countermeasure limiting blast radius."
+    },
+    {
+      "id": "cyber-kw-032",
+      "topic": "Identity Theft",
+      "term": "Identity Theft and Assumption Deterrence Act of 1998",
+      "definition": "US law defining identity theft as the **illegal use of someone's identification** (stealing PII for fraudulent or criminal acts).",
+      "examTip": "Remember the year **1998** and exact act title."
+    },
+    {
+      "id": "cyber-kw-033",
+      "topic": "Identity Theft",
+      "term": "Medical Identity Theft",
+      "definition": "The **most dangerous** type of identity theft; unauthorized use of a victim's identity for medical care corrupts medical records, risking **false diagnoses and life-threatening decisions**.",
+      "examTip": "Closely related to **Insurance Identity Theft**, which targets health insurance coverage/billing."
+    },
+    {
+      "id": "cyber-kw-034",
+      "topic": "Identity Theft",
+      "term": "Driver's License Identity Theft",
+      "definition": "The **easiest** type of identity theft (requires little sophistication); stolen/lost licenses are sold or used in traffic violations, leading to license suspension.",
+      "examTip": "Superlative keyword: **easiest**."
+    },
+    {
+      "id": "cyber-kw-035",
+      "topic": "Identity Theft",
+      "term": "Synthetic Identity Theft",
+      "definition": "One of the **most sophisticated** types; combines a **stolen SSN** with **fake names, DOB, and addresses** from different sources to create a brand-new identity.",
+      "examTip": "Superlative keyword: **most sophisticated** (hybrid real SSN + fake details)."
+    },
+    {
+      "id": "cyber-kw-036",
+      "topic": "Identity Theft",
+      "term": "Child & Criminal Identity Theft",
+      "definition": "**Child:** Stealing a minor's SSN (goes **undetected for a long time**). **Criminal:** One of the **most common and damaging**—giving a victim's name upon arrest to escape charges.",
+      "examTip": "Child = long undetected; Criminal = false name during arrest."
+    },
+    {
+      "id": "cyber-kw-037",
+      "topic": "Identity Theft",
+      "term": "Identity Cloning & Concealment",
+      "definition": "Impersonating someone else simply to **hide one's own identity** (e.g., hiding from creditors or seeking anonymity).",
+      "examTip": "Focus is on hiding identity rather than just financial profit."
+    },
+    {
+      "id": "cyber-kw-038",
+      "topic": "Sniffing Fundamentals",
+      "term": "Packet Sniffing",
+      "definition": "Monitoring and capturing all data packets passing through a network segment using software or hardware—limited to a **single subnet**.",
+      "examTip": "Cannot sniff traffic from another network/subnet."
+    },
+    {
+      "id": "cyber-kw-039",
+      "topic": "Sniffing Fundamentals",
+      "term": "Hub vs. Switch",
+      "definition": "**Hub** broadcasts traffic to **all ports** (no line mapping); **Switch** reads each frame's **MAC address** and sends data only to the **required destination port**.",
+      "examTip": "Switches eliminate passive sniffing, NOT active sniffing."
+    },
+    {
+      "id": "cyber-kw-040",
+      "topic": "Sniffing Fundamentals",
+      "term": "MAC Address",
+      "definition": "**Media Access Control** address—a **hardware address** that uniquely identifies each node on a network.",
+      "examTip": "Used by switches in their MAC-to-port lookup table."
+    },
+    {
+      "id": "cyber-kw-041",
+      "topic": "Sniffing Fundamentals",
+      "term": "Promiscuous Mode",
+      "definition": "NIC configuration (off by default) that **disables the Ethernet MAC filter** so the NIC accepts **all packets** transmitted on its segment.",
+      "examTip": "Alone, it works on Shared Ethernet (hubs) but NOT on Switched Ethernet."
+    },
+    {
+      "id": "cyber-kw-042",
+      "topic": "Sniffing Fundamentals",
+      "term": "Passive vs. Active Sniffing",
+      "definition": "**Passive:** Sends **no packets**, works in a **common collision domain** (hub), stealthy/hard to detect. **Active:** **Injects traffic** to sniff through a **switch**, easier to detect.",
+      "examTip": "Common collision domain = hub-based / unswitched network."
+    },
+    {
+      "id": "cyber-kw-043",
+      "topic": "Sniffing Attacks & Tools",
+      "term": "MAC Flooding",
+      "definition": "Overloading a switch to **force the switch to act as a hub**, causing it to broadcast all traffic so the attacker can sniff it.",
+      "examTip": "Key effect: turns switch -> hub."
+    },
+    {
+      "id": "cyber-kw-044",
+      "topic": "Sniffing Attacks & Tools",
+      "term": "DHCP Starvation Attack",
+      "definition": "Flooding a DHCP server with requests using **spoofed MAC addresses** to exhaust all IP addresses in the pool, causing a **DoS**.",
+      "examTip": "Tools mentioned in handout: **`Yersinia`**, **`Hyenae`**, **`Gobbler`**."
+    },
+    {
+      "id": "cyber-kw-045",
+      "topic": "Sniffing Attacks & Tools",
+      "term": "ARP Spoofing (ARP Poisoning)",
+      "definition": "Forging **Address Resolution Protocol** packets to poison a target's ARP cache (exploiting ARP's lack of authentication); enables **DoS, MITM, and session hijacking**.",
+      "examTip": "Hosts accept unsolicited ARP replies without verifying authenticity."
+    },
+    {
+      "id": "cyber-kw-046",
+      "topic": "Sniffing Attacks & Tools",
+      "term": "MAC Spoofing / Duplicating",
+      "definition": "Sniffing an active legitimate client's MAC address and **cloning it** to receive traffic destined for that client and assume their network identity.",
+      "examTip": "Countermeasure: retrieve MAC addresses **directly from NICs** instead of the OS."
+    },
+    {
+      "id": "cyber-kw-047",
+      "topic": "Sniffing Attacks & Tools",
+      "term": "DNS Poisoning (DNS Spoofing)",
+      "definition": "Manipulating **DNS table entries** to substitute a **false IP address** for a domain name, redirecting victims to a malicious server.",
+      "examTip": "Targets domain-name-to-IP translation."
+    },
+    {
+      "id": "cyber-kw-048",
+      "topic": "Sniffing Attacks & Tools",
+      "term": "Wireshark & WinPcap",
+      "definition": "**Wireshark** interactively captures and browses live network traffic using **`WinPcap`**, supporting CLI editing and **display filters**.",
+      "examTip": "Other tools: **SteelCentral**, **Capsa**, **Observer**, **PRTG**, **SolarWinds DPI**."
+    },
+    {
+      "id": "cyber-kw-049",
+      "topic": "Sniffing Countermeasures",
+      "term": "Secure Protocol Replacements",
+      "definition": "Replace cleartext protocols: **`SSH`** (not Telnet), **`SCP`/`SFTP`** (not FTP), **`HTTPS`** (not HTTP), **`SNMPv3`** (not v1/v2), **`POP2`/`POP3`** (not POP), **`IPv6`** (not IPv4).",
+      "examTip": "Also use **PGP & S/MIME, VPN, IPSec, SSL/TLS, OTP, and WPA/WPA2**."
+    },
+    {
+      "id": "cyber-kw-050",
+      "topic": "Sniffing Countermeasures",
+      "term": "ACL & Static ARP Tables",
+      "definition": "**Access Control Lists (ACLs)** restrict network access to trusted IP ranges; **Static IP & ARP tables** (plus permanent gateway MAC entry) block spoofed ARP entries.",
+      "examTip": "Combine with disabling **SSID** broadcasts, **MAC filtering**, and **promiscuous-mode detection tools**."
+    }
+  ]
+}
